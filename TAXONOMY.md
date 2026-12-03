@@ -75,6 +75,10 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 6.6 Incentives: why people do what they do
 6.7 Bubbles, crashes and crises
 6.8 Scams, frauds and cons
+6.9 How wealth is really built: ownership vs. salary, equity, compounding, leverage
+6.10 How businesses make money: business models, moats, pricing
+6.11 Selling and dealmaking
+6.12 Capital allocation and long-term ownership (how great investors and owner-operators think)
 
 ### 7. Work and Career
 7.0 Overviews
@@ -84,6 +88,7 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 7.4 Building something: entrepreneurship
 7.5 Leading people
 7.6 The cost of work: burnout and what to trade off
+7.7 Surviving and thriving in the age of AI: work, skills, careers and wealth, now and in the future (secondary: 13.4, 6.9)
 
 ### 8. How Society Really Works
 8.0 Overviews
@@ -195,9 +200,10 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 
 ---
 
-Totals: 18 main topics with 132 subtopics including Overviews, plus 7 minor topics, so up to about 1390 books.
+Totals: 18 main topics with 137 subtopics including Overviews, plus 7 minor topics, so up to about 1440 books.
 
 ## Changelog
+- v0.4: Added 6.9–6.12 on building wealth through business, and 7.7 on thriving in the age of AI.
 - v0.3:
   - Added a new first topic, **Big Ideas and Hidden Connections**.
   - Brought back the areas v0.2 had lost: mathematics, physics, chemistry, genes, earth, animals, plants, economics and how cultures differ.
