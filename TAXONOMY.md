@@ -83,6 +83,8 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 6.14 Building wealth in India: Indian markets, mutual funds, tax, real estate, gold, family money
 6.15 Business and entrepreneurship in India: how Indian businesses make money, family businesses, Indian founders' stories
 *Note for 6.13–6.15: practical books are the point. Guidance-heavy personal finance is allowed, but must still pass C8 (no get-rich-quick). For 6.14–6.15, Indian authors and publishers are especially welcome, and Indian-market specifics (SIPs, PPF, tax regimes) count as strengths.*
+6.16 Spotting and exploiting arbitrage: mispricings and gaps between markets, places, information, rules, skills and technology (including AI), and why they exist, who captures them and how they close
+*Note for 6.16: legal and ethical arbitrage only (frauds belong in 6.8). Prefer books that teach how to see gaps and that show real cases, including from outside finance. Market-trading stories count only if they reveal a way of thinking that carries over.*
 
 ### 7. Work and Career
 7.0 Overviews
@@ -208,9 +210,10 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 
 ---
 
-Totals: 18 main topics with 143 subtopics including Overviews, plus 7 minor topics, so up to about 1500 books.
+Totals: 18 main topics with 144 subtopics including Overviews, plus 7 minor topics, so up to about 1510 books.
 
 ## Changelog
+- v0.7: Added 6.16 on spotting and exploiting arbitrage.
 - v0.6: Added 8.9–8.11 on social change, polarisation and modern malaise.
 - v0.5: Added 6.13 (wealth without a head start: entrepreneurship from poverty), 6.14 (wealth in India) and 6.15 (business in India).
 - v0.4: Added 6.9–6.12 on building wealth through business, and 7.7 on thriving in the age of AI.
