@@ -4,24 +4,15 @@
 
 Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3 (no `MUST_INCLUDE.md` books fall in this topic). Rule 4.3 does not apply here, but each entry names its backing. Every subtopic includes a search for books from 2024–26 (rule 11).
 
-Already listed elsewhere and not repeated: *The Prince*, Thucydides, *The Art of War*, *On War*, *War and Power* and *The Hour of the Predator* (Topic 2); *Prisoners of Geography* (1.1); *The Origins of Political Order* and *Abundance* (8.2); *Why Nations Fail* and *How Asia Works* (6.3).
+Already listed elsewhere and not repeated: *The Prince*, *The Dictator's Handbook*, Thucydides, *The Art of War*, *On War*, *War and Power* and *The Hour of the Predator* (Topic 2); *Prisoners of Geography* (1.1); *The Origins of Political Order* and *Abundance* (8.2); *Why Nations Fail* and *How Asia Works* (6.3).
 
 ---
 
 ## 9.0 Overviews
 
-Lesser-known quota: The Dictator's Handbook (1 of 2). ✅
+Lesser-known quota: not applicable with one book (rule: in proportion). ✅
+Already listed: *The Dictator's Handbook* (Topic 2).
 Recent-book search (rule 11): nothing from 2024–26 found that serves as a general overview.
-
-- Title: The Dictator's Handbook: Why Bad Behavior Is Almost Always Good Politics
-  Authors: Bruce Bueno de Mesquita, Alastair Smith
-  First published: 2011
-  Original language: English
-  Difficulty: Easy
-  Primary subtopic: 9.0
-  Secondary tags: 2.0, 9.2, 6.6
-  Why it's here: Every leader, democrat or dictator, survives by keeping a "winning coalition" of essential supporters happy. The smaller that coalition, the more rulers can steal and the less they need to provide public goods. A simple, cynical lens that explains a lot. Backing: political-science research ("selectorate theory") with cases. Lesser-known.
-  Verified via: https://en.wikipedia.org/wiki/The_Dictator%27s_Handbook
 
 - Title: Democracy in America
   Author: Alexis de Tocqueville

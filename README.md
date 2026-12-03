@@ -18,7 +18,7 @@ A large list of nonfiction generalist books, organised by topic.
 | 6. Money and Wealth | ✅ Done: 40 books across 9 subtopics |
 | 7. Work and Career | ✅ Done: 27 books across 7 subtopics |
 | 8. How Society Really Works | ✅ Done: 29 books across 9 subtopics (+1 also worth reading) |
-| 9. Politics and Geopolitics | ✅ Done: 29 books across 8 subtopics |
+| 9. Politics and Geopolitics | ✅ Done: 28 books across 8 subtopics |
 | All others | ⏳ Not started |
 
 ## Prompt for continuing in a new session
