@@ -1,6 +1,6 @@
 # Selection Rules: Nonfiction Generalist Books
 
-Status: **DRAFT v0.4**. Items marked **[OPEN]** are not decided yet.
+Status: **DRAFT v0.5**. Items marked **[OPEN]** are not decided yet.
 
 ## 0. Purpose
 
@@ -8,6 +8,7 @@ The goal is a large list of nonfiction **generalist** books, grouped by topic an
 
 - **Generalist** means a book written for an educated reader with no special training. It is not technical or academic.
 - **Generalist does not mean mainstream.** Obscure, niche and out-of-print books are welcome.
+- **Big-picture and cross-disciplinary books are especially wanted:** books that connect dots across fields that are usually hidden or not obvious.
 - **Practical and grounded.** Prefer books that help a reader understand how things actually work in real life (people, power, money, institutions, the mind) over books that survey an academic field. Topics and subtopics are organised around real-life questions, not academic disciplines.
 
 The rules are written so that an AI can apply them one at a time and give a yes/no answer for each. Wherever possible a rule is a check, not a matter of taste.
@@ -85,6 +86,19 @@ A book passes C8 if its claims are no bigger than what backs them up. It fails i
 - **Reflective topics** (philosophy, religion and spirituality, memoir, essays, the arts): **no research requirement.** The backing is honest argument, real experience, close reading or a living tradition. The book passes if it speaks within those limits. For example, a book on contemplative practice that describes what the practice offers passes. A book that claims meditation cures cancer fails.
 - **Mixed books:** apply the empirical standard only to factual claims about the world (health, history, science) and the reflective standard to the rest.
 
+### 4.3 Stricter checks for self-help territory
+In Topics 2 to 7 (Power, Relationships, Understanding Yourself, Thinking Clearly, Money, Work), a book must **also** meet one of these:
+- **(a)** It is grounded in research, history, documented cases or serious reporting.
+- **(b)** The author has deep first-hand experience, and the book's claims stay within that experience.
+
+The "Why it's here" line must name which one: research, history, cases, reporting or experience.
+
+**Red flags.** None of these rejects a book on its own, but each needs a stated reason to keep the book:
+- A title built on a number, like "7 habits" or "12 rules".
+- The author's main credential is being a coach, influencer or speaker.
+- The book exists mainly to sell a course or programme.
+- It mostly repeats the ideas of better-known books.
+
 ---
 
 ## 5. Controlling volume
@@ -133,6 +147,7 @@ These exist because AI is prone to inventing books and to drifting toward the mo
 ---
 
 ## 8. Changelog
+- v0.5: Cross-disciplinary books are now an explicit priority. Added stricter checks for self-help territory (4.3).
 - v0.4: Added the practical and grounded principle, which is now the first tiebreaker. The taxonomy is now built around real-life questions.
 - v0.3: Added C8 (proportionate claims) and evidence standards by topic, with a loose standard for reflective topics. Biography and memoir are in, and their subjects need not be exceptional. The cap is now 10 per subtopic, and each topic gets an "Overviews" subtopic. The 1900 cutoff is confirmed.
 - v0.2: Added language and age rules, the food exception, volume control in place of influence, and AI rules.
