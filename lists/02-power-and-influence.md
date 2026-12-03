@@ -581,7 +581,6 @@ Excluded under rule 3.3: Veblen's *The Theory of the Leisure Class* (English, 18
 ## 2.7 Rivalry, competition and strategic conflict
 
 Lesser-known quota: Liddell Hart, Coram's *Boyd*, Schelling, Freedman (4 of 8). ✅
-Considered: *The 33 Strategies of War* (Greene) was dropped because Greene is already listed in 2.0.
 
 - Title: The Art of War
   Author: Sun Tzu
@@ -665,6 +664,9 @@ Considered: *The 33 Strategies of War* (Greene) was dropped because Greene is al
   Secondary tags: 10.2
   Why it's here: Surveys 2,500 years of campaigns and argues that winners usually avoid the head-on clash and strike where the opponent least expects. A big-picture thesis drawn from history. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/B._H._Liddell_Hart
+
+### Also worth reading (2.7)
+- *The 33 Strategies of War*, Robert Greene (2006). Applies the method of *The 48 Laws of Power* (2.0) to conflict, drawing on military history from Sun Tzu to Napoleon. Restored in the v0.9 recheck (dropped earlier only because Greene is listed); placed here rather than as a top pick because critics find it shallower than its sources and question its war-as-life analogy, and the classics above cover the same ground first-hand. Verified via: https://en.wikipedia.org/wiki/The_33_Strategies_of_War
 
 ---
 

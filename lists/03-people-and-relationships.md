@@ -537,8 +537,7 @@ Excluded under 4.3: *Crucial Conversations* (Patterson et al.), which exists mai
 
 ## 3.7 Communication in practice
 
-Lesser-known quota: Talk, Humble Inquiry, You're Not Listening (3 of 6). ✅
-Considered: Tannen's *That's Not What I Meant!* was dropped because Tannen is already listed.
+Lesser-known quota: Talk, Humble Inquiry, You're Not Listening, That's Not What I Meant! (4 of 7). ✅
 
 - Title: Nonviolent Communication: A Language of Life (earlier subtitle: *A Language of Compassion*)
   Author: Marshall B. Rosenberg
@@ -559,6 +558,16 @@ Considered: Tannen's *That's Not What I Meant!* was dropped because Tannen is al
   Secondary tags: 3.4, 17.3
   Why it's here: A linguist describes how different conversational styles ("rapport-talk" versus "report-talk") produce misunderstandings, so each side hears something the other never meant. Backing: research and recorded conversations. Contested: linguists such as Alice Freed say it overgeneralises about gender. Read it with Stokoe's *Talk*, which challenges the gender-difference myths.
   Verified via: https://en.wikipedia.org/wiki/You_Just_Don%27t_Understand
+
+- Title: That's Not What I Meant!: How Conversational Style Makes or Breaks Relationships
+  Author: Deborah Tannen
+  First published: 1986
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 3.7
+  Secondary tags: 3.4, 3.6
+  Why it's here: Tannen's earlier and broader book. Before gender, she shows how everyday differences in conversational style (pacing, pauses, loudness, directness, how much people overlap or interrupt) make well-meaning people seem rude, pushy or evasive to each other. Clearly different from *You Just Don't Understand*, which narrows to men and women. Backing: research (sociolinguistics) and recorded conversations. Lesser-known. Restored in the v0.9 recheck: it had been dropped only under the old same-author rule.
+  Verified via: https://en.wikipedia.org/wiki/Deborah_Tannen
 
 - Title: Talk: The Science of Conversation
   Author: Elizabeth Stokoe
