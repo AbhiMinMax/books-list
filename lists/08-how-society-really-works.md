@@ -2,7 +2,7 @@
 
 *Spirit: clear-eyed books on the hidden rules of social life: class, status, institutions, inequality, crime, media, group behaviour and cultural difference. Books that explain rather than preach; contested views are flagged and paired with alternatives.*
 
-Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3 (no `MUST_INCLUDE.md` books fall in this topic). Rule 4.3 does not apply here, but each entry still names its backing. Every subtopic includes a search for books from 2024–26 (rule 11).
+Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3; rechecked and extended to 8.9–8.11 under `TAXONOMY.md` v0.6 (no `MUST_INCLUDE.md` books fall in this topic). Rule 4.3 does not apply here, but each entry still names its backing. Every subtopic includes a search for books from 2024–26 (rule 11).
 
 Already listed elsewhere and not repeated: *Bowling Alone* (3.3); *The Status Game*, *Hierarchy in the Forest*, *The Status Syndrome* and *Anointed* (2.6); *Crowds and Power* (2.0); *Propaganda* and *Influence* (2.3); *Seeing Like a State* and *The Unaccountability Machine* (1.6); *The Secret of Our Success* and *Not by Genes Alone* (1.7); *Why Nations Fail* (6.3); *Freakonomics* (6.6); *Corruptible* (2.0).
 
@@ -135,18 +135,9 @@ Excluded under rule 3.3: Veblen's *The Theory of the Leisure Class* (1899), pre-
 
 ## 8.4 Inequality: who gets ahead and why
 
-Lesser-known quota: Deaths of Despair (1 of 4). ✅
+Lesser-known quota: Deaths of Despair, Discrimination and Disparities (2 of 5). ✅
 Recent-book search (rule 11): nothing from 2024–26 found that beats the books listed; *Poverty, by America* (Desmond, 2023) is close but repeats much of *Evicted*'s ground.
-
-- Title: Nickel and Dimed: On (Not) Getting By in America
-  Author: Barbara Ehrenreich
-  First published: 2001
-  Original language: English
-  Difficulty: Easy
-  Primary subtopic: 8.4
-  Secondary tags: 7.0, 8.1
-  Why it's here: A journalist takes low-wage jobs as a waitress, cleaner, nursing-home aide and Walmart worker and tries to live on the pay. She finds it nearly impossible, and the work far harder than outsiders assume. Backing: undercover reporting. Note: a short experiment by an outsider who could leave.
-  Verified via: https://en.wikipedia.org/wiki/Nickel_and_Dimed
+Recheck (balance): the earlier picks all explained inequality mainly through markets, landlords and policy. Added Sowell, who argues that disparities have many causes and that discrimination is only one of them, and Murray, who points to culture and family. *Nickel and Dimed* moved to "Also worth reading" because it is a short personal experiment rather than an explanation.
 
 - Title: Evicted: Poverty and Profit in the American City
   Author: Matthew Desmond
@@ -170,6 +161,26 @@ Recent-book search (rule 11): nothing from 2024–26 found that beats the books 
   Demanding, but unique (rule 3.7): it reset the global debate on inequality, and its historical data series are its lasting contribution. Caveat: critics dispute the r > g mechanism, some data, the treatment of housing as capital and the neglect of institutions.
   Verified via: https://en.wikipedia.org/wiki/Capital_in_the_Twenty-First_Century
 
+- Title: Discrimination and Disparities
+  Author: Thomas Sowell
+  First published: 2018 (revised and enlarged edition 2019)
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.4
+  Secondary tags: 6.2, 8.8
+  Why it's here: An economist challenges the assumption that unequal outcomes between groups prove discrimination. Using examples from many countries and centuries, he shows how geography, birth order, culture, age structure and history produce large gaps even where no one is discriminating, and separates real discrimination from these other causes. Backing: economic history and data, compactly argued. Note: critics say he underplays how much discrimination still shapes outcomes. Lesser-known to general readers.
+  Verified via: https://www.hachettebookgroup.com/titles/thomas-sowell/discrimination-and-disparities/9781541617834/?lens=basic-books
+
+- Title: Coming Apart: The State of White America, 1960–2010
+  Author: Charles Murray
+  First published: 2012
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 8.4
+  Secondary tags: 8.1, 8.11
+  Why it's here: Looking only at white Americans so that race cannot explain the results, a political scientist shows two classes pulling apart since 1960: an educated upper class that still marries, works and goes to church, and a new lower class where marriage, work and civic life have collapsed. He argues that the gap is about culture and core habits as much as money. Backing: survey and census data. Note: critics say he picked his data and time period selectively, and that these trends have a longer and more complicated history.
+  Verified via: https://en.wikipedia.org/wiki/Coming_Apart_(book)
+
 - Title: Deaths of Despair and the Future of Capitalism
   Authors: Anne Case, Angus Deaton
   First published: 2020
@@ -179,6 +190,9 @@ Recent-book search (rule 11): nothing from 2024–26 found that beats the books 
   Secondary tags: 14.0, 7.6, 8.1
   Why it's here: Two Princeton economists show that death rates from suicide, drug overdoses and alcohol rose sharply among Americans without a university degree. They tie this to the loss of good jobs, community and dignity, and to an expensive, extractive health system. Backing: research (mortality data). Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/Angus_Deaton
+
+### Also worth reading (8.4)
+- *Nickel and Dimed: On (Not) Getting By in America*, Barbara Ehrenreich (2001). A journalist's undercover months in low-wage jobs; vivid, but a short experiment by an outsider who could leave. Verified via: https://en.wikipedia.org/wiki/Nickel_and_Dimed
 
 ---
 
@@ -280,8 +294,9 @@ Recent-book search (rule 11): nothing from 2024–26 found that adds to these; m
 
 ## 8.7 Tribes, groups and mob behaviour
 
-Lesser-known quota: The True Believer (1 of 4). ✅
+Lesser-known quota: The True Believer (1 of 3). ✅
 Recent-book search (rule 11): nothing from 2024–26 found; most recent polarisation books are partisan commentary.
+Recheck: *Why We're Polarized* moved to 8.10, which now covers polarisation.
 Excluded under rule 3.3: Le Bon's *The Crowd* (1895; no post-1950 translation in common use). Excluded under C8: *The Lucifer Effect* (Zimbardo), built on the discredited Stanford Prison Experiment.
 
 - Title: The True Believer: Thoughts on the Nature of Mass Movements
@@ -313,16 +328,6 @@ Excluded under rule 3.3: Le Bon's *The Crowd* (1895; no post-1950 translation in
   Secondary tags: 10.0, 4.3
   Why it's here: How did middle-aged policemen from Hamburg, not fanatics, become mass murderers? Using their postwar testimony, Browning shows the power of conformity, deference and peer pressure; most could have refused without punishment, and few did. Backing: history (archival research). Content warning: describes mass killing.
   Verified via: https://en.wikipedia.org/wiki/Ordinary_Men
-
-- Title: Why We're Polarized
-  Author: Ezra Klein
-  First published: 2020
-  Original language: English
-  Difficulty: Easy
-  Primary subtopic: 8.7
-  Secondary tags: 9.0, 8.6
-  Why it's here: American politics became polarised as party identity merged with race, religion, geography and culture into "mega-identities", and the media and the political system reward the split. Backing: political-science research. Note: focused on the US and written from the centre-left.
-  Verified via: https://en.wikipedia.org/wiki/Why_We%27re_Polarized
 
 ---
 
@@ -371,3 +376,157 @@ Recent-book search (rule 11): nothing notable from 2024–26 found.
   Secondary tags: 8.1, 3.7
   Why it's here: An anthropologist turns her fieldwork methods on her own people, decoding the unwritten rules of English weather talk, queuing, pubs, humour and class. A model for seeing any culture, including your own, from outside. Backing: participant observation. Lesser-known outside Britain.
   Verified via: https://en.wikipedia.org/wiki/Kate_Fox
+
+---
+
+## 8.9 How values change: shifting norms, morality and the coarsening of culture
+
+Lesser-known quota: The Culture of Narcissism, The Rise and Triumph of the Modern Self (2 of 5). ✅
+Recent-book search (rule 11): nothing from 2024–26 found that matches these in depth; most recent books on the theme are commentary on current controversies.
+Owner's note applied: books here take cultural decline seriously and explain it. Picks favour argument and history over outrage (C8), and each states its slant.
+
+- Title: The Abolition of Man
+  Author: C. S. Lewis
+  First published: 1943
+  Original language: English
+  Difficulty: Moderate (short, but dense)
+  Primary subtopic: 8.9
+  Secondary tags: 15.0, 15.5
+  Why it's here: Three lectures, prompted by a school English textbook, arguing that teaching children that values are merely feelings produces "men without chests": people with intellect and appetite but no trained sentiments to connect them. Lewis defends objective value, shared by moral traditions across civilisations, and warns where its loss leads. Backing: philosophical argument. Note: written from a Christian thinker's standpoint, though the argument itself does not rely on Christianity.
+  Verified via: https://en.wikipedia.org/wiki/The_Abolition_of_Man
+
+- Title: The Culture of Narcissism: American Life in an Age of Diminishing Expectations
+  Author: Christopher Lasch
+  First published: 1979
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 8.9
+  Secondary tags: 8.11, 4.0
+  Why it's here: A historian who belonged to neither party argues that a culture of self-absorption, therapy and celebrity had replaced older ideals of self-reliance, duty and continuity between generations, leaving people anxious, dependent and cut off from the past. A surprise bestseller whose diagnosis reads more true now than then. Backing: cultural history and social criticism. Note: leans on psychoanalytic ideas that are now dated. Lesser-known today.
+  Verified via: https://en.wikipedia.org/wiki/The_Culture_of_Narcissism
+
+- Title: The Closing of the American Mind: How Higher Education Has Failed Democracy and Impoverished the Souls of Today's Students
+  Author: Allan Bloom
+  First published: 1987
+  Original language: English
+  Difficulty: Demanding
+  Primary subtopic: 8.9
+  Secondary tags: 15.5, 8.6
+  Why it's here: A philosopher argues that relativism, taught as open-mindedness, had left students unable to ask whether anything is true or good, and traces the idea through German philosophy into American universities and popular culture. A long-running bestseller that started the culture wars over education. Backing: philosophical and cultural argument. Note: critics found it elitist and sweeping, especially on popular music.
+  Demanding, but unique (rule 3.7): the founding statement of the case that the loss of shared standards of truth and goodness starts in education.
+  Verified via: https://en.wikipedia.org/wiki/The_Closing_of_the_American_Mind
+
+- Title: The Coddling of the American Mind: How Good Intentions and Bad Ideas Are Setting Up a Generation for Failure
+  Authors: Greg Lukianoff, Jonathan Haidt
+  First published: 2018
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.9
+  Secondary tags: 8.10, 4.5, 8.11
+  Why it's here: A free-speech lawyer and a social psychologist argue that three bad ideas (what doesn't kill you makes you weaker, trust your feelings, life is a battle between good and evil people) spread on campuses in the 2010s. Together with overprotective parenting, they argue, these ideas made a generation more fragile and intolerant. They borrow their remedy from cognitive behavioural therapy. Backing: research synthesis, data and cases. Note: critics say it overstates how widespread the campus problems are.
+  Verified via: https://en.wikipedia.org/wiki/The_Coddling_of_the_American_Mind
+
+- Title: The Rise and Triumph of the Modern Self: Cultural Amnesia, Expressive Individualism, and the Road to Sexual Revolution
+  Author: Carl R. Trueman
+  First published: 2020
+  Original language: English
+  Difficulty: Demanding (long)
+  Primary subtopic: 8.9
+  Secondary tags: 15.5, 10.0
+  Why it's here: A historian traces how the self came to be defined by inner feelings rather than by nature, family or God, from Rousseau and the Romantics through Marx, Nietzsche, Darwin and Freud, drawing heavily on Philip Rieff and Charles Taylor. He argues this explains how ideas about sex and identity that seemed unthinkable in 1960 became mainstream. Backing: intellectual history. Note: written by a Christian theologian for a mainly Christian audience. Publishers Weekly found it preachy and likely to persuade only those who already agree, while conservative reviewers praised its fairness to the thinkers it criticises. Lesser-known to general readers.
+  Demanding, but unique (rule 3.7): the most thorough history of how the modern idea of the self took shape, written by a critic of where it led.
+  Verified via: https://www.publishersweekly.com/9781433556333
+
+---
+
+## 8.10 Polarisation: political, cultural and gender divides
+
+Lesser-known quota: The Revolt of the Elites, The Road to Somewhere (2 of 4). ✅
+Recent-book search (rule 11): nothing from 2024–26 found that adds a new explanation; recent titles are mostly partisan commentary on US elections. See also *The Righteous Mind* (8.7), *The Revolt of the Public* (8.6) and *The Tyranny of Merit* (8.1).
+
+- Title: The Revolt of the Elites and the Betrayal of Democracy
+  Author: Christopher Lasch
+  First published: 1995
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 8.10
+  Secondary tags: 8.1, 9.2
+  Why it's here: Published after Lasch's death, it reverses Ortega y Gasset's fear of the masses. Lasch argues that the real threat to democracy is a mobile, meritocratic elite that has withdrawn from common life, civic duties and the places it came from, and holds ordinary people's values in contempt. It anticipated the populist revolts of the 2010s by twenty years. Backing: social criticism and history. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/The_Revolt_of_the_Elites_and_the_Betrayal_of_Democracy
+
+- Title: The Road to Somewhere: The Populist Revolt and the Future of Politics
+  Author: David Goodhart
+  First published: 2017
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.10
+  Secondary tags: 9.2, 8.1
+  Why it's here: A British journalist from the liberal left explains Brexit and the populist wave as a split between "Anywheres", mobile graduates whose identity comes from achievement, and the larger group of "Somewheres", rooted in place and valuing security and familiarity. He argues that the Anywheres' politics ignored the Somewheres' legitimate concerns about immigration, family and work. Backing: survey data and argument. Note: critics say two categories simplify a complicated picture. Lesser-known outside Britain.
+  Verified via: https://www.hurstpublishers.com/book/the-road-to-somewhere/
+
+- Title: Of Boys and Men: Why the Modern Male Is Struggling, Why It Matters, and What to Do About It
+  Author: Richard V. Reeves
+  First published: 2022
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.10
+  Secondary tags: 8.11, 8.4
+  Why it's here: Boys now trail girls at every level of education, and many men are falling behind in work and family life. A policy researcher documents the gap with data and argues that it is mostly structural, not a matter of "toxic masculinity". He also argues that neither the left, which dismisses the problem, nor the right, which looks backwards, is addressing it. Backing: research and data. Note: his remedies (such as starting boys at school a year later) are untested at scale.
+  Verified via: https://en.wikipedia.org/wiki/Of_Boys_and_Men
+
+- Title: Why We're Polarized
+  Author: Ezra Klein
+  First published: 2020
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.10
+  Secondary tags: 8.7, 9.0, 8.6
+  Why it's here: American politics became polarised as party identity merged with race, religion, geography and culture into "mega-identities", and the media and the political system reward the split. Backing: political-science research. Note: focused on the US and written from the centre-left. Read it alongside Goodhart and Lasch below, who locate the split in what elites did rather than in the right's reaction.
+  Verified via: https://en.wikipedia.org/wiki/Why_We%27re_Polarized
+
+---
+
+## 8.11 The modern malaise: loneliness, collapsing family and community, social media, and the search for meaning
+
+Lesser-known quota: The Two-Parent Privilege, Tribe (2 of 4). ✅
+Recent-book search (rule 11): added *The Anxious Generation* (Haidt, 2024). See also *Bowling Alone* (3.3), *Deaths of Despair* (8.4) and *Coming Apart* (8.4).
+
+- Title: The Two-Parent Privilege: How Americans Stopped Getting Married and Started Falling Behind
+  Author: Melissa S. Kearney
+  First published: 2023
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.11
+  Secondary tags: 8.4, 3.5
+  Why it's here: An economist, writing as a political moderate, shows that children raised by two married parents do better on almost every measure, even after accounting for income, and that the decline of marriage outside the educated class is widening inequality. She argues that it is time to say so plainly, despite discomfort on the left. Backing: economic research. Note: critics say she gives too little weight to the economic causes of falling marriage rates. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Melissa_Kearney
+
+- Title: Hillbilly Elegy: A Memoir of a Family and Culture in Crisis
+  Author: J. D. Vance
+  First published: 2016
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.11
+  Secondary tags: 8.1, 22 (Memoir)
+  Why it's here: Growing up in a struggling Ohio town with Appalachian roots, the author describes a working-class culture undone by addiction, broken families and lost work, and the grandparents and Marine Corps discipline that got him out. Read as an inside view of why communities decline: personal responsibility and culture as well as economics. Backing: personal experience. Note: critics say it overgeneralises from one family and plays down structural causes, and Appalachian writers object to its portrait of the region. The author later went into politics; the book predates that.
+  Verified via: https://en.wikipedia.org/wiki/Hillbilly_Elegy
+
+- Title: The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness
+  Author: Jonathan Haidt
+  First published: 2024
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.11
+  Secondary tags: 13.6, 4.5, 8.9
+  Why it's here: A social psychologist argues that the move from a "play-based" to a "phone-based" childhood after about 2010, combined with overprotection in the real world, caused the sharp rise in anxiety and depression among teenagers, especially girls. He proposes four norms: no smartphones before high school, no social media before 16, phone-free schools and more independent play. Backing: research synthesis. Note: critics such as Candice Odgers say much of the evidence is correlational and the effects contested, and warn of a moral panic.
+  Verified via: https://en.wikipedia.org/wiki/The_Anxious_Generation
+
+- Title: Tribe: On Homecoming and Belonging
+  Author: Sebastian Junger
+  First published: 2016
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 8.11
+  Secondary tags: 3.3, 4.6
+  Why it's here: A war reporter asks why soldiers often miss combat, why people in disasters and wartime report feeling more alive, and why colonial settlers ran off to join Native American tribes far more often than the reverse. His answer is that modern affluent life has stripped away the small, close communities humans evolved for. Very short. Backing: reporting, history and some research (reflective standard). Note: argued more by striking examples than systematic evidence. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Sebastian_Junger
