@@ -293,7 +293,7 @@ Recent-book search (rule 11): 2024–26 titles found were company or tech-founde
   Original language: English
   Difficulty: Moderate (long)
   Primary subtopic: 6.5
-  Secondary tags: 22 (Biography), 2.2
+  Secondary tags: 21 (Biography), 2.2
   Why it's here: The richest man of the industrial age, from a frugal bookkeeper to the ruthless builder of Standard Oil and then the founder of modern philanthropy. It shows how a monopoly was actually assembled. Backing: history (biography).
   Verified via: https://en.wikipedia.org/wiki/Titan:_The_Life_of_John_D._Rockefeller,_Sr.
 

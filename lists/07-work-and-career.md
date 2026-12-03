@@ -175,7 +175,7 @@ Recent-book search (rule 11): added *The Skill Code* (Beane, 2024). *The Real Wo
   Original language: English
   Difficulty: Easy
   Primary subtopic: 7.3
-  Secondary tags: 15.4, 22 (Essays)
+  Secondary tags: 15.4, 18.1
   Why it's here: A *New Yorker* writer apprentices himself to masters of drawing, baking, boxing, dancing and driving, and to stage magicians, whose phrase "the real work" means the hidden craft behind a trick. He reflects on what mastery really is. Backing: experience and reflection (reflective standard). Lesser-known.
   Verified via: https://kirkusreviews.com/book-reviews/adam-gopnik/the-real-work/print
 
