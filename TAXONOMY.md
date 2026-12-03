@@ -104,10 +104,10 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 8.6 Media, and how opinion is made
 8.7 Tribes, groups and mob behaviour
 8.8 How cultures differ
-8.9 How values change: shifting norms, morality and the coarsening (or liberation) of culture
+8.9 How values change: shifting norms, morality and the coarsening of culture
 8.10 Polarisation: political, cultural and gender divides, and how societies split
 8.11 The modern malaise: loneliness, collapsing family and community, social media, and the search for meaning
-*Note for 8.9–8.11: these are contested subjects. Include books arguing that modern societies are in decline and books arguing against that view, so the reader sees the strongest case on each side. Each entry should say which side it argues.*
+*Note for 8.9–8.11: the owner wants books that seriously document and explain social and cultural decline: coarsening norms, family and community breakdown, polarisation and their consequences. Leave out books whose main purpose is to dismiss these concerns. The quality bar still applies in full: prefer evidence, history and serious argument over polemic and outrage (C8). A cranky rant fails here just as liberal slop would.*
 
 ### 9. Politics and Geopolitics
 9.0 Overviews
