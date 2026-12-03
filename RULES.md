@@ -1,6 +1,6 @@
 # Selection Rules: Nonfiction Generalist Books
 
-Status: **DRAFT v0.3**. Items marked **[OPEN]** are not decided yet.
+Status: **DRAFT v0.4**. Items marked **[OPEN]** are not decided yet.
 
 ## 0. Purpose
 
@@ -8,6 +8,7 @@ The goal is a large list of nonfiction **generalist** books, grouped by topic an
 
 - **Generalist** means a book written for an educated reader with no special training. It is not technical or academic.
 - **Generalist does not mean mainstream.** Obscure, niche and out-of-print books are welcome.
+- **Practical and grounded.** Prefer books that help a reader understand how things actually work in real life (people, power, money, institutions, the mind) over books that survey an academic field. Topics and subtopics are organised around real-life questions, not academic disciplines.
 
 The rules are written so that an AI can apply them one at a time and give a yes/no answer for each. Wherever possible a rule is a check, not a matter of taste.
 
@@ -93,9 +94,10 @@ Influence is **not** required. Volume is controlled like this:
 - **Cap:** at most **10 books** per subtopic, and at most 10 in each topic's "Overviews" subtopic.
 - **Tier 2 topics** (15–22 in `TAXONOMY.md`) are capped at **5 books per subtopic**, with at least 1 of the 5 lesser-known, and are generated last.
 - **Priority order when there are more than 10 candidates:**
-  1. Books that cover the subtopic well, rather than touching it in passing.
-  2. Variety of angle, era, region and author background. Avoid five books making the same argument.
-  3. Lesser-known books: **at least 3 of every 10** should not be bestsellers.
+  1. Practical and grounded: books whose insight a reader can use to understand or handle real situations.
+  2. Books that cover the subtopic well, rather than touching it in passing.
+  3. Variety of angle, era, region and author background. Avoid five books making the same argument.
+  4. Lesser-known books: **at least 3 of every 10** should not be bestsellers.
 - **No padding.** Better to list 6 good books than reach 10 with weak ones.
 
 ---
@@ -131,6 +133,7 @@ These exist because AI is prone to inventing books and to drifting toward the mo
 ---
 
 ## 8. Changelog
+- v0.4: Added the practical and grounded principle, which is now the first tiebreaker. The taxonomy is now built around real-life questions.
 - v0.3: Added C8 (proportionate claims) and evidence standards by topic, with a loose standard for reflective topics. Biography and memoir are in, and their subjects need not be exceptional. The cap is now 10 per subtopic, and each topic gets an "Overviews" subtopic. The 1900 cutoff is confirmed.
 - v0.2: Added language and age rules, the food exception, volume control in place of influence, and AI rules.
 - v0.1: First draft.

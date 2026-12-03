@@ -1,243 +1,179 @@
 # Taxonomy: Topics and Subtopics
 
-Status: **DRAFT v0.1**, for review before any books are generated.
+Status: **DRAFT v0.2**, for review before any books are generated.
 
-Every topic starts with an **Overviews** subtopic, for books that cover the topic broadly. Each subtopic, including Overviews, holds at most 10 books (see `RULES.md`, Section 5).
+**Principle:** the list is organised around **real-life questions**, not academic fields. Each subtopic should read like something a person actually wants to understand, such as "why being good isn't enough". It should not read like a university course title.
 
-**Priority tiers**
-- **Tier 1 (main focus):** topics 1–14 and 23. Up to 10 books per subtopic.
-- **Tier 2 (low interest):** topics 15–22. Up to 5 books per subtopic, and these are generated last. Any of them can be dropped entirely.
-
-Totals before the tiers were applied: 23 topics, 177 subtopics including the Overviews, so up to about 1,770 books.
+- Each topic starts with an **Overviews** subtopic for books that cover the whole topic.
+- Each subtopic holds at most 10 books (`RULES.md`, Section 5).
 
 ---
 
-## 1. History (by era and theme)
-1.0 Overviews (world and big history)
-1.1 Prehistory and human origins
-1.2 Ancient world
-1.3 Medieval world
-1.4 Early modern (1450–1800)
-1.5 Long 19th century (1800–1914)
-1.6 World wars era (1914–1945)
-1.7 Post-1945 and contemporary
-1.8 War and military history
-1.9 Empires, colonialism and decolonisation
-1.10 Microhistory (one object, place or year)
+## Main topics (full subtopics)
 
-## 2. Places and Peoples (by region)
-2.0 Overviews (geography, how regions shape history)
-2.1 South Asia
-2.2 East Asia
-2.3 Southeast Asia
-2.4 Middle East and North Africa
-2.5 Sub-Saharan Africa
-2.6 Europe
-2.7 Russia, Central Asia and the Caucasus
-2.8 North America
-2.9 Latin America and the Caribbean
-2.10 Oceania and the Pacific
-2.11 Indigenous peoples worldwide
+### 1. Power and Influence
+1.0 Overviews
+1.1 How power really works
+1.2 Why being good is not enough
+1.3 Office and organisational politics
+1.4 Persuasion and influence
+1.5 Negotiation
+1.6 Manipulation, and how to spot it
+1.7 Status, hierarchy and pecking orders
+1.8 Strategy, rivalry and conflict
+1.9 Reputation, image and how others see you
 
-## 3. Science
-3.0 Overviews (how science works, the history of science)
-3.1 Physics and cosmology
-3.2 Chemistry and materials
-3.3 Evolution and the history of life
-3.4 Genetics and molecular biology
-3.5 Earth sciences
-3.6 Mathematics and numbers
-3.7 Scientists at work (discovery narratives)
+### 2. People and Relationships
+2.0 Overviews
+2.1 Reading people: motives, character and intentions
+2.2 Trust, loyalty and betrayal
+2.3 Friendship, allies and networks
+2.4 Love, attraction and marriage
+2.5 Family dynamics
+2.6 Difficult people and conflict
+2.7 Communication in practice
 
-## 4. Nature and Environment
+### 3. Understanding Yourself
+3.0 Overviews
+3.1 How your mind fools you
+3.2 Emotions, and handling them
+3.3 Ego, identity and self-deception
+3.4 Habits and willpower: what actually works
+3.5 Fear, anxiety and resilience
+3.6 Motivation, purpose and meaning
+
+### 4. Thinking Clearly and Deciding Well
 4.0 Overviews
-4.1 Animals and animal behaviour
-4.2 Plants, trees and fungi
-4.3 Oceans, rivers and water
-4.4 Climate change
-4.5 Extinction and conservation
-4.6 Nature writing and sense of place
+4.1 Decisions under uncertainty
+4.2 Risk, probability and luck in everyday life
+4.3 Spotting bad arguments, spin and propaganda
+4.4 Mental models and rules of thumb
+4.5 Forecasting and judgement
+4.6 Learning how to learn, and how to get good at things
 
-## 5. Health and the Body
+### 5. Money and Wealth
 5.0 Overviews
-5.1 History of medicine
-5.2 Disease, epidemics and public health
-5.3 The body and how it works
-5.4 Food, sleep and exercise (science-based)
-5.5 Mental illness and psychiatry
-5.6 Ageing, dying and death
-5.7 Doctors and patients (the practice of medicine)
+5.1 How money really works
+5.2 Personal finance and investing (grounded, not get-rich-quick)
+5.3 How fortunes are made and lost
+5.4 Incentives: why people do what they do
+5.5 Bubbles, crashes and crises
+5.6 Scams, frauds and cons
 
-## 6. Mind and Behaviour
+### 6. Work and Career
 6.0 Overviews
-6.1 The brain and neuroscience
-6.2 Thinking, judgement and decisions
-6.3 Emotions and personality
-6.4 Memory and learning
-6.5 Social psychology and influence
-6.6 Consciousness
-6.7 Human nature and evolutionary psychology
+6.1 How organisations really work
+6.2 Getting ahead: careers in the real world
+6.3 Mastery, skill and craft
+6.4 Building something: entrepreneurship
+6.5 Leading people
+6.6 The cost of work: burnout and what to trade off
 
-## 7. Philosophy
-7.0 Overviews (introductions and histories of philosophy)
-7.1 Ancient Western philosophy (Greek, Roman, Stoic)
-7.2 Indian philosophy
-7.3 Chinese and East Asian philosophy
-7.4 Ethics and how to live
-7.5 Existentialism and the meaning of life
-7.6 Knowledge, truth and reasoning
-7.7 Political and social philosophy
-7.8 Philosophy of mind and self
+### 7. How Society Really Works
+7.0 Overviews
+7.1 The unwritten rules of class
+7.2 Why institutions succeed or fail
+7.3 Status games and culture
+7.4 Inequality: who gets ahead and why
+7.5 Crime, corruption and the incentives behind them
+7.6 Media, and how opinion is made
+7.7 Tribes, groups and mob behaviour
 
-## 8. Religion and Spirituality
-8.0 Overviews (comparative religion)
-8.1 Hinduism
-8.2 Buddhism
-8.3 Christianity
-8.4 Islam
-8.5 Judaism
-8.6 Other traditions (Sikh, Jain, Taoist, indigenous and others)
-8.7 Mysticism and contemplative practice
-8.8 Meditation and inner life
-8.9 Religion, science and doubt
+### 8. Politics and Geopolitics
+8.0 Overviews
+8.1 How states compete (realpolitik)
+8.2 How democracies weaken, and how tyrants rise
+8.3 Revolutions and collapse
+8.4 Why wars happen
+8.5 India: politics and society
+8.6 China and the wider world
+8.7 The present world order
 
-## 9. Society and Culture
-9.0 Overviews (sociology, anthropology)
-9.1 Class and inequality
-9.2 Race, caste and ethnicity
-9.3 Gender and sexuality
-9.4 Family, marriage and childhood
-9.5 Cities and urban life
-9.6 Migration and diaspora
-9.7 Crime, punishment and justice
-9.8 Education
-9.9 Customs, rituals and everyday life
+### 9. Lessons from History
+9.0 Overviews (big-picture history)
+9.1 Rise and fall of empires and civilisations
+9.2 Leaders under pressure: decisions that shaped history
+9.3 Disasters and what went wrong
+9.4 History of India
+9.5 Ideas and inventions that changed the world
+9.6 Ordinary life in other times
 
-## 10. Politics and Power
+### 10. Human Nature
 10.0 Overviews
-10.1 Democracy and political institutions
-10.2 Authoritarianism and totalitarianism
-10.3 Geopolitics and international relations
-10.4 Revolutions, protest and social movements
-10.5 Law, rights and constitutions
-10.6 Propaganda, media and public opinion
-10.7 Terrorism, insurgency and political violence
+10.1 Where our instincts come from (evolution and behaviour)
+10.2 Why we cooperate and why we fight
+10.3 The origins of morality
+10.4 Violence and aggression
+10.5 What makes us different from other animals
 
-## 11. Economics and Money
-11.0 Overviews (introductions to economic thinking)
-11.1 History of economic ideas
-11.2 Economic history
-11.3 Globalisation and trade
-11.4 Poverty and development
-11.5 Finance, markets and crises
-11.6 Behavioural economics
+### 11. Health and the Body
+11.0 Overviews
+11.1 What actually keeps you healthy (sleep, food, movement)
+11.2 Ageing and longevity
+11.3 Being a smart patient: how medicine really works
+11.4 Mental health
+11.5 Facing death and dying
 
-## 12. Business and Work
+### 12. Science for Curious Minds
 12.0 Overviews
-12.1 Company histories
-12.2 Founders and entrepreneurship
-12.3 Management and organisations
-12.4 The nature of work
-12.5 Innovation and strategy
-12.6 Corporate scandals and fraud
+12.1 How the universe works
+12.2 Life and evolution
+12.3 The brain
+12.4 How we know what we know (how science works)
+12.5 Technology, AI and the future
+12.6 Climate and the planet
 
-## 13. Technology
-13.0 Overviews (history of technology)
-13.1 Inventions and engineering
-13.2 Computing and the internet
-13.3 Artificial intelligence
-13.4 Technology and society
-13.5 Space exploration
-13.6 Energy
+### 13. Philosophy for Living
+13.0 Overviews
+13.1 Stoics and classical wisdom
+13.2 Indian wisdom (Gita, Upanishads, Buddhist thought)
+13.3 Chinese wisdom (Tao, Confucius, Zen)
+13.4 Meaning, mortality and the good life
+13.5 Ethics in real life: hard choices
 
-## 14. Language and Communication
-14.0 Overviews (how language works)
-14.1 Origins and history of languages
-14.2 Words, etymology and meaning
-14.3 Writing and style
-14.4 Translation
-14.5 Reading, books and libraries
+### 14. Spirituality and Religion
+14.0 Overviews
+14.1 Understanding the world's religions
+14.2 Hindu traditions
+14.3 Buddhism in practice
+14.4 Meditation and contemplative practice
+14.5 Mystics and seekers
+14.6 Faith, doubt and the sacred
 
-## 15. Arts and Creativity
-15.0 Overviews (art history, creativity)
-15.1 Painting and visual art
-15.2 Music
-15.3 Architecture and design
-15.4 Film and photography
-15.5 Literature and criticism
-15.6 Theatre, dance and performance
-15.7 Craft and making
+### 15. Language and Communication
+15.0 Overviews
+15.1 Writing clearly
+15.2 Speaking, storytelling and presence
+15.3 How language shapes thought
 
-## 16. Food and Drink
+### 16. Essays and Ideas
 16.0 Overviews
-16.1 Food history
-16.2 Food science and cooking (readable cookbooks qualify, see RULES 3.4)
-16.3 Regional cuisines and food cultures
-16.4 Drinks (tea, coffee, wine, spirits)
-16.5 Agriculture and food systems
-
-## 17. Biography
-17.0 Overviews (group biographies, the art of biography)
-17.1 Political and national leaders
-17.2 Scientists and inventors
-17.3 Artists, writers and musicians
-17.4 Spiritual and moral figures
-17.5 Business figures
-17.6 Explorers and adventurers
-17.7 Ordinary and lesser-known lives
-
-## 18. Autobiography and Memoir
-18.0 Overviews (classic autobiographies)
-18.1 Childhood and coming of age
-18.2 Illness, disability and recovery
-18.3 War, prison and survival
-18.4 Immigration and identity
-18.5 Work and vocation
-18.6 Spiritual and inner journeys
-18.7 Family and relationships
-
-## 19. Travel and Exploration
-19.0 Overviews
-19.1 Travel writing
-19.2 Exploration and expeditions
-19.3 Mountains, poles and extreme adventure
-19.4 Maps and geography
-19.5 Walking and journeys on foot
-
-## 20. Sports and Games
-20.0 Overviews
-20.1 Sports narratives and history
-20.2 Cricket
-20.3 Football
-20.4 Chess and games of mind
-20.5 Endurance and the athletic body
-
-## 21. Living Well (practical wisdom, must pass C8)
-21.0 Overviews
-21.1 Love, friendship and relationships
-21.2 Parenting
-21.3 Personal finance
-21.4 Attention, habits and time
-21.5 Learning and thinking well
-21.6 Solitude, rest and slowing down
-
-## 22. Reportage and True Stories
-22.0 Overviews (classics of narrative journalism)
-22.1 Investigative journalism and exposés
-22.2 True crime
-22.3 Disasters and accidents
-22.4 Scams, frauds and hoaxes
-22.5 Life in other worlds (immersion reporting)
-
-## 23. Essays and Ideas
-23.0 Overviews (wide-ranging essay collections)
-23.1 Personal essays
-23.2 Essays on culture and society
-23.3 Big-picture idea books (crossing several fields)
+16.1 Personal essays
+16.2 Essays on culture and society
+16.3 Big-picture idea books
 
 ---
 
-## Open questions
-- Should any topic be added, merged or dropped?
-- Cricket and Football each have their own subtopic. Should other sports get one?
-- Regional history: should it sit under Places and Peoples (by region) or under History (by era)? For now a book goes to whichever it fits better, and the other becomes its secondary tag.
+## Minor topics (Overviews only, up to 10 books each)
+17. Arts and Creativity
+18. Food and Drink
+19. Biography
+20. Memoir
+21. Travel and Exploration
+22. Sports and Games
+23. Reportage and True Stories
+
+---
+
+Totals: 16 main topics with 113 subtopics including Overviews, plus 7 minor topics, so up to about 1,200 books.
+
+## What changed from v0.1
+- Subtopics are now real-life questions instead of academic categories.
+- Two new topics: **Power and Influence** and **People and Relationships**.
+- Topics that were academic fields were folded into the life-question topics:
+  - Economics went into Money and Wealth, and How Society Really Works.
+  - Business went into Work and Career.
+  - Nature and Technology went into Science for Curious Minds.
+  - Living Well was split across Understanding Yourself, Thinking Clearly, and People and Relationships.
+- Regional history was cut down to India and China only. A regional book now goes under the question it answers.
+- Topics 15 to 22 of v0.1 became Overviews-only minor topics.
