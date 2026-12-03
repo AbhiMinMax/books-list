@@ -365,3 +365,361 @@ Considered: *Pre-Suasion* (Cialdini) was dropped because it overlaps with *Influ
   Secondary tags: 17.2, 10.5
   Why it's here: A lively history of rhetoric that takes apart famous speeches, by heroes and villains alike, to show how they actually work. Backing: history and close analysis. Lesser-known.
   Verified via: https://www.publishersweekly.com/9780465031054
+
+---
+
+## 2.4 Negotiation and bargaining
+
+Lesser-known quota: Shell, Malhotra & Bazerman, Wheeler (3 of 6). ✅
+Considered: *Getting Past No* (Ury) was dropped because it overlaps with *Getting to Yes*.
+
+- Title: Getting to Yes: Negotiating Agreement Without Giving In
+  Authors: Roger Fisher, William Ury (Bruce Patton added in later editions)
+  First published: 1981
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.4
+  Secondary tags: 3.6
+  Why it's here: The Harvard Negotiation Project's classic. Separate the people from the problem, focus on interests rather than positions, and know your best alternative to a deal. Backing: research and practice. Read it together with Voss, whose book argues against it.
+  Verified via: https://en.wikipedia.org/wiki/Getting_to_yes
+
+- Title: Never Split the Difference: Negotiating As If Your Life Depended On It
+  Authors: Chris Voss, Tahl Raz
+  First published: 2016
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.4
+  Secondary tags: 3.1, 2.3
+  Why it's here: The FBI's former lead hostage negotiator argues that real negotiation is emotional, not rational. He gives tactics such as tactical empathy, mirroring and labelling. Backing: experience. It is largely a reaction against *Getting to Yes*.
+  Verified via: https://en.wikipedia.org/wiki/List_of_books_about_negotiation
+
+- Title: Bargaining for Advantage: Negotiation Strategies for Reasonable People
+  Author: G. Richard Shell
+  First published: 1999
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.4
+  Secondary tags: 2.7
+  Why it's here: Wharton's negotiation director on the six foundations of bargaining, including leverage and the other side's interests. He adapts them to your natural style instead of forcing one method. "Those who expect more get more." Backing: research and teaching. Lesser-known.
+  Verified via: https://knowledge.wharton.upenn.edu/article/whats-your-best-offer/
+
+- Title: Negotiation Genius
+  Authors: Deepak Malhotra, Max H. Bazerman
+  First published: 2007
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.4
+  Secondary tags: 4.1, 5.1
+  Why it's here: Two Harvard Business School professors on the mental biases that ruin negotiations, and how to deal with lies, threats and negotiating from a weak position. Backing: decades of behavioural research. Won the CPR award for outstanding book. Lesser-known.
+  Verified via: https://www.pon.harvard.edu/shop/negotiation-geniushow-to-overcome-obstacles-and-achieve-brilliant-results-at-the-bargaining-table-and-beyond/
+
+- Title: You Can Negotiate Anything
+  Author: Herb Cohen
+  First published: 1980
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.4
+  Secondary tags: 2.0
+  Why it's here: A negotiator who advised U.S. presidents and the FBI. He argues that every negotiation turns on information, time and power, and that power is largely a matter of perception. Backing: experience. The title over-promises (a C8 flag), but the content stays within what the author did himself.
+  Verified via: https://en.wikipedia.org/wiki/Herb_Cohen_(negotiator)
+
+- Title: The Art of Negotiation: How to Improvise Agreement in a Chaotic World
+  Author: Michael Wheeler
+  First published: 2013
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.4
+  Secondary tags: 5.1
+  Why it's here: A Harvard professor argues that real negotiations are too fluid for fixed plans. Good negotiators improvise like jazz musicians, and this is an alternative to both "win-win" and hardball. Backing: research and interviews with practitioners. Lesser-known.
+  Verified via: https://www.publishersweekly.com/9781451690422
+
+---
+
+## 2.5 Manipulation, deception and how to spot them
+
+Lesser-known quota: Without Conscience, In Sheep's Clothing, Telling Lies (3 of 7). ✅
+
+- Title: Snakes in Suits: When Psychopaths Go to Work
+  Authors: Paul Babiak, Robert D. Hare
+  First published: 2006
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.5
+  Secondary tags: 2.2, 3.6
+  Why it's here: How corporate psychopaths charm, manipulate and climb, and how to recognise their pattern of assessment, manipulation and abandonment. Backing: research. Hare created the standard psychopathy checklist.
+  Verified via: https://en.wikipedia.org/wiki/Snakes_in_Suits
+
+- Title: Without Conscience: The Disturbing World of the Psychopaths Among Us
+  Author: Robert D. Hare
+  First published: 1993
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.5
+  Secondary tags: 11.4, 3.1
+  Why it's here: The leading researcher on psychopathy explains what psychopaths are, how they think and why charm is their main weapon. It is the foundation for every other book in this subtopic. Backing: decades of clinical research. Lesser-known compared with its spin-offs.
+  Verified via: https://en.wikipedia.org/wiki/Without_Conscience
+
+- Title: The Sociopath Next Door
+  Author: Martha Stout
+  First published: 2005
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.5
+  Secondary tags: 3.6, 3.2
+  Why it's here: A Harvard clinical psychologist on everyday people without conscience. They are usually not violent, just ruthless, and they use pity and guilt as tools. Backing: clinical experience. Caveat: her "1 in 25" prevalence figure is an estimate and is disputed.
+  Verified via: https://en.wikipedia.org/wiki/Martha_Stout
+
+- Title: In Sheep's Clothing: Understanding and Dealing with Manipulative People
+  Author: George K. Simon
+  First published: 1996
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.5
+  Secondary tags: 3.6, 3.5
+  Why it's here: A practical field guide to "covert aggression", the quiet manipulators who use guilt, playing the victim, vagueness and feigned innocence. It names tactics most people feel but can't put a name to. Kept under 4.2a. **Unique:** a clear catalogue of manipulation tactics. **Limits:** it rests on the author's clinical experience, and "covert aggression" is his own framework, not a formal diagnosis. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/George_K._Simon
+
+- Title: The Confidence Game: Why We Fall for It . . . Every Time
+  Author: Maria Konnikova
+  First published: 2016
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.5
+  Secondary tags: 6.8, 4.1
+  Why it's here: The psychology of the con, stage by stage, from the first approach to the final "blow-off". It shows why intelligent people get taken. Backing: research and real cases.
+  Verified via: https://en.wikipedia.org/wiki/Maria_Konnikova
+
+- Title: Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage
+  Author: Paul Ekman
+  First published: 1985
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.5
+  Secondary tags: 3.1
+  Why it's here: The pioneer of facial-expression research on how lies leak through the face, voice and body. He is equally clear about how often lie-catchers get it wrong. Backing: research. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Paul_Ekman
+
+- Title: The Gift of Fear: Survival Signals That Protect Us from Violence
+  Author: Gavin de Becker
+  First published: 1997
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.5
+  Secondary tags: 4.5, 3.1
+  Why it's here: A threat-assessment expert on the warning signs predators use, such as forced teaming, too many details and refusing to take no, and why you should trust your gut over politeness. Backing: decades of professional cases.
+  Verified via: https://en.wikipedia.org/wiki/The_Gift_of_Fear
+
+---
+
+## 2.6 Status, hierarchy and pecking orders
+
+Lesser-known quota: Hierarchy in the Forest, Somebodies and Nobodies, The Status Syndrome (3 of 6). ✅
+Excluded under rule 3.3: Veblen's *The Theory of the Leisure Class* (English, 1899).
+
+- Title: The Status Game: On Social Position and How We Use It
+  Author: Will Storr
+  First published: 2021
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.6
+  Secondary tags: 8.3, 11.1
+  Why it's here: Argues that the hunger for status drives much of human behaviour, and distinguishes three games people play for it: dominance, virtue and success. Backing: research and reporting. Cross-disciplinary.
+  Verified via: https://en.wikipedia.org/wiki/Will_Storr
+
+- Title: Status Anxiety
+  Author: Alain de Botton
+  First published: 2004
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.6
+  Secondary tags: 4.6, 15.4
+  Why it's here: Why we worry so much about what others think of our position, and what philosophy, art, religion and bohemian life have offered as ways out. A reflective counterweight to the tactical books. Backing: argument and history (reflective standard).
+  Verified via: https://en.wikipedia.org/wiki/Status_Anxiety
+
+- Title: The Status Syndrome: How Social Standing Affects Our Health and Longevity
+  Author: Michael Marmot
+  First published: 2004
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.6
+  Secondary tags: 14.0, 8.4
+  Why it's here: The Whitehall studies found that civil servants lower in the hierarchy die younger. This holds even when they are not poor. Status gets into the body. Backing: large-scale epidemiological research. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Michael_Marmot
+
+- Title: Hierarchy in the Forest: The Evolution of Egalitarian Behavior
+  Author: Christopher Boehm
+  First published: 1999
+  Original language: English
+  Difficulty: Demanding
+  Primary subtopic: 2.6
+  Secondary tags: 11.2, 11.3
+  Why it's here: Hunter-gatherers were egalitarian because the group actively pulled down would-be bullies through ridicule, exile or worse. They were not naturally nice. Unique (rule 3.7): it is the key book on how humans hold dominance in check. Published by Harvard University Press but written for a wider audience. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Christopher_Boehm
+
+- Title: Somebodies and Nobodies: Overcoming the Abuse of Rank
+  Author: Robert W. Fuller
+  First published: 2003
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.6
+  Secondary tags: 8.1, 3.6
+  Why it's here: Coins "rankism", meaning the abuse of rank in families, workplaces and schools, and argues that it underlies much of everyday humiliation. Kept under 4.2a. **Unique:** it names a pattern that is everywhere but rarely discussed. **Limits:** it is an argument from a former college president's experience, not research. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Robert_W._Fuller
+
+- Title: The Elephant in the Brain: Hidden Motives in Everyday Life
+  Authors: Kevin Simler, Robin Hanson
+  First published: 2018
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.6
+  Secondary tags: 1.0, 4.3, 8.3
+  Why it's here: Argues that a great deal of behaviour, including charity, education, medicine, art and conversation, is really about signalling status and loyalty, and that we hide this even from ourselves. Strongly cross-disciplinary. Backing: research across fields. Some of its claims are contested.
+  Verified via: https://en.wikipedia.org/wiki/The_Elephant_in_the_Brain
+
+---
+
+## 2.7 Rivalry, competition and strategic conflict
+
+Lesser-known quota: Liddell Hart, Coram's *Boyd*, Schelling, Freedman (4 of 8). ✅
+Considered: *The 33 Strategies of War* (Greene) was dropped because Greene is already listed in 2.0.
+
+- Title: The Art of War
+  Author: Sun Tzu
+  First published: c. 5th century BCE
+  Original language: Classical Chinese
+  Translator / edition: Samuel B. Griffith, Oxford University Press, 1963
+  Difficulty: Easy
+  Primary subtopic: 2.7
+  Secondary tags: 2.1, 15.3
+  Why it's here: The oldest and shortest guide to winning without fighting: know the enemy and yourself, use deception, strike where they are weak. Griffith was a Marine general, and his translation comes with useful context.
+  Verified via: https://en.wikipedia.org/wiki/The_Art_of_War
+
+- Title: On War
+  Author: Carl von Clausewitz
+  First published: 1832 (*Vom Kriege*, published after his death)
+  Original language: German
+  Translator / edition: Michael Howard and Peter Paret, Princeton University Press, 1976
+  Difficulty: Demanding
+  Primary subtopic: 2.7
+  Secondary tags: 9.4
+  Why it's here: The deepest Western treatment of conflict: war as politics by other means, the "fog" and "friction" that wreck plans, and the centre of gravity. Unique (rule 3.7): many later strategy books reduce it to slogans. The Howard–Paret translation is the standard.
+  Verified via: https://en.wikipedia.org/wiki/On_War
+
+- Title: The Strategy of Conflict
+  Author: Thomas C. Schelling
+  First published: 1960
+  Original language: English
+  Difficulty: Demanding
+  Primary subtopic: 2.7
+  Secondary tags: 2.4, 5.1
+  Why it's here: A Nobel economist on threats, commitments and bargaining. It shows why tying your own hands can make you stronger, and how people coordinate without talking. Unique (rule 3.7): the source of ideas that most negotiation and deterrence books borrow. Mostly prose, with little maths. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Thomas_Schelling
+
+- Title: Thinking Strategically: The Competitive Edge in Business, Politics, and Everyday Life
+  Authors: Avinash Dixit, Barry Nalebuff
+  First published: 1991
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.7
+  Secondary tags: 5.1, 6.2
+  Why it's here: Game theory without the equations: credible threats, commitment and thinking ahead, illustrated through business, sport and everyday rivalries. An easier way into Schelling's ideas. Backing: economics research.
+  Verified via: https://en.wikipedia.org/wiki/Avinash_Dixit
+
+- Title: Strategy: A History
+  Author: Lawrence Freedman
+  First published: 2013
+  Original language: English
+  Difficulty: Moderate (long)
+  Primary subtopic: 2.7
+  Secondary tags: 10.5, 1.0
+  Why it's here: How people have thought about strategy, from the Bible and the Greeks through generals, revolutionaries and CEOs. Its argument is that strategy is a running "script" you keep adjusting, not a master plan. Cross-disciplinary. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Lawrence_Freedman
+
+- Title: The Book of Five Rings
+  Author: Miyamoto Musashi
+  First published: written 1643–1645
+  Original language: Japanese
+  Translator / edition: Thomas Cleary (2005) or Victor Harris (1974)
+  Difficulty: Moderate
+  Primary subtopic: 2.7
+  Secondary tags: 7.3, 15.3
+  Why it's here: The undefeated swordsman's notes on timing, rhythm and seeing an opponent's intention. They read as much about mastery and strategy in any contest as about swordsmanship. Short.
+  Verified via: https://en.wikipedia.org/wiki/The_Book_of_Five_Rings
+
+- Title: Boyd: The Fighter Pilot Who Changed the Art of War
+  Author: Robert Coram
+  First published: 2002
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.7
+  Secondary tags: 19 (Biography), 2.2
+  Why it's here: The life of John Boyd, creator of the OODA loop (observe, orient, decide, act), and his decades-long battles with the Pentagon bureaucracy. It is a lesson in competitive tempo and in what being right but powerless costs. Backing: biography and reporting. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/John_Boyd_(military_strategist)
+
+- Title: Strategy (Strategy: The Indirect Approach)
+  Author: B. H. Liddell Hart
+  First published: 1954
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.7
+  Secondary tags: 10.2
+  Why it's here: Surveys 2,500 years of campaigns and argues that winners usually avoid the head-on clash and strike where the opponent least expects. A big-picture thesis drawn from history. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/B._H._Liddell_Hart
+
+---
+
+## 2.8 Perception, reputation and image
+
+Lesser-known quota: Boorstin, *The Reputation Game*, *Face Value* (3 of 5). ✅
+Excluded under C8: *Presence* (Amy Cuddy), because its "power posing" findings failed to replicate.
+Not verified, so left out: *Compelling People* (Neffinger & Kohut).
+
+- Title: The Presentation of Self in Everyday Life
+  Author: Erving Goffman
+  First published: 1956 (UK); 1959 (US)
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.8
+  Secondary tags: 8.3, 3.7
+  Why it's here: Social life as theatre: everyone performs, with a "front stage" and a "backstage", managing the impression they give. A sociology classic that reads like sharp observation, not a textbook.
+  Verified via: https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life
+
+- Title: The Image: A Guide to Pseudo-events in America
+  Author: Daniel J. Boorstin
+  First published: 1962
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.8
+  Secondary tags: 8.6
+  Why it's here: Introduced "pseudo-events" (press conferences and staged happenings) and the celebrity as "a person who is known for his well-knownness". It shows how image replaced reality decades before social media. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/The_Image:_A_Guide_to_Pseudo-events_in_America
+
+- Title: So You've Been Publicly Shamed
+  Author: Jon Ronson
+  First published: 2015
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.8
+  Secondary tags: 8.7, 8.6
+  Why it's here: Ronson meets people whose reputations were destroyed overnight by online mobs, and what happened to them afterwards. A vivid lesson in how quickly reputation can turn. Backing: reporting.
+  Verified via: https://en.wikipedia.org/wiki/So_You%27ve_Been_Publicly_Shamed
+
+- Title: The Reputation Game: The Art of Changing How People See You
+  Authors: David Waller, Rupert Younger
+  First published: 2017
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.8
+  Secondary tags: 2.2, 6.5
+  Why it's here: The director of Oxford's Centre for Corporate Reputation and his co-author on how reputations are built through networks, narratives and handling crises. Examples range from Jay-Z to Bernie Madoff to BP's handling of its oil spill. Backing: research and interviews. Lesser-known.
+  Verified via: https://www.publishersweekly.com/978-1-78607-0-715
+
+- Title: Face Value: The Irresistible Influence of First Impressions
+  Author: Alexander Todorov
+  First published: 2017
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.8
+  Secondary tags: 4.1, 3.1
+  Why it's here: People judge competence, trustworthiness and dominance from faces in a split second, and they are usually wrong. A Princeton psychologist on why first impressions matter so much and mean so little. Backing: research. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/Alexander_Todorov
