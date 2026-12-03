@@ -67,8 +67,9 @@ Recent-book search (rule 11): *Chokepoints* (Fishman, 2025) is placed in 9.7. Ki
 
 ## 9.2 How democracies weaken, and how tyrants rise
 
-Lesser-known quota: Spin Dictators, The Road to Serfdom (2 of 6). ✅
+Lesser-known quota: Spin Dictators, The Road to Serfdom, The Captive Mind (3 of 5). ✅
 Recent-book search (rule 11): 2024–26 books on this theme were mostly tied to current US politics; none added that clearly beats those listed.
+Recheck (balance): this subtopic now covers threats to freedom from both directions: elected strongmen and information control (Levitsky & Ziblatt, Guriev & Treisman), central planning (Hayek), and the intellectual seduction of communism (Miłosz), with Arendt on both Nazism and Stalinism. Considered and not kept as top picks: Snyder's *On Tyranny* (2017) and Applebaum's *Twilight of Democracy* (2020). Both are readable, but they were written as responses to current partisan politics and read more as advocacy than analysis.
 
 - Title: How Democracies Die
   Authors: Steven Levitsky, Daniel Ziblatt
@@ -90,26 +91,6 @@ Recent-book search (rule 11): 2024–26 books on this theme were mostly tied to 
   Why it's here: Today's autocrats (Putin before 2022, Orbán, Chávez, Erdoğan) rule less by terror than by manipulating information and faking democracy, which is cheaper and more stable. An economist and a political scientist show how, with data. Backing: research. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/Spin_Dictators
 
-- Title: On Tyranny: Twenty Lessons from the Twentieth Century
-  Author: Timothy Snyder
-  First published: 2017
-  Original language: English
-  Difficulty: Easy
-  Primary subtopic: 9.2
-  Secondary tags: 10.0, 15.5
-  Why it's here: A historian of Nazi Germany and the Soviet Union distils short lessons for citizens: don't obey in advance, defend institutions, be wary of paramilitaries, believe in truth. Very short. Backing: history (reflective standard). Note: written in response to the Trump election, and critics on the right see it as partisan.
-  Verified via: https://en.wikipedia.org/wiki/On_Tyranny
-
-- Title: Twilight of Democracy: The Seductive Lure of Authoritarianism
-  Author: Anne Applebaum
-  First published: 2020
-  Original language: English
-  Difficulty: Easy
-  Primary subtopic: 9.2
-  Secondary tags: 8.7, 9.7
-  Why it's here: A historian and journalist asks why some of her own former friends on the centre-right in Poland, Hungary, Britain and the US moved towards nationalist, illiberal politics. She points to resentment, the appeal of simplicity and the ambitions of intellectuals. Backing: reporting and personal observation. Note: told from inside one political circle.
-  Verified via: https://en.wikipedia.org/wiki/Twilight_of_Democracy
-
 - Title: The Road to Serfdom
   Author: Friedrich A. Hayek
   First published: 1944
@@ -117,8 +98,19 @@ Recent-book search (rule 11): 2024–26 books on this theme were mostly tied to 
   Difficulty: Moderate
   Primary subtopic: 9.2
   Secondary tags: 6.2, 15.5
-  Why it's here: Written in wartime London, Hayek's argument that comprehensive economic planning concentrates power and leads, step by step, to the loss of political freedom. The classic warning from the free-market side, balancing the books above. Backing: argument (political economy). Note: critics argue that mixed economies and welfare states have not led to tyranny as he feared. Lesser-known to general readers today.
+  Why it's here: Written in wartime London, Hayek's argument that comprehensive economic planning concentrates power and leads, step by step, to the loss of political freedom. The classic warning from the free-market side, balancing the books on elected strongmen. Backing: argument (political economy). Note: critics argue that mixed economies and welfare states have not led to tyranny as he feared. Lesser-known to general readers today.
   Verified via: https://en.wikipedia.org/wiki/The_Road_to_Serfdom
+
+- Title: The Captive Mind
+  Author: Czesław Miłosz
+  First published: 1953
+  Original language: Polish (*Zniewolony umysł*)
+  Translator / edition: Jane Zielonko (English, 1953)
+  Difficulty: Moderate
+  Primary subtopic: 9.2
+  Secondary tags: 15.5, 8.7, 10.0
+  Why it's here: A Polish poet who served the new communist government, then defected in 1951, describes how talented, decent intellectuals talked themselves into serving Stalinism: the pull of a total system that seems to own history, and the double life ("Ketman") they led inside it. An insider's account of how minds give in to tyranny from the left, which balances the books above. Won Miłosz wide notice years before his Nobel Prize. Backing: first-hand experience and literary portraits of real people. Lesser-known to general readers today.
+  Verified via: https://en.wikipedia.org/wiki/The_Captive_Mind
 
 - Title: The Origins of Totalitarianism
   Author: Hannah Arendt
@@ -201,8 +193,9 @@ Recent-book search (rule 11): *War and Power* (2025) is already in 2.7; nothing 
 
 ## 9.5 India: politics and society
 
-Lesser-known quota: When Crime Pays, The Idea of India (2 of 6). ✅
-Recent-book search (rule 11): added *A Sixth of Humanity* (Kapur & Subramanian, 2025). Considered but not verified in enough depth to judge: Rahul Bhatia's *The New India* (2024), a critical account of the Hindu nationalist movement, and Abhishek Choudhary's work on Vajpayee and the rise of the BJP. A balanced pairing of the two would suit a future update.
+Lesser-known quota: When Crime Pays, The Idea of India, The RSS: A View to the Inside (3 of 8). ✅
+Recent-book search (rule 11): added *A Sixth of Humanity* (Kapur & Subramanian, 2025). Considered and not added: Rahul Bhatia's *The New India* (2024), a hostile account of the Hindu nationalist movement that reads more as advocacy than analysis.
+Recheck (balance): the earlier picks leaned towards the liberal-secular, Nehruvian reading of India (Guha, Khilnani, Sen). Added two books that take the other side seriously: a scholarly inside account of the RSS and J. Sai Deepak's civilisational critique of the Constitution's colonial roots. Each entry states its slant, so readers can weigh them against each other.
 
 - Title: India After Gandhi: The History of the World's Largest Democracy
   Author: Ramachandra Guha
@@ -254,6 +247,27 @@ Recent-book search (rule 11): added *A Sixth of Humanity* (Kapur & Subramanian, 
   Why it's here: Why do Indian voters elect candidates facing serious criminal charges? Using affidavits from tens of thousands of candidates, fieldwork and surveys, a political scientist shows that parties prize such candidates for their money, and voters often value them as people who get things done where the state is weak. Backing: research. Lesser-known.
   ⚠️ Borderline on rule 3.1: a university press book, but widely reviewed and written for general readers.
   Verified via: https://en.wikipedia.org/wiki/When_Crime_Pays:_Money_and_Muscle_in_Indian_Politics
+
+- Title: The RSS: A View to the Inside
+  Authors: Walter K. Andersen, Shridhar D. Damle
+  First published: 2018
+  Original language: English
+  Difficulty: Moderate (long)
+  Primary subtopic: 9.5
+  Secondary tags: 8.7, 9.2
+  Why it's here: Two scholars who have studied the Rashtriya Swayamsevak Sangh since the 1980s describe how India's largest volunteer organisation actually works: its daily shakhas, its family of affiliates from trade unions to schools, its relationship with the BJP, and how it has changed as it gained power. It explains a movement that most English-language books on India treat only from the outside, and mostly with hostility. Backing: decades of research, interviews and access. Note: several reviewers find it too sympathetic to its subject and light on the movement's critics. Lesser-known outside India.
+  Verified via: https://penguin.co.in/book/non-fiction/rss-2/
+
+- Title: India, That Is Bharat: Coloniality, Civilisation, Constitution
+  Author: J. Sai Deepak
+  First published: 2021
+  Original language: English
+  Difficulty: Demanding (long)
+  Primary subtopic: 9.5
+  Secondary tags: 10.0, 15.5
+  Why it's here: A Supreme Court lawyer argues that European colonialism, and Middle Eastern conquest before it, left a "coloniality" in how Indians see themselves, and that the Constitution grew out of British-made frameworks such as the Government of India Acts rather than from Indic civilisation. Densely sourced, it is the most serious statement of the civilisational view, first of a trilogy. Backing: legal and historical argument with extensive citation. Note: an openly argumentative case for one side. Read it alongside Khilnani's *The Idea of India* for the opposing view.
+  Demanding, but unique (rule 3.7): the fullest book-length case for the civilisational reading of India's founding, a view most lists leave out.
+  Verified via: https://research.jgu.edu.in/book-review-india-that-is-bharat-breaking-out-of-the-postcolonial-rut/
 
 - Title: A Sixth of Humanity: Independent India's Development Odyssey
   Authors: Devesh Kapur, Arvind Subramanian
