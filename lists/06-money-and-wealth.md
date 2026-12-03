@@ -2,7 +2,7 @@
 
 *Spirit: clear, grounded books on what money is, how economies and markets really behave, why some people and nations get rich, and how ordinary people can avoid being fleeced. No get-rich-quick books.*
 
-Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3; rechecked and extended to 6.9–6.15 under `TAXONOMY.md` v0.6, which also brings in one `MUST_INCLUDE.md` book (*The Almanack of Naval Ravikant*, 6.9). Rule 4.3 applies: every "Why it's here" line names its backing, and red flags are stated. Every subtopic includes a search for books from 2024–26 (rule 11).
+Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3; rechecked and extended to 6.9–6.15 under `TAXONOMY.md` v0.6 and to 6.16 under v0.7, which also brings in one `MUST_INCLUDE.md` book (*The Almanack of Naval Ravikant*, 6.9). Rule 4.3 applies: every "Why it's here" line names its backing, and red flags are stated. Every subtopic includes a search for books from 2024–26 (rule 11).
 
 Already listed elsewhere and not repeated: *Economics in One Lesson* (1.6), *The Origin of Wealth* (1.7), *The Unaccountability Machine* (1.6), *Fifty Inventions That Shaped the Modern Economy* (1.8); *Against the Gods*, *Fooled by Randomness*, *Success and Luck* and *On the Edge* (5.2); *Poor Charlie's Almanack* (5.4); *Scarcity* (4.4); *Charlatans* and *The Confidence Game* (2.5); *Barbarians at the Gate* (2.2); *Zero to One*, *The Lean Startup* and *The Hard Thing About Hard Things* (7.4); *Getting to Yes* and *Never Split the Difference* (2.4); *How to Win Friends and Influence People* (3.0); *Influence* (2.3).
 
@@ -816,3 +816,72 @@ Recent-book search (rule 11): Mukherjea and Desai's *The Art of Enduring* (Septe
   Secondary tags: 6.13, 7.4
   Why it's here: Twenty Indian founders who built businesses without elite degrees, told in their own words in Bansal's conversational Hinglish style. Grouped under jugaad (making do), junoon (obsession) and zubaan (creative talent). A bestseller that showed young Indians that entrepreneurship was not only for IIM graduates. Backing: interviews. Note: inspirational in tone and largely uncritical. A reviewer noted it tells stories rather than drawing out lessons, and the sample is only of those who succeeded.
   Verified via: https://en.wikipedia.org/wiki/Rashmi_Bansal
+
+---
+
+## 6.16 Spotting and exploiting arbitrage
+
+Lesser-known quota: A Man for All Markets, The Great Convergence, The Globotics Upheaval (3 of 6). ✅
+Recent-book search (rule 11): 2025–26 titles with "arbitrage" in the name were self-published ebooks promising passive income from AI prompts, retail flips and crypto spreads; all fail C8, and none was added. Considered and not added: *The 4-Hour Workweek* (Ferriss, 2007), which popularised "geoarbitrage" but rests on exaggerated claims (rule 4.3 red flag).
+Taxonomy note applied: legal and ethical gaps only; fraud is in 6.8. Books range across sport, gambling, global labour and AI as well as markets, and each shows why the gap existed and how it closed. See also *The Dhandho Investor* (6.13), *The Box* (1.8), *When Genius Failed* (6.5, an arbitrage that blew up) and *The Undercover Economist* (6.2).
+
+- Title: Moneyball: The Art of Winning an Unfair Game
+  Author: Michael Lewis
+  First published: 2003
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.16
+  Secondary tags: 5.3, 7.4
+  Why it's here: The best book on arbitrage outside finance. A baseball team with one of the smallest budgets wins by buying what the market underprices. Statistics showed that getting on base mattered more than the traditional measures scouts valued, so players with that skill were cheap. The gap existed because the people doing the valuing all came from the same background and shared the same habits. It closed once rivals copied the method, and high on-base players became expensive. Backing: reporting, later tested by economists. Note: economists Hakes and Sauer confirmed the mispricing and found it disappeared quickly after the book. A later study argued the market was efficient all along. Reviewers say Lewis overstates the case in places.
+  Verified via: https://en.wikipedia.org/wiki/Moneyball
+
+- Title: A Man for All Markets: From Las Vegas to Wall Street, How I Beat the Dealer and the Market
+  Author: Edward O. Thorp
+  First published: 2017
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.16
+  Secondary tags: 5.2, 21 (Biography), 22 (Memoir)
+  Why it's here: A mathematics professor shows how one way of thinking finds edges everywhere. He proved in 1962 that blackjack could be beaten by counting cards. He then hedged warrants against their stocks, built a market-neutral hedge fund and spotted Madoff's fraud early. He also shows how each edge shrinks: casinos changed their rules, and arbitrage returns fall as more money chases them. Backing: first-hand account by a pioneer of quantitative finance. Note: some reviewers wanted more on how to find new opportunities and less on gambling. Lesser-known to general readers.
+  Verified via: https://en.wikipedia.org/wiki/Edward_O._Thorp
+
+- Title: The Great Convergence: Information Technology and the New Globalization
+  Author: Richard Baldwin
+  First published: 2016
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.16
+  Secondary tags: 6.3, 10.0, 8.4
+  Why it's here: The largest arbitrage of our time: since about 1990, cheap communication let rich-country firms combine their know-how with low wages in a few developing countries such as China and India. The result was rapid industrialisation there and lost factory jobs at home. Baldwin explains globalisation as the falling cost of moving goods, then ideas, then people, and shows who captured the gains. Backing: economic history and trade economics by a leading trade economist. Lesser-known outside economics.
+  ⚠️ Borderline on rule 3.1: published by Belknap (Harvard University Press), but written for general readers and praised by Martin Wolf in the Financial Times.
+  Verified via: https://www.publishersweekly.com/978-0-674-66048-9
+
+- Title: The Globotics Upheaval: Globalization, Robotics, and the Future of Work
+  Author: Richard Baldwin
+  First published: 2019
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.16
+  Secondary tags: 7.7, 13.4
+  Why it's here: The next gap: digital tools and machine translation let skilled foreign workers ("telemigrants") do service and professional jobs remotely, while AI competes for the same white-collar tasks. That opens a wage and skill arbitrage for those who can sell into rich markets from cheaper places, including many Indians, and threatens office workers in rich countries. Backing: economic argument and trend data. Note: Baldwin's warnings about speed and backlash are a forecast, not a finding. Lesser-known.
+  Verified via: https://blogs.lse.ac.uk/businessreview/?p=30442
+
+- Title: The Man Who Solved the Market: How Jim Simons Launched the Quant Revolution
+  Author: Gregory Zuckerman
+  First published: 2019
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.16
+  Secondary tags: 5.2, 13.4, 21 (Biography)
+  Why it's here: A mathematician with little business experience hires codebreakers and scientists and finds thousands of tiny, fleeting statistical patterns that others miss. His fund averaged far higher returns than Buffett's over three decades. The lesson that carries over is the method: collect more data than anyone, trust tested evidence over stories, and keep the edge secret, because it vanishes once others know it. Shortlisted for the FT & McKinsey Business Book of the Year 2019. Backing: reporting, with interviews with more than 40 current and former employees. Note: the firm's actual methods remain secret, so the book shows the mindset, not a recipe.
+  Verified via: https://www.publishersweekly.com/9780735217980
+
+- Title: Flash Boys: A Wall Street Revolt
+  Author: Michael Lewis
+  First published: 2014
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.16
+  Secondary tags: 2.7, 6.7
+  Why it's here: Some firms paid to be microseconds faster than everyone else and so could trade ahead of ordinary investors' orders across exchanges. The arbitrage was legal but contested. A Canadian trader works out how it is done and builds an exchange designed to remove the gap. Shows clearly how speed and rules create gaps, and who quietly captures them. Backing: reporting. Note: academics and industry experts said some of its claims are inaccurate. Lewis did not interview high-frequency traders themselves, and critics say he left out the benefits high-frequency trading brings and overstated the harm to ordinary investors.
+  Verified via: https://en.wikipedia.org/wiki/Flash_Boys
