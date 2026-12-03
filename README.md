@@ -14,4 +14,4 @@ A large list of nonfiction generalist books, organised by topic.
 | All others | ⏳ Not started |
 
 ## Prompt for continuing in a new session
-> Read RULES.md and TAXONOMY.md in this repo. Generate the next topic not yet marked done in README.md, one subtopic at a time. Follow every rule, verify every book, and use the same entry format as lists/02-power-and-influence.md. Write the result to lists/NN-topic-name.md, update the progress table and push.
+> Read RULES.md and TAXONOMY.md in this repo. Generate the next topic not yet marked done in README.md, one subtopic at a time. Follow every rule, verify every book, and use the same entry format as lists/02-power-and-influence.md. Write the result to lists/NN-topic-name.md, update the progress table and push directly to `main` (no branches or PRs; see CLAUDE.md).
