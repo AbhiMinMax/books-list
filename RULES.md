@@ -142,6 +142,8 @@ These exist because AI is prone to inventing books and to drifting toward the mo
 5. **Fight the popularity bias.** Before finishing a subtopic, check the quota in Section 5 and search actively for lesser-known titles.
 6. **State the checks.** For any borderline book, note which check (C1 to C8) it was borderline on and why it passed.
 7. **One subtopic per batch.** Do not generate the whole list in one go.
+8. **How to verify cheaply.** Fetch the book's or author's Wikipedia page and confirm the exact title, author and year. Fall back to a web search (publisher, library catalogue or Publishers Weekly) when there is no Wikipedia page. Record the URL used.
+9. **Check what is already listed.** Before adding a book, search `lists/` to confirm it isn't already there. Prefer not to list the same author twice in one topic unless the books are clearly different.
 
 ---
 
