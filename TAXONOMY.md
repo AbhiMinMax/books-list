@@ -13,7 +13,7 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 ## Main topics
 
 ### 1. Big Ideas and Hidden Connections
-1.0 Overviews (books that try to explain a great deal with one lens)
+1.0 Overviews (wide-ranging books that connect several fields)
 1.1 Why the world is the way it is (deep causes: geography, germs, energy, climate)
 1.2 Systems, complexity and emergence
 1.3 Networks, and how things spread
@@ -22,19 +22,20 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 1.6 Unintended consequences and second-order effects
 1.7 Evolution beyond biology (ideas, culture, technology)
 1.8 Hidden histories of everyday things
-1.9 Big maths: ideas that quietly run the world
+1.9 Mathematics as a lens on the world
 
 ### 2. Power and Influence
+*Spirit: realistic books on how power actually operates between people, in organisations and in the wider world. That includes why competence and good intentions alone rarely decide who wins.*
+
 2.0 Overviews
-2.1 How power really works
-2.2 Why being good is not enough
-2.3 Office and organisational politics
-2.4 Persuasion and influence
-2.5 Negotiation
-2.6 Manipulation, and how to spot it
-2.7 Status, hierarchy and pecking orders
-2.8 Strategy, rivalry and conflict
-2.9 Reputation, image and how others see you
+2.1 Classic realist texts on power (strategy, statecraft, courts)
+2.2 Power inside organisations: alliances, visibility, leverage
+2.3 Persuasion and influence
+2.4 Negotiation and bargaining
+2.5 Manipulation, deception and how to spot them
+2.6 Status, hierarchy and pecking orders
+2.7 Rivalry, competition and strategic conflict
+2.8 Perception, reputation and image
 
 ### 3. People and Relationships
 3.0 Overviews
@@ -194,7 +195,7 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 
 ---
 
-Totals: 18 main topics with 133 subtopics including Overviews, plus 7 minor topics, so up to about 1400 books.
+Totals: 18 main topics with 132 subtopics including Overviews, plus 7 minor topics, so up to about 1390 books.
 
 ## Changelog
 - v0.3:
