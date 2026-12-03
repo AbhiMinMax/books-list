@@ -15,6 +15,7 @@ A large list of nonfiction generalist books, organised by topic.
 | 3. People and Relationships | ✅ Done: 57 books across 8 subtopics; rechecked under v0.9 |
 | 4. Understanding Yourself | ✅ Done: 39 books across 7 subtopics (+1 also worth reading); rechecked under v0.9 |
 | 5. Thinking Clearly and Deciding Well | ✅ Done: 37 books across 7 subtopics (+1 also worth reading) |
+| 6. Money and Wealth | ✅ Done: 40 books across 9 subtopics |
 | All others | ⏳ Not started |
 
 ## Prompt for continuing in a new session
