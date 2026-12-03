@@ -1,6 +1,6 @@
 # Selection Rules: Nonfiction Generalist Books
 
-Status: **DRAFT v0.8**. Items marked **[OPEN]** are not decided yet.
+Status: **DRAFT v0.9**. Items marked **[OPEN]** are not decided yet.
 
 ## 0. Purpose
 
@@ -128,6 +128,7 @@ Influence is **not** required. Volume is controlled like this:
   3. Variety of angle, era, region and author background. Avoid five books making the same argument.
   4. Lesser-known books: **at least 3 of every 10** should not be bestsellers.
 - **No padding.** Better to list 6 good books than reach 10 with weak ones.
+- **Never lose a good book.** If a book passes every check but misses the cap of 10, put it in an **"Also worth reading"** section at the end of the subtopic. List its title, author, year and one line on why. It still has to be verified. The cap decides what is a top pick; it never decides what is good.
 
 ---
 
@@ -144,7 +145,9 @@ These exist because AI is prone to inventing books and to drifting toward the mo
 7. **One subtopic per batch.** Do not generate the whole list in one go.
 8. **How to verify cheaply.** Fetch the book's or author's Wikipedia page and confirm the exact title, author and year. Fall back to a web search (publisher, library catalogue or Publishers Weekly) when there is no Wikipedia page. Record the URL used.
 9. **Must-include books come first.** Add every book listed in `MUST_INCLUDE.md` for the subtopic before choosing the rest. Also use it as a guide to the owner's taste.
-10. **Check what is already listed.** Before adding a book, search `lists/` to confirm it isn't already there. Prefer not to list the same author twice in one topic unless the books are clearly different.
+10. **Check what is already listed.** Before adding a book, search `lists/` to confirm it isn't already there. **The same author can appear more than once.** Judge each book on its own merits. Never drop a good book only because its author is already listed.
+11. **Search for recent books.** AI knowledge has a cutoff, so new books are invisible unless you look for them. For every subtopic, run at least one web search for notable books on that subject from the last 2 years, and judge them by the same rules.
+12. **Recheck the finished topics.** Topics made before v0.9 (1–4) were built under the old same-author rule and had no recent-book search. Re-run checks 10 and 11 on them and add what's missing, as top picks or under "Also worth reading".
 
 ---
 
@@ -166,6 +169,7 @@ These exist because AI is prone to inventing books and to drifting toward the mo
 ---
 
 ## 8. Changelog
+- v0.9: Good books are never discarded. Overflow goes to "Also worth reading". The same-author limit is removed, a search for recent books is now required, and topics 1–4 are to be rechecked.
 - v0.8: Thin evidence is now weighed against uniqueness and honesty (4.2a), the same way difficulty is weighed in 3.7.
 - v0.7: A dense or demanding book no longer fails C2. Difficulty is now weighed against quality and uniqueness (3.7), and every entry gets a Difficulty field.
 - v0.6: Numbered titles are no longer a red flag.
