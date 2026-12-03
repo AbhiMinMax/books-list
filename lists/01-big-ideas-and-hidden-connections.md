@@ -800,8 +800,19 @@ Considered: *Cod* (Kurlansky) was dropped for *Salt*, which is broader. *How We 
 
 ## 1.9 Mathematics as a lens on the world
 
-Lesser-known quota: Innumeracy, The Maths of Life and Death, The Mathematics of Life (3 of 7). ✅
+Lesser-known quota: Innumeracy, The Maths of Life and Death, The Mathematics of Life (3 of 8). ✅
+Must-include: *Big Math* (see MUST_INCLUDE.md). It is a second Strogatz book here, allowed because it is clearly different from *Infinite Powers* and was asked for by name.
 Considered and placed elsewhere: *The Mathematical Experience* (Davis & Hersh) is about what mathematics is, so it goes to 12.2. *The Drunkard's Walk* and *The Art of Statistics* go to 5.2 and 5.3. *The Joy of x* was dropped because Strogatz is listed with *Infinite Powers*.
+
+- Title: Big Math: The Hidden Codes That Run Our World
+  Authors: Steven Strogatz, Alex Townsend
+  First published: 2026
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 1.9
+  Secondary tags: 13.4, 12.2, 1.0
+  Why it's here: ⭐ Must-include. Two Cornell mathematicians name "Big Math": mathematics on a scale only computers can handle, built from simple tools like matrices, networks and optimisation. It now quietly runs recommendations, medicine, logistics and AI. The book traces this from ancient puzzle books and inheritance law to quantum computing, and asks what happens when such systems grow beyond human understanding. Almost no equations. Backing: mathematics, history and reporting.
+  Verified via: https://news.cornell.edu/node/333919
 
 - Title: How Not to Be Wrong: The Power of Mathematical Thinking
   Author: Jordan Ellenberg
