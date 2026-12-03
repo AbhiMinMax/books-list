@@ -1,6 +1,6 @@
 # Selection Rules: Nonfiction Generalist Books
 
-Status: **DRAFT v0.6**. Items marked **[OPEN]** are not decided yet.
+Status: **DRAFT v0.7**. Items marked **[OPEN]** are not decided yet.
 
 ## 0. Purpose
 
@@ -29,7 +29,7 @@ The rules are written so that an AI can apply them one at a time and give a yes/
 | # | Check | Pass condition |
 |---|-------|----------------|
 | C1 | Nonfiction | It describes, explains or argues about the real world. Novels, poetry and fictionalised accounts fail. |
-| C2 | General reader | Someone with no training in the field can follow it. It does not assume equations, jargon or prior coursework. |
+| C2 | General reader | Someone with no training in the field can follow it. It does not assume equations, jargon or prior coursework. A book that is hard because of its style or density, not because it needs training, does not fail C2. It is weighed under 3.7 instead. |
 | C3 | Read straight through | It is meant to be read cover to cover. Reference works, consulted manuals and exam prep fail. |
 | C4 | Not mainly instructions | It is mostly explanation, argument, reflection or narrative, not step-by-step directions. (See the food exception in 3.4.) |
 | C5 | Readable modern prose | It is in modern English or a modern English translation. See 3.3. |
@@ -68,6 +68,11 @@ The rules are written so that an AI can apply them one at a time and give a yes/
 - All three are included.
 - The subject does **not** need to be exceptional or famous. An ordinary life told well qualifies.
 - An autobiography by a famous figure (for example Benjamin Franklin or Gandhi) also qualifies if a readable modern edition or translation exists (3.3).
+
+### 3.7 Difficult books: difficulty is weighed against quality and uniqueness
+Every entry is rated **Easy**, **Moderate** or **Demanding**.
+
+A Demanding book stays in only if it offers something an easier book on the list does not. That could be a unique idea, a unique lens, or a depth that can't be found elsewhere. If an easier book gives the same insight, the easier book wins. The "Why it's here" line of a Demanding book must say what makes it unique.
 
 ---
 
@@ -139,6 +144,7 @@ These exist because AI is prone to inventing books and to drifting toward the mo
   First published (year): 
   Original language: 
   Translator / edition (if relevant): 
+  Difficulty: Easy / Moderate / Demanding
   Primary subtopic: 
   Secondary tags: 
   Why it's here (one specific line): 
@@ -148,6 +154,7 @@ These exist because AI is prone to inventing books and to drifting toward the mo
 ---
 
 ## 8. Changelog
+- v0.7: A dense or demanding book no longer fails C2. Difficulty is now weighed against quality and uniqueness (3.7), and every entry gets a Difficulty field.
 - v0.6: Numbered titles are no longer a red flag.
 - v0.5: Cross-disciplinary books are now an explicit priority. Added stricter checks for self-help territory (4.3).
 - v0.4: Added the practical and grounded principle, which is now the first tiebreaker. The taxonomy is now built around real-life questions.
