@@ -2,7 +2,7 @@
 
 *Spirit: honest books about what work is really like, how organisations actually function, how skill and careers are built, and what work costs us. Grounded in research, reporting or hard-won experience, not motivational slogans.*
 
-Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3 (no `MUST_INCLUDE.md` books fall in this topic). Rule 4.3 applies: every "Why it's here" line names its backing, and red flags are stated. Every subtopic includes a search for books from 2024–26 (rule 11).
+Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3; rechecked and extended to 7.7 under `TAXONOMY.md` v0.6 (no `MUST_INCLUDE.md` books fall in this topic). Rule 4.3 applies: every "Why it's here" line names its backing, and red flags are stated. Every subtopic includes a search for books from 2024–26 (rule 11).
 
 Already listed elsewhere and not repeated: *Moral Mazes*, *Leadership BS*, *7 Rules of Power* and *Office Politics* (2.2); *Range* and *Peak* (5.6); *Four Thousand Weeks* (4.6); *Flow* (4.6); *The Checklist Manifesto* (5.4); *Shoe Dog* (6.5). Daniel Pink's *Drive* was dropped in 4.6 under rule 4.3.
 
@@ -269,8 +269,9 @@ Recent-book search (rule 11): most 2024–26 leadership books found were consult
 
 ## 7.6 The cost of work: burnout and what to trade off
 
-Lesser-known quota: The Burnout Society, The Burnout Challenge, Over Work (3 of 6). ✅
+Lesser-known quota: The Burnout Society, The Burnout Challenge, Over Work (3 of 5). ✅
 Recent-book search (rule 11): added *Slow Productivity* (Newport, 2024) and *Over Work* (Schulte, 2024).
+Recheck: *Can't Even* (Petersen, 2020) removed. It reads more as generational grievance than explanation, and Maslach and Leiter's research covers the causes of burnout with real evidence.
 
 - Title: The Burnout Society
   Author: Byung-Chul Han
@@ -282,16 +283,6 @@ Recent-book search (rule 11): added *Slow Productivity* (Newport, 2024) and *Ove
   Secondary tags: 15.4, 11.0, 4.5
   Why it's here: A philosopher argues that we no longer live in a society of discipline, where others order us around, but of "achievement", where we exploit ourselves in the name of freedom. Depression and burnout are its typical illnesses. About 60 pages. Backing: philosophical argument (reflective standard). Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/Byung-Chul_Han
-
-- Title: Can't Even: How Millennials Became the Burnout Generation
-  Author: Anne Helen Petersen
-  First published: 2020
-  Original language: English
-  Difficulty: Easy
-  Primary subtopic: 7.6
-  Secondary tags: 11.4, 3.5
-  Why it's here: Growing out of a viral essay, this book argues that burnout is not a personal failing but a predictable result of precarious jobs, student debt, intensive parenting and always-on technology. Backing: reporting and interviews. Note: focused on American millennials.
-  Verified via: https://en.wikipedia.org/wiki/Anne_Helen_Petersen
 
 - Title: Dying for a Paycheck: How Modern Management Harms Employee Health and Company Performance—and What We Can Do About It
   Author: Jeffrey Pfeffer
@@ -332,3 +323,72 @@ Recent-book search (rule 11): added *Slow Productivity* (Newport, 2024) and *Ove
   Secondary tags: 11.4, 3.5
   Why it's here: The author of *Overwhelmed* reports on how work came to swallow life, and on the employers and countries experimenting with ways to make work more humane. Backing: reporting and research. Lesser-known.
   Verified via: https://www.kirkusreviews.com/book-reviews/brigid-schulte/over-work-2/
+
+---
+
+## 7.7 Surviving and thriving in the age of AI
+
+Lesser-known quota: Power and Prediction, The Technology Trap (2 of 6). ✅
+Recent-book search (rule 11): added *Co-Intelligence* (2024), *AI Snake Oil* (2024) and *Superagency* (2025). Most 2025–26 "AI careers" titles found were thin, self-published guides and fail C8. Books on how AI itself works belong in 13.4.
+Balance: the books range from optimistic (Hoffman, Mollick) through sceptical (Narayanan & Kapoor) to worried (Susskind), with Frey's history as a check on all of them.
+
+- Title: Co-Intelligence: Living and Working with AI
+  Author: Ethan Mollick
+  First published: 2024
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 7.7
+  Secondary tags: 13.4, 7.3
+  Why it's here: A Wharton professor who studies innovation, and who ran some of the first experiments on AI at work, gives practical rules for using AI tools: invite AI to the table for every task, keep a human in the loop, treat it like a person but tell it what kind of person, and assume this is the worst AI you will ever use. Backing: research (including field experiments with consultants) and hands-on experience. Note: the tools change quickly, so specific examples date fast. The principles last longer.
+  Verified via: https://en.wikipedia.org/wiki/Ethan_Mollick
+
+- Title: Power and Prediction: The Disruptive Economics of Artificial Intelligence
+  Authors: Ajay Agrawal, Joshua Gans, Avi Goldfarb
+  First published: 2022
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 7.7
+  Secondary tags: 6.10, 13.4
+  Why it's here: Three economists treat AI as cheap prediction, which separates decisions into prediction (done by machines) and judgment (still done by people). They argue the big gains and job changes will come not from adding AI to old workflows, as with early electricity, but from redesigning whole systems of decisions, which shifts power to whoever holds the judgment. Backing: economic analysis and history of earlier technologies. Lesser-known.
+  Verified via: https://store.hbr.org/product/power-and-prediction-the-disruptive-economics-of-artificial-intelligence/10580
+
+- Title: AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference
+  Authors: Arvind Narayanan, Sayash Kapoor
+  First published: 2024
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 7.7
+  Secondary tags: 13.4, 5.3
+  Why it's here: Two Princeton computer scientists separate AI that works, such as generative AI for many tasks, from AI that does not: "predictive AI" sold to hire, grade, police or forecast people's futures, which often performs little better than chance. Useful protection against both hype and panic when deciding what to learn or trust. Backing: research. Note: some readers think it underrates how fast generative AI is improving.
+  Verified via: https://en.wikipedia.org/wiki/AI_Snake_Oil
+
+- Title: The Technology Trap: Capital, Labor, and Power in the Age of Automation
+  Author: Carl Benedikt Frey
+  First published: 2019
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 7.7
+  Secondary tags: 10.0, 13.1, 6.3
+  Why it's here: The co-author of the famous 2013 Oxford estimate of jobs at risk from automation looks back at earlier waves. Technologies that replaced workers, as in the early Industrial Revolution, caused decades of falling wages and unrest before the gains spread, while technologies that made workers more productive were welcomed. Shows what a transition can cost one generation even when it pays off for the next. Backing: economic history. Lesser-known.
+  ⚠️ Borderline on rule 3.1: published by Princeton University Press, but written for general readers and widely reviewed.
+  Verified via: https://en.wikipedia.org/wiki/Carl_Benedikt_Frey
+
+- Title: A World Without Work: Technology, Automation, and How We Should Respond
+  Author: Daniel Susskind
+  First published: 2020
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 7.7
+  Secondary tags: 13.4, 8.4, 15.4
+  Why it's here: An Oxford economist and former government adviser argues that, unlike earlier waves, AI will eventually leave not enough work for everyone, because machines will take over tasks rather than whole jobs until few tasks are left. He then asks how income and meaning can be shared without work. Shortlisted for the FT & McKinsey Business Book of the Year. Backing: economic argument and history. Note: many economists think he underrates how often new kinds of work have appeared. His remedy, a "Big State" paying a conditional basic income, is one contested answer among several.
+  Verified via: https://www.publishersweekly.com/978-1-250-17351-5
+
+- Title: Superagency: What Could Possibly Go Right with Our AI Future
+  Authors: Reid Hoffman, Greg Beato
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 7.7
+  Secondary tags: 13.4, 6.9
+  Why it's here: The co-founder of LinkedIn makes the optimist's case: like the car and the smartphone, AI will amplify what individuals and small teams can do, and the best way to manage risk is to put it in many people's hands and learn by using it. A counterweight to the pessimism in Susskind. Backing: argument and historical analogy. Red flag: Hoffman is an investor in AI companies (an early OpenAI board member and a co-founder of Inflection AI), so read it as advocacy from an interested party.
+  Verified via: https://en.wikipedia.org/wiki/Reid_Hoffman
