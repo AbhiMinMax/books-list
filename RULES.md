@@ -1,6 +1,6 @@
 # Selection Rules: Nonfiction Generalist Books
 
-Status: **DRAFT v0.7**. Items marked **[OPEN]** are not decided yet.
+Status: **DRAFT v0.8**. Items marked **[OPEN]** are not decided yet.
 
 ## 0. Purpose
 
@@ -91,6 +91,15 @@ A book passes C8 if its claims are no bigger than what backs them up. It fails i
 - **Reflective topics** (philosophy, religion and spirituality, memoir, essays, the arts): **no research requirement.** The backing is honest argument, real experience, close reading or a living tradition. The book passes if it speaks within those limits. For example, a book on contemplative practice that describes what the practice offers passes. A book that claims meditation cures cancer fails.
 - **Mixed books:** apply the empirical standard only to factual claims about the world (health, history, science) and the reflective standard to the rest.
 
+### 4.2a Thin evidence is weighed against uniqueness and honesty
+A book whose evidence is thinner than its claims, for example general rules drawn from selected anecdotes, does not automatically fail C8. It can stay if **both** of these hold:
+- It offers a unique angle or insight that no better-grounded book on the list provides.
+- It is honest about its limits: it doesn't pretend to be science, and it is open about being one-sided or a matter of opinion.
+
+If a better-grounded book gives the same insight, the better-grounded book wins. The entry must say what is unique about the book and what its evidence limits are.
+
+This does **not** rescue books that promise guaranteed results or pass off debunked claims as fact. Those still fail.
+
 ### 4.3 Stricter checks for self-help territory
 In Topics 2 to 7 (Power, Relationships, Understanding Yourself, Thinking Clearly, Money, Work), a book must **also** meet one of these:
 - **(a)** It is grounded in research, history, documented cases or serious reporting.
@@ -154,6 +163,7 @@ These exist because AI is prone to inventing books and to drifting toward the mo
 ---
 
 ## 8. Changelog
+- v0.8: Thin evidence is now weighed against uniqueness and honesty (4.2a), the same way difficulty is weighed in 3.7.
 - v0.7: A dense or demanding book no longer fails C2. Difficulty is now weighed against quality and uniqueness (3.7), and every entry gets a Difficulty field.
 - v0.6: Numbered titles are no longer a red flag.
 - v0.5: Cross-disciplinary books are now an explicit priority. Added stricter checks for self-help territory (4.3).

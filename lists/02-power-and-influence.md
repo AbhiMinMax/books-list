@@ -57,7 +57,7 @@ Lesser-known quota: 4 of 10 (Russell, Galbraith, Canetti, de Waal). Minimum is 3
   Primary subtopic: 2.0
   Secondary tags: 2.1, 2.5
   Why it's here: A large collection of historical power plays organised as amoral rules. It is the most widely read map of how manipulation actually works. Backing: historical cases.
-  ⚠️ Borderline on C8: critics, Pfeffer among them, say the "laws" rest on isolated examples rather than research. It is kept because the cases are real history and the book is honest about being one-sided. **Your call.**
+  Kept under rule 4.2a. **Unique:** no other book catalogues manipulation tactics across 3,000 years of history in such a usable form. **Limits:** the "laws" are drawn from selected historical examples, not research, as critics including Pfeffer point out, and the book openly embraces one-sided amorality. Read it as a field guide to tactics, not as proof.
   Verified via: https://en.wikipedia.org/wiki/The_48_Laws_of_Power
 
 - Title: The Power Broker: Robert Moses and the Fall of New York
