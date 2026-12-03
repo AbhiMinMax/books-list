@@ -209,9 +209,6 @@ Considered: Alfred Crosby's *The Columbian Exchange* (1972), which coined the te
   Why it's here: Uses ice cores, genetics and other new evidence to show that volcanoes, solar cycles and pandemics helped bring down Rome alongside emperors and armies. Backing: history and climate science. Published by Princeton University Press and reviewed as a trade book. Lesser-known.
   Verified via: https://www.publishersweekly.com/9780691166834
 
-### Considered and placed elsewhere
-- *Collapse* (Diamond) goes to 10.1. *Why Nations Fail* (Acemoglu & Robinson) goes to 8.2 or 6.3.
-
 - Title: Apocalypse: How Catastrophe Transformed Our World and Can Forge New Futures
   Author: Lizzie Wade
   First published: 2025
@@ -221,6 +218,9 @@ Considered: Alfred Crosby's *The Columbian Exchange* (1972), which coined the te
   Secondary tags: 1.6, 10.3
   Why it's here: A *Science* correspondent uses new archaeology to retell collapses, from the end of Old Kingdom Egypt and the Classic Maya to the Black Death, as transformations rather than endings: what people did next mattered more than the disaster. Backing: research (archaeology) and reporting.
   Verified via: https://kirkusreviews.com/book-reviews/lizzie-wade/apocalypse-4/print
+
+### Considered and placed elsewhere
+- *Collapse* (Diamond) goes to 10.1. *Why Nations Fail* (Acemoglu & Robinson) goes to 8.2 or 6.3.
 
 ---
 
@@ -724,9 +724,6 @@ Excluded under C8 / 4.2a: *The Meme Machine* (Susan Blackmore). It presents meme
   Why it's here: Buildings evolve as owners adapt them over decades, and the ones that work best are cheap, simple and easy to change, not the ones that look best on completion day. A lesson in adaptability that applies far beyond architecture. Backing: observation, with many before-and-after photographs. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/How_Buildings_Learn
 
-### Considered and placed elsewhere
-- *The Selfish Gene* (Dawkins) goes to 12.4. *The WEIRDest People in the World* (Henrich) goes to 8.8.
-
 - Title: Everything Evolves: Why Evolution Explains More Than We Think, From Proteins to Politics
   Author: Mark Vellend
   First published: 2025
@@ -737,6 +734,9 @@ Excluded under C8 / 4.2a: *The Meme Machine* (Susan Blackmore). It presents meme
   Why it's here: An ecologist argues that evolution is a general process of change, not just biology, and uses it to explain how languages, economies, technologies and political institutions develop. Backing: research and argument. Lesser-known.
   ⚠️ Borderline on rule 3.1: published by a university press (Princeton), but written for and reviewed as a general-audience book.
   Verified via: https://www.kirkusreviews.com/book-reviews/mark-vellend/everything-evolves/print
+
+### Considered and placed elsewhere
+- *The Selfish Gene* (Dawkins) goes to 12.4. *The WEIRDest People in the World* (Henrich) goes to 8.8.
 
 ---
 
