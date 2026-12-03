@@ -1,6 +1,6 @@
 # Selection Rules: Nonfiction Generalist Books
 
-Status: **DRAFT v0.5**. Items marked **[OPEN]** are not decided yet.
+Status: **DRAFT v0.6**. Items marked **[OPEN]** are not decided yet.
 
 ## 0. Purpose
 
@@ -94,10 +94,11 @@ In Topics 2 to 7 (Power, Relationships, Understanding Yourself, Thinking Clearly
 The "Why it's here" line must name which one: research, history, cases, reporting or experience.
 
 **Red flags.** None of these rejects a book on its own, but each needs a stated reason to keep the book:
-- A title built on a number, like "7 habits" or "12 rules".
 - The author's main credential is being a coach, influencer or speaker.
 - The book exists mainly to sell a course or programme.
 - It mostly repeats the ideas of better-known books.
+
+A numbered title (like "7 habits" or "48 laws") is **not** a red flag. Judge the book on its content.
 
 ---
 
@@ -147,6 +148,7 @@ These exist because AI is prone to inventing books and to drifting toward the mo
 ---
 
 ## 8. Changelog
+- v0.6: Numbered titles are no longer a red flag.
 - v0.5: Cross-disciplinary books are now an explicit priority. Added stricter checks for self-help territory (4.3).
 - v0.4: Added the practical and grounded principle, which is now the first tiebreaker. The taxonomy is now built around real-life questions.
 - v0.3: Added C8 (proportionate claims) and evidence standards by topic, with a loose standard for reflective topics. Biography and memoir are in, and their subjects need not be exceptional. The cap is now 10 per subtopic, and each topic gets an "Overviews" subtopic. The 1900 cutoff is confirmed.
