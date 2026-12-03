@@ -241,8 +241,8 @@ Excluded under rule 3.3: Hobbes's *Leviathan* (archaic English, 1651).
 
 ## 2.2 Power inside organisations: alliances, visibility, leverage
 
-Lesser-known quota: Moral Mazes, The Gervais Principle, Office Politics (3 of 7). ✅
-Recent-book search (rule 11): 2024–26 office-politics titles were self-published or coach-written (rule 4.3 red flags); nothing added.
+Lesser-known quota: Moral Mazes, The Gervais Principle, Office Politics (3 of 8). ✅
+Recent-book search (rule 11): most 2024–26 office-politics titles were self-published or coach-written (rule 4.3 red flags); *Managing Up* (2025) is under "Also worth reading".
 
 - Title: Moral Mazes: The World of Corporate Managers
   Author: Robert Jackall
@@ -413,8 +413,8 @@ Considered: *Pre-Suasion* (Cialdini) was dropped because it overlaps with *Influ
 
 ## 2.4 Negotiation and bargaining
 
-Lesser-known quota: Shell, Malhotra & Bazerman, Wheeler (3 of 6). ✅
-Recent-book search (rule 11): *Never Settle* (Qureshi & Richardson) was found, but its publication date could not be pinned down cheaply; nothing added.
+Lesser-known quota: Shell, Malhotra & Bazerman, Wheeler (3 of 8). ✅
+Recent-book search (rule 11): added *Negotiation: The Game Has Changed* (2025). *Never Settle* (Qureshi & Richardson) was found, but its publication date could not be pinned down cheaply.
 Considered: *Getting Past No* (Ury) was dropped because it overlaps with *Getting to Yes*.
 
 - Title: Getting to Yes: Negotiating Agreement Without Giving In
@@ -587,16 +587,6 @@ Recent-book search (rule 11): added *Charlatans* (Naím & Toro, 2025). *Anatomy 
   Why it's here: Two writers on power and politics survey the modern scam economy, from romance fraud and crypto schemes to political hucksters, and explain why isolation and new technology make people easier to fool. Includes practical advice on not being duped. Backing: reporting and cases.
   Verified via: https://www.kirkusreviews.com/book-reviews/moises-naim/charlatans-2/print/
 
-- Title: Charlatans: How Grifters, Swindlers, and Hucksters Bamboozle the Media, the Markets, and the Masses
-  Authors: Moisés Naím, Quico Toro
-  First published: 2025
-  Original language: English
-  Difficulty: Easy
-  Primary subtopic: 2.5
-  Secondary tags: 6.8, 8.6
-  Why it's here: A recent book (rule 11). How modern con artists exploit media, markets and politics, and which vulnerabilities make all of us easy marks. Backing: reporting and cases. Naím also appears in 2.0, which is allowed under rule 10.
-  Verified via: https://www.kirkusreviews.com/book-reviews/moises-naim/charlatans-2
-
 ### Considered and excluded
 - *The 13 Power Moves of Dark Psychology* (Lena Sisco, 2025): Publishers Weekly called it only "intermittently insightful", so it falls below the bar.
 
@@ -604,8 +594,8 @@ Recent-book search (rule 11): added *Charlatans* (Naím & Toro, 2025). *Anatomy 
 
 ## 2.6 Status, hierarchy and pecking orders
 
-Lesser-known quota: Hierarchy in the Forest, Somebodies and Nobodies, The Status Syndrome (3 of 6). ✅
-Recent-book search (rule 11): nothing notable from 2024–26.
+Lesser-known quota: Hierarchy in the Forest, Somebodies and Nobodies, The Status Syndrome (3 of 7). ✅
+Recent-book search (rule 11): added *Anointed* (Stuart, 2025).
 Excluded under rule 3.3: Veblen's *The Theory of the Leisure Class* (English, 1899).
 
 - Title: The Status Game: On Social Position and How We Use It
@@ -682,8 +672,8 @@ Excluded under rule 3.3: Veblen's *The Theory of the Leisure Class* (English, 18
 
 ## 2.7 Rivalry, competition and strategic conflict
 
-Lesser-known quota: Liddell Hart, Coram's *Boyd*, Schelling, Freedman (4 of 8). ✅
-Recent-book search (rule 11): nothing notable from 2024–26.
+Lesser-known quota: Liddell Hart, Coram's *Boyd*, Schelling, Freedman (4 of 10). ✅
+Recent-book search (rule 11): added *War and Power* (O'Brien, 2025).
 
 - Title: The Art of War
   Author: Sun Tzu
@@ -768,9 +758,6 @@ Recent-book search (rule 11): nothing notable from 2024–26.
   Why it's here: Surveys 2,500 years of campaigns and argues that winners usually avoid the head-on clash and strike where the opponent least expects. A big-picture thesis drawn from history. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/B._H._Liddell_Hart
 
-### Also worth reading (2.7)
-- *The 33 Strategies of War*, Robert Greene (2006). Applies the method of *The 48 Laws of Power* (2.0) to conflict, drawing on military history from Sun Tzu to Napoleon. Restored in the v0.9 recheck (dropped earlier only because Greene is listed); placed here rather than as a top pick because critics find it shallower than its sources and question its war-as-life analogy, and the classics above cover the same ground first-hand. Verified via: https://en.wikipedia.org/wiki/The_33_Strategies_of_War
-
 - Title: The 33 Strategies of War
   Author: Robert Greene
   First published: 2006
@@ -795,8 +782,8 @@ Recent-book search (rule 11): nothing notable from 2024–26.
 
 ## 2.8 Perception, reputation and image
 
-Lesser-known quota: Boorstin, *The Reputation Game*, *Face Value* (3 of 5). ✅
-Recent-book search (rule 11): nothing notable from 2024–26.
+Lesser-known quota: Boorstin, *The Reputation Game*, *Face Value* (3 of 6). ✅
+Recent-book search (rule 11): added *Likeable Badass* (Fragale, 2025).
 Excluded under C8: *Presence* (Amy Cuddy), because its "power posing" findings failed to replicate.
 Not verified, so left out: *Compelling People* (Neffinger & Kohut).
 
