@@ -1,5 +1,7 @@
 # 2. Power and Influence
 
+*Rechecked under RULES v0.9: restored books dropped for same-author reasons, searched for books from 2024–2026, and added "Also worth reading" sections.*
+
 *Rechecked under `RULES.md` v0.9 (rules 10–12): recent-book search per subtopic, same-author limit lifted.*
 
 *Spirit: realistic books on how power actually operates between people, in organisations and in the wider world. That includes why competence and good intentions alone rarely decide who wins.*
@@ -115,6 +117,10 @@ Recent-book search (rule 11, v0.9 recheck): 2024–26 "power" titles found were 
   Why it's here: Years of watching a chimp colony reveal coalitions, betrayals and power takeovers that look exactly like office and party politics. It shows that the roots of power games are older than humanity. Backing: field research. Lesser-known.
   Verified via: https://press.jhu.edu/books/title/9383/chimpanzee-politics
 
+### Also worth reading
+- *The Power Paradox: How We Gain and Lose Influence* by Dacher Keltner (2016). A research-based counterpoint to the realists: power is won through empathy and generosity, then lost when power erodes those very qualities. Its upbeat thesis is contested. Verified: https://en.wikipedia.org/wiki/Dacher_Keltner
+- *The Hollow Crown: Shakespeare on How Leaders Rise, Rule, and Fall* by Eliot A. Cohen (2023). A strategist reads Shakespeare's history plays for how power is acquired, exercised and lost. Verified: https://kirkusreviews.com/book-reviews/eliot-a-cohen/the-hollow-crown
+
 ---
 
 ### Considered and placed elsewhere
@@ -228,6 +234,9 @@ Excluded under rule 3.3: Hobbes's *Leviathan* (archaic English, 1651).
   Kept under rule 4.2a. **Unique:** an insider's realist sketch of power in the AI and social-media age, in about 160 pages. **Limits:** it is an essay of impressions, not systematic research.
   Verified via: https://www.kirkusreviews.com/book-reviews/giuliano-da-empoli/the-hour-of-the-predator
 
+### Also worth reading
+- *Discourses on Livy* by Niccolò Machiavelli (written c. 1517; translated by Harvey Mansfield and Nathan Tarcov). Machiavelli's longer and more republican work on how states and their power last. Demanding: read *The Prince* first. Verified: https://en.wikipedia.org/wiki/Discourses_on_Livy
+
 ---
 
 ## 2.2 Power inside organisations: alliances, visibility, leverage
@@ -305,6 +314,19 @@ Recent-book search (rule 11): 2024–26 office-politics titles were self-publish
   Secondary tags: 2.5, 3.6
   Why it's here: A clinical psychologist on the psychopaths, Machiavellians and narcissists who do well at work, and how ordinary people can survive them. Backing: research and the author's clinical cases. Lesser-known.
   Verified via: https://www.irishtimes.com/business/innovation/office-politics-1.1649579
+
+- Title: 7 Rules of Power: Surprising—but True—Advice on How to Get Things Done and Advance Your Career
+  Author: Jeffrey Pfeffer
+  First published: 2022
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.2
+  Secondary tags: 2.0, 7.2
+  Why it's here: Pfeffer's follow-up to *Power* (2.0), restored under rule 10. It turns the research into concrete rules: get out of your own way, break the rules, build a network, project confidence. More practical, less analytical. Backing: research and the career stories of former students.
+  Verified via: https://en.wikipedia.org/wiki/Jeffrey_Pfeffer
+
+### Also worth reading
+- *Managing Up: How to Get What You Need from the People in Charge* by Melody Wilding (2025). Scripts for influencing your boss and handling office politics. It won a SABEW business book award. ⚠️ Rule 4.3 flag: the author is also an executive coach, so it is placed here rather than as a top pick. Verified: https://www.penguinrandomhouse.com/books/721785/managing-up-by-melody-wilding/
 
 ---
 
@@ -384,6 +406,9 @@ Considered: *Pre-Suasion* (Cialdini) was dropped because it overlaps with *Influ
   Why it's here: A lively history of rhetoric that takes apart famous speeches, by heroes and villains alike, to show how they actually work. Backing: history and close analysis. Lesser-known.
   Verified via: https://www.publishersweekly.com/9780465031054
 
+### Also worth reading
+- *Pre-Suasion: A Revolutionary Way to Influence and Persuade* by Robert Cialdini (2016). Argues that what you do just *before* a request shapes the answer. It was left off the top picks because it overlaps with *Influence*, not because Cialdini is already listed. Verified: https://en.wikipedia.org/wiki/Robert_Cialdini
+
 ---
 
 ## 2.4 Negotiation and bargaining
@@ -451,6 +476,29 @@ Considered: *Getting Past No* (Ury) was dropped because it overlaps with *Gettin
   Secondary tags: 5.1
   Why it's here: A Harvard professor argues that real negotiations are too fluid for fixed plans. Good negotiators improvise like jazz musicians, and this is an alternative to both "win-win" and hardball. Backing: research and interviews with practitioners. Lesser-known.
   Verified via: https://www.publishersweekly.com/9781451690422
+
+- Title: Getting Past No: Negotiating with Difficult People
+  Author: William Ury
+  First published: 1993
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.4
+  Secondary tags: 3.6
+  Why it's here: The sequel to *Getting to Yes*, restored under rule 10. It covers what to do when the other side stonewalls, attacks or tricks you: don't react, step to their side, and build them a "golden bridge" to retreat across. Backing: research and practice.
+  Verified via: https://en.wikipedia.org/wiki/William_Ury
+
+- Title: Negotiation: The Game Has Changed
+  Author: Max H. Bazerman
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.4
+  Secondary tags: 5.1
+  Why it's here: A recent book (rule 11). A Harvard negotiation scholar updates the classic strategy for video calls, cross-cultural deals and counterparts with different ethical standards. Backing: decades of research.
+  Verified via: https://www.pon.harvard.edu/daily/negotiation-training-daily/new-negotiation-books-offer-in-depth-solutions-to-practical-challenges
+
+### Considered and excluded
+- *Fight Less, Win More* (2026): Kirkus called it overly self-promotional (rule 4.3).
 
 ---
 
@@ -539,6 +587,19 @@ Recent-book search (rule 11): added *Charlatans* (Naím & Toro, 2025). *Anatomy 
   Why it's here: Two writers on power and politics survey the modern scam economy, from romance fraud and crypto schemes to political hucksters, and explain why isolation and new technology make people easier to fool. Includes practical advice on not being duped. Backing: reporting and cases.
   Verified via: https://www.kirkusreviews.com/book-reviews/moises-naim/charlatans-2/print/
 
+- Title: Charlatans: How Grifters, Swindlers, and Hucksters Bamboozle the Media, the Markets, and the Masses
+  Authors: Moisés Naím, Quico Toro
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.5
+  Secondary tags: 6.8, 8.6
+  Why it's here: A recent book (rule 11). How modern con artists exploit media, markets and politics, and which vulnerabilities make all of us easy marks. Backing: reporting and cases. Naím also appears in 2.0, which is allowed under rule 10.
+  Verified via: https://www.kirkusreviews.com/book-reviews/moises-naim/charlatans-2
+
+### Considered and excluded
+- *The 13 Power Moves of Dark Psychology* (Lena Sisco, 2025): Publishers Weekly called it only "intermittently insightful", so it falls below the bar.
+
 ---
 
 ## 2.6 Status, hierarchy and pecking orders
@@ -606,6 +667,16 @@ Excluded under rule 3.3: Veblen's *The Theory of the Leisure Class* (English, 18
   Secondary tags: 1.0, 4.3, 8.3
   Why it's here: Argues that a great deal of behaviour, including charity, education, medicine, art and conversation, is really about signalling status and loyalty, and that we hide this even from ourselves. Strongly cross-disciplinary. Backing: research across fields. Some of its claims are contested.
   Verified via: https://en.wikipedia.org/wiki/The_Elephant_in_the_Brain
+
+- Title: Anointed: The Extraordinary Effects of Social Status in a Winner-Take-Most World
+  Author: Toby Stuart
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.6
+  Secondary tags: 8.4, 2.2
+  Why it's here: A recent book (rule 11). A Berkeley professor who has published dozens of papers on status shows how we judge quality by association rather than merit, and how status cascades into winners and losers. It explains directly why being good is not enough. Named one of Forbes's 10 best business books of 2025.
+  Verified via: https://www.simonandschuster.ca/books/Anointed/Toby-Stuart/9781668001899
 
 ---
 
@@ -700,6 +771,26 @@ Recent-book search (rule 11): nothing notable from 2024–26.
 ### Also worth reading (2.7)
 - *The 33 Strategies of War*, Robert Greene (2006). Applies the method of *The 48 Laws of Power* (2.0) to conflict, drawing on military history from Sun Tzu to Napoleon. Restored in the v0.9 recheck (dropped earlier only because Greene is listed); placed here rather than as a top pick because critics find it shallower than its sources and question its war-as-life analogy, and the classics above cover the same ground first-hand. Verified via: https://en.wikipedia.org/wiki/The_33_Strategies_of_War
 
+- Title: The 33 Strategies of War
+  Author: Robert Greene
+  First published: 2006
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.7
+  Secondary tags: 2.0, 2.5
+  Why it's here: Restored under rule 10 (it had been dropped only because Greene is in 2.0). Military strategy from history (defensive, offensive, unconventional), applied to everyday conflict. Kept under 4.2a, for the same reasons as *48 Laws*: the cases are real history, but the book is not research.
+  Verified via: https://en.wikipedia.org/wiki/Robert_Greene_(American_author)
+
+- Title: War and Power: Who Wins Wars—and Why
+  Author: Phillips Payson O'Brien
+  First published: 2025
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 2.7
+  Secondary tags: 9.4, 9.7
+  Why it's here: A recent book (rule 11). A professor of strategic studies argues that real power comes from economies and the ability to sustain long campaigns, not from weapons or battles. Examples run from Napoleon to today's China. Also fits 9.4.
+  Verified via: https://www.hachettebookgroup.com/titles/phillips-payson-obrien/war-and-power/9781541606975/?lens=perseus
+
 ---
 
 ## 2.8 Perception, reputation and image
@@ -758,3 +849,14 @@ Not verified, so left out: *Compelling People* (Neffinger & Kohut).
   Secondary tags: 4.1, 3.1
   Why it's here: People judge competence, trustworthiness and dominance from faces in a split second, and they are usually wrong. A Princeton psychologist on why first impressions matter so much and mean so little. Backing: research. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/Alexander_Todorov
+
+- Title: Likeable Badass: How Women Get the Success They Deserve
+  Author: Alison Fragale
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.8
+  Secondary tags: 2.6, 2.2
+  Why it's here: A recent book (rule 11). A behavioural scientist shows that standing at work depends on how others see you, and that signalling both warmth and assertiveness is what earns status. Written for women, but its mechanism applies widely. Backing: research.
+  Verified via: https://www.penguinrandomhouse.com/books/712677/likeable-badass-by-alison-fragale-phd/
+
