@@ -79,6 +79,10 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 6.10 How businesses make money: business models, moats, pricing
 6.11 Selling and dealmaking
 6.12 Capital allocation and long-term ownership (how great investors and owner-operators think)
+6.13 Building wealth from zero: first income, first savings, first capital, first asset (no inheritance, no network)
+6.14 Building wealth in India: Indian markets, mutual funds, tax, real estate, gold, family money
+6.15 Business and entrepreneurship in India: how Indian businesses make money, family businesses, Indian founders' stories
+*Note for 6.13–6.15: practical books are the point. Guidance-heavy personal finance is allowed, but must still pass C8 (no get-rich-quick). For 6.14–6.15, Indian authors and publishers are especially welcome, and Indian-market specifics (SIPs, PPF, tax regimes) count as strengths.*
 
 ### 7. Work and Career
 7.0 Overviews
@@ -200,9 +204,10 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 
 ---
 
-Totals: 18 main topics with 137 subtopics including Overviews, plus 7 minor topics, so up to about 1440 books.
+Totals: 18 main topics with 140 subtopics including Overviews, plus 7 minor topics, so up to about 1470 books.
 
 ## Changelog
+- v0.5: Added 6.13 (wealth from zero), 6.14 (wealth in India) and 6.15 (business in India).
 - v0.4: Added 6.9–6.12 on building wealth through business, and 7.7 on thriving in the age of AI.
 - v0.3:
   - Added a new first topic, **Big Ideas and Hidden Connections**.
