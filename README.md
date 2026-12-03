@@ -14,6 +14,7 @@ A large list of nonfiction generalist books, organised by topic.
 | 2. Power and Influence | ✅ Done: 64 books across 9 subtopics |
 | 3. People and Relationships | ✅ Done: 53 books across 8 subtopics |
 | 4. Understanding Yourself | ✅ Done: 36 books across 7 subtopics |
+| 5. Thinking Clearly and Deciding Well | ✅ Done: 37 books across 7 subtopics (+1 also worth reading) |
 | All others | ⏳ Not started |
 
 ## Prompt for continuing in a new session
