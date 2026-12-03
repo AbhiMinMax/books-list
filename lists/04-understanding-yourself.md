@@ -2,6 +2,8 @@
 
 *Spirit: honest, evidence-aware books on how your own mind works, why you feel and act as you do, and what actually helps. No promises of transformation.*
 
+*Rechecked under `RULES.md` v0.9 (rules 10–12): recent-book search per subtopic, same-author limit lifted.*
+
 Generated under `RULES.md` v0.8 and `TAXONOMY.md` v0.3. This is self-help territory, so rule 4.3 applies: every "Why it's here" line names its backing, and red flags are stated. Replication problems are flagged wherever a book relies on findings that later weakened.
 
 Already listed elsewhere and not repeated: *Mistakes Were Made (but Not by Me)*, *Quiet* and *Personality* (Topic 3); *The Elephant in the Brain* and La Rochefoucauld's *Maxims* (Topic 2).
@@ -11,6 +13,7 @@ Already listed elsewhere and not repeated: *Mistakes Were Made (but Not by Me)*,
 ## 4.0 Overviews
 
 Lesser-known quota: Strangers to Ourselves, The Self Illusion (2 of 6, in proportion to the 3-in-10 rule). ✅
+Recent-book search (rule 11, v0.9 recheck): nothing from 2024–26 beat the overviews listed.
 
 - Title: The Happiness Hypothesis: Finding Modern Truth in Ancient Wisdom
   Author: Jonathan Haidt
@@ -78,6 +81,7 @@ Lesser-known quota: Strangers to Ourselves, The Self Illusion (2 of 6, in propor
 ## 4.1 How your mind fools you
 
 Lesser-known quota: Irrationality, The Mind Is Flat, The Enigma of Reason (3 of 6). ✅
+Recent-book search (rule 11, v0.9 recheck): *The Emergent Mind* (Suri & McClelland, 2025) was found; it is more about how intelligence arises in brains and machines, so it belongs in Topic 12 if anywhere.
 Excluded under C8: *Predictably Irrational* (Dan Ariely), because of the data-fabrication concerns noted in Topic 3.
 
 - Title: Thinking, Fast and Slow
@@ -144,7 +148,8 @@ Excluded under C8: *Predictably Irrational* (Dan Ariely), because of the data-fa
 
 ## 4.2 Emotions, and handling them
 
-Lesser-known quota: The Emotional Life of Your Brain, Anger, Permission to Feel (3 of 5). ✅
+Lesser-known quota: The Emotional Life of Your Brain, Anger, Permission to Feel (3 of 6). ✅
+Recent-book search (rule 11, v0.9 recheck): added *Shift* (Kross, 2025); Brackett's adult follow-up *Dealing with Feeling* (2025) added under "Also worth reading".
 Excluded under C8: *Emotional Intelligence* (Goleman). Its claim that emotional intelligence matters as much as IQ for success outran the evidence.
 
 - Title: How Emotions Are Made: The Secret Life of the Brain
@@ -198,11 +203,25 @@ Excluded under C8: *Emotional Intelligence* (Goleman). Its claim that emotional 
   Why it's here: A Zen teacher on looking after anger like a crying baby: breathing with it, looking deeply at its roots, and then talking with the person involved. Backing: a living contemplative tradition (reflective standard). Lesser-known compared with his other books.
   Verified via: https://en.wikipedia.org/wiki/Thich_Nhat_Hanh
 
+- Title: Shift: Managing Your Emotions – So They Don't Manage You
+  Author: Ethan Kross
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 4.2
+  Secondary tags: 4.5, 4.1
+  Why it's here: The psychologist behind *Chatter* sets out the tools people already have for changing how they feel (shifting attention, perspective, place, the body and the people around them) and debunks myths, such as that avoiding a feeling is always unhealthy. A Publishers Weekly Best Book of the Year. Backing: research, much of it the author's own.
+  Verified via: https://publishersweekly.com/9780593444412
+
+### Also worth reading (4.2)
+- *Dealing with Feeling: Use Your Emotions to Create the Life You Want*, Marc Brackett (2025). The adult-focused follow-up to *Permission to Feel* (listed above), with the same red flag about his RULER programme. Verified via: https://greatergood.berkeley.edu/article/item/our_favorite_books_of_2025
+
 ---
 
 ## 4.3 Ego, identity and self-deception
 
-Lesser-known quota: The Folly of Fools, Why Everyone (Else) Is a Hypocrite (2 of 4). ✅
+Lesser-known quota: The Folly of Fools, Why Everyone (Else) Is a Hypocrite, Me, But Better (3 of 5). ✅
+Recent-book search (rule 11, v0.9 recheck): added *Me, But Better* (Khazan, 2025).
 Considered: *Ego Is the Enemy* (Holiday) was dropped under rule 4.3 because it mostly repeats the Stoics, who are listed in 15.1.
 
 - Title: The Folly of Fools: The Logic of Deceit and Self-Deception in Human Life
@@ -246,11 +265,23 @@ Considered: *Ego Is the Enemy* (Holiday) was dropped under rule 4.3 because it m
   Demanding, but unique (rule 3.7): the source of "terror management theory" and of a lens on ego that no easier book on the list provides.
   Verified via: https://en.wikipedia.org/wiki/The_Denial_of_Death
 
+- Title: Me, But Better: The Science and Promise of Personality Change
+  Author: Olga Khazan
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 4.3
+  Secondary tags: 3.1, 4.4
+  Why it's here: An *Atlantic* writer, neurotic and introverted by her own account, spends a year trying to change her personality through improv, meditation, sailing and more, and reports both on what happened and on the research showing that traits can shift with sustained effort. Funny and honest. Backing: research and experience. Lesser-known.
+  Kept under rule 4.2a. **Unique:** a sceptical, first-hand test of the research on deliberate personality change. **Limits:** her own experiment is a sample of one.
+  Verified via: https://www.americanscientist.org/article/ancient-economies
+
 ---
 
 ## 4.4 Habits and willpower: what actually works
 
 Lesser-known quota: Good Habits, Bad Habits, The Biology of Desire (2 of 6). ✅
+Recent-book search (rule 11, v0.9 recheck): 2024–26 habit books found were self-published or coach-written (rule 4.3 red flags); nothing added.
 Excluded under C8: *Willpower* (Baumeister & Tierney) and similar books built on "ego depletion", which a 2016 replication across about two dozen labs failed to find. Considered: *Atomic Habits* (James Clear) was dropped under rule 4.3 because it mostly repackages research that Wood presents first-hand.
 
 - Title: The Power of Habit: Why We Do What We Do in Life and Business
@@ -318,6 +349,7 @@ Excluded under C8: *Willpower* (Baumeister & Tierney) and similar books built on
 ## 4.5 Fear, anxiety and resilience
 
 Lesser-known quota: Deep Survival, Anxious, My Age of Anxiety (3 of 4). ✅
+Recent-book search (rule 11, v0.9 recheck): 2024–26 anxiety books found were self-published guides; nothing added.
 Considered: *Resilience* (Southwick & Charney) was left out because it could not be verified cheaply and is published by an academic press.
 
 - Title: My Age of Anxiety: Fear, Hope, Dread, and the Search for Peace of Mind
@@ -365,7 +397,8 @@ Considered: *Resilience* (Southwick & Charney) was left out because it could not
 
 ## 4.6 Motivation, purpose and meaning
 
-Lesser-known quota: Why We Do What We Do, Meaning in Life and Why It Matters (2 of 5). ✅
+Lesser-known quota: Why We Do What We Do, Meaning in Life and Why It Matters, Start Making Sense (3 of 6). ✅
+Recent-book search (rule 11, v0.9 recheck): added *Start Making Sense* (Heine, 2025).
 Excluded under C8: *Mindset* (Dweck). A 2019 trial in 101 English schools found growth-mindset training gave no extra gains, and others have struggled to replicate the findings, yet the book presents the effect as transformative. Considered: *Grit* (Duckworth) was left out for similar concerns about overstated effects; *Drive* (Pink) was dropped under rule 4.3 because it mainly repackages Deci's research, listed here.
 
 - Title: Man's Search for Meaning
@@ -419,3 +452,14 @@ Excluded under C8: *Mindset* (Dweck). A 2019 trial in 101 English schools found 
   Why it's here: A philosopher argues that meaning is a third ingredient of a good life, separate from happiness and morality. It comes from loving things that are actually worth loving and engaging with them actively. Short (about 160 pages). Backing: argument (reflective standard). Lesser-known.
   ⚠️ Borderline on C7 and rule 3.1: based on university lectures (Princeton University Press) and includes short responses by other scholars, but Wolf's essay is the core and it is written for general readers.
   Verified via: https://press.princeton.edu/books/paperback/9780691154503/meaning-in-life-and-why-it-matters
+
+- Title: Start Making Sense: How Existential Psychology Can Help Us Build Meaningful Lives in Absurd Times
+  Author: Steven J. Heine
+  First published: 2025
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 4.6
+  Secondary tags: 15.4, 4.5
+  Why it's here: A cultural psychologist shows how the questions of Sartre and Camus are now studied experimentally. The brain has a "sense-making system" that reacts when life stops making sense, and we defend meaning through rationalisation, nostalgia and worldviews. Meaning comes mostly from connections. Backing: research and history of ideas. Lesser-known.
+  Verified via: https://www.publishersweekly.com/9781541600812
+

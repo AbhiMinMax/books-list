@@ -2,6 +2,8 @@
 
 *Spirit: realistic, well-grounded books on how people actually connect, trust, love, fight and talk, and on what helps when relationships go wrong.*
 
+*Rechecked under `RULES.md` v0.9 (rules 10–12): recent-book search per subtopic; Tannen's *That's Not What I Meant!* restored after the same-author limit was lifted.*
+
 Generated under `RULES.md` v0.8 and `TAXONOMY.md` v0.3. This topic is self-help territory, so the stricter checks in rule 4.3 apply: every "Why it's here" line names its backing (research, history, cases, reporting or experience), and red flags are stated where they apply.
 
 Books already listed in Topic 2 and not repeated here: *The Gift of Fear*, *In Sheep's Clothing*, *The Sociopath Next Door*, *Telling Lies*, *Getting to Yes*, *Never Split the Difference*.
@@ -11,6 +13,7 @@ Books already listed in Topic 2 and not repeated here: *The Gift of Fear*, *In S
 ## 3.0 Overviews
 
 Lesser-known quota: Games People Play (today), Loneliness, Social (3 of 5). ✅
+Recent-book search (rule 11, v0.9 recheck): nothing from 2024–26 beat the overviews listed.
 Considered: *The Village Effect* (Susan Pinker) was dropped because Kirkus judged its argument unoriginal next to *Bowling Alone* (3.3) and *Loneliness*, both listed.
 
 - Title: How to Win Friends and Influence People
@@ -70,6 +73,7 @@ Considered: *The Village Effect* (Susan Pinker) was dropped because Kirkus judge
 ## 3.1 Reading people: motives, character and intentions
 
 Lesser-known quota: Mindwise, Personality, Snoop, Reading People (4 of 6). ✅
+Recent-book search (rule 11, v0.9 recheck): nothing notable from 2024–26; *Me, But Better* (2025) is placed in Topic 4 (4.3).
 Excluded under C8: *The Lucifer Effect* (Zimbardo), because the Stanford Prison Experiment it rests on has been heavily discredited. Considered: body-language guides such as *What Every BODY Is Saying* were left out because their claims go beyond the evidence and Ekman's *Telling Lies* (Topic 2) covers the honest version.
 
 - Title: Mindwise: How We Understand What Others Think, Believe, Feel, and Want
@@ -137,7 +141,8 @@ Excluded under C8: *The Lucifer Effect* (Zimbardo), because the Stanford Prison 
 
 ## 3.2 Trust, loyalty and betrayal
 
-Lesser-known quota: Liars and Outliers, Exit, Voice, and Loyalty, Not "Just Friends" (3 of 5). ✅
+Lesser-known quota: Liars and Outliers, Exit, Voice, and Loyalty, Not "Just Friends" (3 of 6). ✅
+Recent-book search (rule 11, v0.9 recheck): added *Hope for Cynics* (Zaki, 2024).
 Excluded under C8: *The (Honest) Truth About Dishonesty* (Dan Ariely). A key honesty study cited in the book was retracted in 2021 over fabricated data. Excluded under 4.3: *The Speed of Trust* (Covey), mainly a vehicle for a training programme.
 
 - Title: The Evolution of Cooperation
@@ -191,11 +196,22 @@ Excluded under C8: *The (Honest) Truth About Dishonesty* (Dan Ariely). A key hon
   ⚠️ Borderline on 3.1: published by Harvard University Press for economists and social scientists, but short and mostly plain prose. It passes C2.
   Verified via: https://en.wikipedia.org/wiki/Exit,_Voice,_and_Loyalty
 
+- Title: Hope for Cynics: The Surprising Science of Human Goodness
+  Author: Jamil Zaki
+  First published: 2024
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 3.2
+  Secondary tags: 4.1, 11.3
+  Why it's here: Cynicism feels wise but is often a bias: people routinely underestimate how trustworthy others are, and distrust then becomes self-fulfilling. A Stanford psychologist shows the costs to health and society and makes the case for "hopeful skepticism" (trust that is extended, then checked against evidence). Backing: research. Kirkus starred review.
+  Verified via: https://kirkusreviews.com/book-reviews/jamil-zaki/the-hope-for-cynics/print
+
 ---
 
 ## 3.3 Friendship, allies and networks
 
 Lesser-known quota: Friendship (Denworth), Social Chemistry, Platonic (3 of 6). ✅
+Recent-book search (rule 11, v0.9 recheck): *Kin* (Sophie Lucido Johnson, 2025) was found; Kirkus judged it sensible but slight, so nothing added.
 Considered: *Never Eat Alone* (Ferrazzi) was dropped because King and Grant cover networking on firmer evidence.
 
 - Title: Friends: Understanding the Power of Our Most Important Relationships
@@ -262,7 +278,8 @@ Considered: *Never Eat Alone* (Ferrazzi) was dropped because King and Grant cove
 
 ## 3.4 Love, attraction and marriage
 
-Lesser-known quota: A General Theory of Love, Marriage, a History, The All-or-Nothing Marriage (3 of 9). ✅
+Lesser-known quota: A General Theory of Love, Marriage, a History, The All-or-Nothing Marriage (3 of 10). ✅
+Recent-book search (rule 11, v0.9 recheck): added *The Intimate Animal* (Garcia, 2025). *Fight Right* (Gottman & Gottman, 2024) was considered: it repeats *The Seven Principles* (listed), with a stronger pull toward the Gottman Institute's paid programmes (rule 4.3).
 Excluded under C1: Alain de Botton's *The Course of Love* and *Essays in Love*, which are novels. Excluded under C8: *Men Are from Mars, Women Are from Venus*.
 
 - Title: The Seven Principles for Making Marriage Work
@@ -356,11 +373,22 @@ Excluded under C1: Alain de Botton's *The Course of Love* and *Essays in Love*, 
   Why it's here: A survey of 10,047 people in 37 cultures on what men and women look for in partners, and how they compete for, keep, poach and leave mates. It covers the less romantic side of attraction. Backing: research. Contested: evolutionary explanations of sex differences remain disputed, so read it alongside Coontz.
   Verified via: https://en.wikipedia.org/wiki/The_Evolution_of_Desire
 
+- Title: The Intimate Animal: The Science of Sex, Fidelity, and Why We Live and Die for Love (UK subtitle: *How We Evolved to Love and What It Means for Our Relationships Now*)
+  Author: Justin R. Garcia
+  First published: 2025 (UK; US edition 2026)
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 3.4
+  Secondary tags: 12.2, 3.0
+  Why it's here: The director of the Kinsey Institute follows a relationship from first attraction to long-term bonding or break-up, explaining why we love who we love, why people stay in unhappy relationships and stray from good ones, and how technology is changing dating. Backing: research (evolutionary biology and the Kinsey Institute's surveys). Red flag stated: the author is scientific adviser to Match Group, the dating-app company.
+  Verified via: https://www.kirkusreviews.com/book-reviews/justin-r-garcia/the-intimate-animal/print/
+
 ---
 
 ## 3.5 Family dynamics
 
-Lesser-known quota: The Family Crucible, Fault Lines, The Drama of the Gifted Child (3 of 8). ✅
+Lesser-known quota: The Family Crucible, Fault Lines, The Drama of the Gifted Child, What's on Her Mind (4 of 9). ✅
+Recent-book search (rule 11, v0.9 recheck): added *What's on Her Mind* (Daminger, 2025).
 Excluded under C4: *How to Talk So Kids Will Listen* and *Siblings Without Rivalry* (Faber & Mazlish), which are mostly instructions. Excluded under C8: *Born to Rebel* (Sulloway), whose birth-order effects have largely failed to replicate.
 
 - Title: Far from the Tree: Parents, Children, and the Search for Identity
@@ -445,11 +473,23 @@ Excluded under C4: *How to Talk So Kids Will Listen* and *Siblings Without Rival
   Why it's here: A clinical psychologist describes four kinds of emotionally immature parent (emotional, driven, passive, rejecting) and how their children learn to cope, often by becoming over-responsible. Backing: experience (decades of clinical practice). Its types are the author's framework, not formal diagnoses.
   Verified via: https://search.worldcat.org/title/890181146
 
+- Title: What's on Her Mind: The Mental Workload of Family Life
+  Author: Allison Daminger
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 3.5
+  Secondary tags: 3.4, 7.6
+  Why it's here: Who notices that the child needs new shoes, researches the options and remembers to follow up? A sociologist names this "cognitive labor" and shows, from more than 170 interviews, that women do most of it even in couples committed to equality, and why couples explain it away as personality. A New Scientist Best Popular Science Book of the Year. Backing: research (interviews). Lesser-known.
+  ⚠️ Borderline on rule 3.1: a university press book based on the author's research, but short and written for general readers.
+  Verified via: https://press.princeton.edu/node/66035
+
 ---
 
 ## 3.6 Difficult people and conflict
 
 Lesser-known quota: Coping with Difficult People, Rethinking Narcissism, Stop Walking on Eggshells (3 of 8). ✅
+Recent-book search (rule 11, v0.9 recheck): 2024–26 titles found were self-published or coach-written (rule 4.3 red flags); nothing added.
 Excluded under 4.3: *Crucial Conversations* (Patterson et al.), which exists mainly to sell its authors' training programme. *Difficult Conversations* covers the same ground.
 
 - Title: Difficult Conversations: How to Discuss What Matters Most
@@ -538,6 +578,7 @@ Excluded under 4.3: *Crucial Conversations* (Patterson et al.), which exists mai
 ## 3.7 Communication in practice
 
 Lesser-known quota: Talk, Humble Inquiry, You're Not Listening, That's Not What I Meant! (4 of 7). ✅
+Recent-book search (rule 11, v0.9 recheck): *Validation* (Caroline Fleck, 2025) was found but not verified in enough depth to judge; nothing added.
 
 - Title: Nonviolent Communication: A Language of Life (earlier subtitle: *A Language of Compassion*)
   Author: Marshall B. Rosenberg
