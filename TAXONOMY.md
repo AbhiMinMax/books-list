@@ -104,6 +104,10 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 8.6 Media, and how opinion is made
 8.7 Tribes, groups and mob behaviour
 8.8 How cultures differ
+8.9 How values change: shifting norms, morality and the coarsening (or liberation) of culture
+8.10 Polarisation: political, cultural and gender divides, and how societies split
+8.11 The modern malaise: loneliness, collapsing family and community, social media, and the search for meaning
+*Note for 8.9–8.11: these are contested subjects. Include books arguing that modern societies are in decline and books arguing against that view, so the reader sees the strongest case on each side. Each entry should say which side it argues.*
 
 ### 9. Politics and Geopolitics
 9.0 Overviews
@@ -204,9 +208,10 @@ Status: **DRAFT v0.3**, for review before any books are generated.
 
 ---
 
-Totals: 18 main topics with 140 subtopics including Overviews, plus 7 minor topics, so up to about 1470 books.
+Totals: 18 main topics with 143 subtopics including Overviews, plus 7 minor topics, so up to about 1500 books.
 
 ## Changelog
+- v0.6: Added 8.9–8.11 on social change, polarisation and modern malaise.
 - v0.5: Added 6.13 (wealth without a head start: entrepreneurship from poverty), 6.14 (wealth in India) and 6.15 (business in India).
 - v0.4: Added 6.9–6.12 on building wealth through business, and 7.7 on thriving in the age of AI.
 - v0.3:

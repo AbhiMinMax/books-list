@@ -17,7 +17,7 @@ A large list of nonfiction generalist books, organised by topic.
 | 5. Thinking Clearly and Deciding Well | ✅ Done: 37 books across 7 subtopics (+1 also worth reading) |
 | 6. Money and Wealth | ⏳ New subtopics 6.9–6.15 to fill. Done so far: 40 books across 9 subtopics |
 | 7. Work and Career | ⏳ New subtopic 7.7 (AI) to fill. Done so far: 27 books across 7 subtopics |
-| 8. How Society Really Works | ✅ Done: 29 books across 9 subtopics (+1 also worth reading) |
+| 8. How Society Really Works | ⏳ New subtopics 8.9–8.11 to fill. Done so far: 29 books across 9 subtopics (+1 also worth reading) |
 | 9. Politics and Geopolitics | ✅ Done: 28 books across 8 subtopics |
 | All others | ⏳ Not started |
 
