@@ -10,9 +10,9 @@ A large list of nonfiction generalist books, organised by topic.
 ## Progress
 | Topic | Status |
 |---|---|
-| 1. Big Ideas and Hidden Connections | ✅ Done: 78 books across 10 subtopics |
-| 2. Power and Influence | ✅ Done: 64 books across 9 subtopics |
-| 3. People and Relationships | ✅ Done: 53 books across 8 subtopics |
+| 1. Big Ideas and Hidden Connections | ✅ Done: 83 books across 10 subtopics (+1 also worth reading); rechecked under v0.9 |
+| 2. Power and Influence | ✅ Done: 64 books across 9 subtopics (+1 also worth reading) |
+| 3. People and Relationships | ✅ Done: 54 books across 8 subtopics |
 | 4. Understanding Yourself | ✅ Done: 36 books across 7 subtopics |
 | 5. Thinking Clearly and Deciding Well | ✅ Done: 37 books across 7 subtopics (+1 also worth reading) |
 | All others | ⏳ Not started |

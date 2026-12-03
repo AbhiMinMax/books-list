@@ -2,7 +2,7 @@
 
 *Spirit: wide-ranging books that connect dots across fields, and lenses (systems, networks, energy, information, scale, evolution, mathematics) that make hidden patterns in everyday life visible.*
 
-Generated under `RULES.md` v0.8 and `TAXONOMY.md` v0.3. Rule 4.3 (stricter self-help checks) does not apply to this topic, but each entry still names its backing.
+Generated under `RULES.md` v0.8 and `TAXONOMY.md` v0.3; rechecked under v0.9 (rules 10–12: recent-book search per subtopic, same-author limit lifted). Rule 4.3 (stricter self-help checks) does not apply to this topic, but each entry still names its backing.
 
 Authors listed twice in this topic, with clearly different books: James Gleick (1.2, 1.4), James C. Scott (1.1, 1.6), Charles C. Mann (1.1, 1.5), Donella Meadows (1.2, and co-author in 1.5).
 
@@ -11,6 +11,7 @@ Authors listed twice in this topic, with clearly different books: James Gleick (
 ## 1.0 Overviews
 
 Lesser-known quota: Connections, The Ascent of Man, Mind and Nature, Nonzero (4 of 9). ✅
+Recent-book search (rule 11, v0.9 recheck): 2024–26 best-of lists turned up no new cross-disciplinary overview that beats those listed.
 
 - Title: Sapiens: A Brief History of Humankind
   Author: Yuval Noah Harari
@@ -114,7 +115,8 @@ Lesser-known quota: Connections, The Ascent of Man, Mind and Nature, Nonzero (4 
 
 ## 1.1 Why the world is the way it is (deep causes: geography, germs, energy, climate)
 
-Lesser-known quota: Plagues and Peoples, Against the Grain, The Long Summer, The Fate of Rome (4 of 9). ✅
+Lesser-known quota: Plagues and Peoples, Against the Grain, The Long Summer, The Fate of Rome (4 of 10). ✅
+Recent-book search (rule 11): added *Apocalypse* (Wade, 2025).
 Considered: Alfred Crosby's *The Columbian Exchange* (1972), which coined the term, was dropped because it was published by an academic press (Greenwood, rule 3.1). Mann's *1493* covers the same story for general readers. *The Revenge of Geography* (Kaplan) was dropped because it overlaps with Marshall.
 
 - Title: Guns, Germs, and Steel: The Fates of Human Societies
@@ -210,11 +212,22 @@ Considered: Alfred Crosby's *The Columbian Exchange* (1972), which coined the te
 ### Considered and placed elsewhere
 - *Collapse* (Diamond) goes to 10.1. *Why Nations Fail* (Acemoglu & Robinson) goes to 8.2 or 6.3.
 
+- Title: Apocalypse: How Catastrophe Transformed Our World and Can Forge New Futures
+  Author: Lizzie Wade
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 1.1
+  Secondary tags: 1.6, 10.3
+  Why it's here: A *Science* correspondent uses new archaeology to retell collapses, from the end of Old Kingdom Egypt and the Classic Maya to the Black Death, as transformations rather than endings: what people did next mattered more than the disaster. Backing: research (archaeology) and reporting.
+  Verified via: https://kirkusreviews.com/book-reviews/lizzie-wade/apocalypse-4/print
+
 ---
 
 ## 1.2 Systems, complexity and emergence
 
 Lesser-known quota: Systemantics, Ubiquity, Waldrop's *Complexity* (3 of 8). ✅
+Recent-book search (rule 11): 2024–26 complexity titles found were academic or business books; *The Unaccountability Machine* (2024) is placed in 1.6.
 Considered: Per Bak's *How Nature Works* was dropped because *Ubiquity* covers the same idea more accessibly.
 
 - Title: Thinking in Systems: A Primer
@@ -303,6 +316,7 @@ Considered: Per Bak's *How Nature Works* was dropped because *Ubiquity* covers t
 ## 1.3 Networks, and how things spread
 
 Lesser-known quota: Six Degrees, The Rules of Contagion, Change (3 of 7). ✅
+Recent-book search (rule 11): *Dots and Lines* (Bonato, Johns Hopkins UP, 2025) was found but not verified in enough depth to judge; nothing added.
 Excluded under C8: *The Tipping Point* (Gladwell). Its "Law of the Few", that a handful of influential people drive social epidemics, is challenged by network research, including Watts's and Centola's work listed here, which covers the same ground on better evidence.
 
 - Title: Linked: The New Science of Networks
@@ -380,6 +394,7 @@ Excluded under C8: *The Tipping Point* (Gladwell). Its "Law of the Few", that a 
 ## 1.4 Information, entropy and energy as lenses on everything
 
 Lesser-known quota: Why Information Grows, Into the Cool, Four Laws That Drive the Universe, What Is Life? (4 of 7). ✅
+Recent-book search (rule 11): only textbooks and a Very Short Introduction (*Entropy*, Binney, 2025) turned up; nothing added.
 
 - Title: The Information: A History, a Theory, a Flood
   Author: James Gleick
@@ -456,7 +471,8 @@ Lesser-known quota: Why Information Grows, Into the Cool, Four Laws That Drive t
 
 ## 1.5 Scale, growth and limits
 
-Lesser-known quota: Overshoot, The Ultimate Resource (2 of 6, in proportion to the 3-in-10 rule). ✅
+Lesser-known quota: Overshoot, The Ultimate Resource (2 of 7, in proportion to the 3-in-10 rule). ✅
+Recent-book search (rule 11): added *More Everything Forever* (Becker, 2025).
 Excluded under 3.1: *The Collapse of Complex Societies* (Joseph Tainter), an academic monograph. Excluded under C8: *The Population Bomb* (Ehrlich), whose confident predictions of mass famine failed.
 Considered: *Size* (Smil, 2023) was dropped because Smil is already in 1.4 and reviewers rated it below his other books.
 
@@ -521,11 +537,22 @@ Considered: *Size* (Smil, 2023) was dropped because Smil is already in 1.4 and r
   ⚠️ Borderline on 3.1: published by the University of Illinois Press, but written as a book-length essay for general readers and read mainly outside academia. Its unrelenting pessimism is a matter of argument, not proof.
   Verified via: https://en.wikipedia.org/wiki/Overshoot_(book)
 
+- Title: More Everything Forever: AI Overlords, Space Empires, and Silicon Valley's Crusade to Control the Fate of Humanity
+  Author: Adam Becker
+  First published: 2025
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 1.5
+  Secondary tags: 13.0, 15.5
+  Why it's here: An astrophysicist turned journalist tests the tech elite's visions of endless growth, space colonies and superintelligent AI against physics and evidence, and finds them implausible. A useful reality check on limits. Kirkus Best Book of 2025. Backing: science and reporting. Caveat: polemical; reviewers note he can lump all technologists together.
+  Verified via: https://hachettebookgroup.com/titles/adam-becker/more-everything-forever/9781541619593?lens=basic-books
+
 ---
 
 ## 1.6 Unintended consequences and second-order effects
 
-Lesser-known quota: Why Things Bite Back, The Logic of Failure, The Tyranny of Metrics, Economics in One Lesson (4 of 8). ✅
+Lesser-known quota: Why Things Bite Back, The Logic of Failure, The Tyranny of Metrics, Economics in One Lesson (4 of 9). ✅
+Recent-book search (rule 11): added *The Unaccountability Machine* (Davies, 2024).
 
 - Title: Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed
   Author: James C. Scott
@@ -609,11 +636,22 @@ Lesser-known quota: Why Things Bite Back, The Logic of Failure, The Tyranny of M
   Why it's here: The classic case of a chemical miracle, DDT, turning out to poison birds, rivers and food chains far beyond its targets, while pests evolved resistance. It led to the US agricultural DDT ban and helped create the EPA. Backing: scientific evidence. Its cancer claims were weaker than the rest, and later accusations that it caused malaria deaths are considered a myth.
   Verified via: https://en.wikipedia.org/wiki/Silent_Spring
 
+- Title: The Unaccountability Machine: Why Big Systems Make Terrible Decisions – and How the World Lost Its Mind
+  Author: Dan Davies
+  First published: 2024 (US edition 2025)
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 1.6
+  Secondary tags: 1.2, 2.2, 7.4
+  Why it's here: Why do airlines, companies and governments produce outcomes nobody involved wants? Davies, a former Bank of England economist, revives Stafford Beer's management cybernetics to explain "accountability sinks": rules and procedures that make decisions no one can be blamed for. *The Economist* called it one of the most useful books of 2024. Backing: argument, history and cases.
+  Verified via: https://www.profilebooks.com/titles/dan-davies/the-unaccountability-machine/
+
 ---
 
 ## 1.7 Evolution beyond biology (ideas, culture, technology)
 
-Lesser-known quota: Not by Genes Alone, The Nature of Technology, The Origin of Wealth, How Buildings Learn (4 of 7). ✅
+Lesser-known quota: Not by Genes Alone, The Nature of Technology, The Origin of Wealth, How Buildings Learn, Everything Evolves (5 of 8). ✅
+Recent-book search (rule 11): added *Everything Evolves* (Vellend, 2025).
 Excluded under C8 / 4.2a: *The Meme Machine* (Susan Blackmore). It presents memetics, a contested framework, as science, and Henrich and Richerson & Boyd cover cultural evolution on firmer ground.
 
 - Title: The Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter
@@ -689,11 +727,23 @@ Excluded under C8 / 4.2a: *The Meme Machine* (Susan Blackmore). It presents meme
 ### Considered and placed elsewhere
 - *The Selfish Gene* (Dawkins) goes to 12.4. *The WEIRDest People in the World* (Henrich) goes to 8.8.
 
+- Title: Everything Evolves: Why Evolution Explains More Than We Think, From Proteins to Politics
+  Author: Mark Vellend
+  First published: 2025
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 1.7
+  Secondary tags: 12.2, 1.0
+  Why it's here: An ecologist argues that evolution is a general process of change, not just biology, and uses it to explain how languages, economies, technologies and political institutions develop. Backing: research and argument. Lesser-known.
+  ⚠️ Borderline on rule 3.1: published by a university press (Princeton), but written for and reviewed as a general-audience book.
+  Verified via: https://www.kirkusreviews.com/book-reviews/mark-vellend/everything-evolves/print
+
 ---
 
 ## 1.8 Hidden histories of everyday things
 
 Lesser-known quota: The Evolution of Useful Things, The Toaster Project, Consider the Fork, Material World (4 of 10). ✅
+Recent-book search (rule 11): *Rope* (Queeney, 2025) added under "Also worth reading" because the subtopic is at the cap.
 Considered: *Cod* (Kurlansky) was dropped for *Salt*, which is broader. *How We Got to Now* (Steven Johnson) was dropped because Johnson is in 1.2.
 
 - Title: Salt: A World History
@@ -796,11 +846,15 @@ Considered: *Cod* (Kurlansky) was dropped for *Salt*, which is broader. *How We 
   Why it's here: An economics journalist follows six materials (sand, salt, iron, copper, oil and lithium) from mines to factories and shows that the "weightless" digital economy rests on huge physical supply chains. Backing: reporting. Shortlisted for the British Academy Book Prize. Lesser-known.
   Verified via: https://www.thebritishacademy.ac.uk/british-academy-book-prize/2024/material-world/
 
+### Also worth reading (1.8)
+- *Rope: How a Bundle of Twisted Fibers Became the Backbone of Civilization*, Tim Queeney (2025). A sailor and writer's history of the oldest, least noticed technology, from prehistoric cordage to ships, bridges and space elevators. Verified via: https://chireviewofbooks.com/2025/08/15/a-yarn-as-old-as-civilization-the-braided-history-of-rope/
+
 ---
 
 ## 1.9 Mathematics as a lens on the world
 
 Lesser-known quota: Innumeracy, The Maths of Life and Death, The Mathematics of Life (3 of 8). ✅
+Recent-book search (rule 11): *Big Math* (2026, from `MUST_INCLUDE.md`) already covers the newest ground.
 Must-include: *Big Math* (see MUST_INCLUDE.md). It is a second Strogatz book here, allowed because it is clearly different from *Infinite Powers* and was asked for by name.
 Considered and placed elsewhere: *The Mathematical Experience* (Davis & Hersh) is about what mathematics is, so it goes to 12.2. *The Drunkard's Walk* and *The Art of Statistics* go to 5.2 and 5.3. *The Joy of x* was dropped because Strogatz is listed with *Infinite Powers*.
 
