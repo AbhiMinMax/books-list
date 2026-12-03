@@ -165,7 +165,7 @@ Status: **DRAFT v0.2**, for review before any books are generated.
 
 ---
 
-Totals: 16 main topics with 113 subtopics including Overviews, plus 7 minor topics, so up to about 1,200 books.
+Totals: 16 main topics with 109 subtopics including Overviews, plus 7 minor topics, so up to about 1,160 books.
 
 ## What changed from v0.1
 - Subtopics are now real-life questions instead of academic categories.
