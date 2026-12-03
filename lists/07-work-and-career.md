@@ -380,7 +380,7 @@ Balance: the books range from optimistic (Hoffman, Mollick) through sceptical (N
   Difficulty: Easy
   Primary subtopic: 7.7
   Secondary tags: 13.4, 8.4, 15.4
-  Why it's here: An Oxford economist and former government adviser argues that, unlike earlier waves, AI will eventually leave not enough work for everyone, because machines will take over tasks rather than whole jobs until few tasks are left. He then asks how income and meaning can be shared without work. Shortlisted for the FT & McKinsey Business Book of the Year. Backing: economic argument and history. Note: many economists think he underrates how often new kinds of work have appeared. His remedy, a "Big State" paying a conditional basic income, is one contested answer among several.
+  Why it's here: An Oxford economist and former government adviser argues that, unlike earlier waves, AI will eventually leave not enough work for everyone, because machines will take over tasks rather than whole jobs until few tasks are left. He then asks how income and meaning can be shared without work. Nominated for the FT & McKinsey Business Book of the Year. Backing: economic argument and history. Note: many economists think he underrates how often new kinds of work have appeared. His remedy, a "Big State" paying a conditional basic income, is one contested answer among several.
   Verified via: https://www.publishersweekly.com/978-1-250-17351-5
 
 - Title: Superagency: What Could Possibly Go Right with Our AI Future

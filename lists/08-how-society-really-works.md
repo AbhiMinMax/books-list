@@ -402,7 +402,7 @@ Owner's note applied: books here take cultural decline seriously and explain it.
   Difficulty: Moderate
   Primary subtopic: 8.9
   Secondary tags: 8.11, 4.0
-  Why it's here: A historian who belonged to neither party argues that a culture of self-absorption, therapy and celebrity had replaced older ideals of self-reliance, duty and continuity between generations, leaving people anxious, dependent and cut off from the past. A surprise bestseller whose diagnosis reads more true now than then. Backing: cultural history and social criticism. Note: leans on psychoanalytic ideas that are now dated. Lesser-known today.
+  Why it's here: A historian who fitted neither left nor right argues that a culture of self-absorption, therapy and celebrity had replaced older ideals of self-reliance, duty and continuity between generations, leaving people anxious, dependent and cut off from the past. A surprise bestseller whose diagnosis reads more true now than then. Backing: cultural history and social criticism. Note: leans on psychoanalytic ideas that are now dated. Lesser-known today.
   Verified via: https://en.wikipedia.org/wiki/The_Culture_of_Narcissism
 
 - Title: The Closing of the American Mind: How Higher Education Has Failed Democracy and Impoverished the Souls of Today's Students
@@ -412,7 +412,7 @@ Owner's note applied: books here take cultural decline seriously and explain it.
   Difficulty: Demanding
   Primary subtopic: 8.9
   Secondary tags: 15.5, 8.6
-  Why it's here: A philosopher argues that relativism, taught as open-mindedness, had left students unable to ask whether anything is true or good, and traces the idea through German philosophy into American universities and popular culture. A long-running bestseller that started the culture wars over education. Backing: philosophical and cultural argument. Note: critics found it elitist and sweeping, especially on popular music.
+  Why it's here: A philosopher argues that relativism, taught as open-mindedness, had left students unable to ask whether anything is true or good, and traces the idea through German philosophy into American universities and popular culture. A long-running bestseller that helped start the culture wars over education. Backing: philosophical and cultural argument. Note: critics found it elitist and sweeping, especially on popular music.
   Demanding, but unique (rule 3.7): the founding statement of the case that the loss of shared standards of truth and goodness starts in education.
   Verified via: https://en.wikipedia.org/wiki/The_Closing_of_the_American_Mind
 
@@ -498,7 +498,7 @@ Recent-book search (rule 11): added *The Anxious Generation* (Haidt, 2024). See 
   Difficulty: Easy
   Primary subtopic: 8.11
   Secondary tags: 8.4, 3.5
-  Why it's here: An economist, writing as a political moderate, shows that children raised by two married parents do better on almost every measure, even after accounting for income, and that the decline of marriage outside the educated class is widening inequality. She argues that it is time to say so plainly, despite discomfort on the left. Backing: economic research. Note: critics say she gives too little weight to the economic causes of falling marriage rates. Lesser-known.
+  Why it's here: An economist shows that children raised by two married parents do better on almost every measure, even after accounting for income, and that the decline of marriage outside the educated class is widening inequality. She argues that it is time to say so plainly, despite discomfort on the left. Backing: economic research. Note: critics say she gives too little weight to the economic causes of falling marriage rates. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/Melissa_Kearney
 
 - Title: Hillbilly Elegy: A Memoir of a Family and Culture in Crisis

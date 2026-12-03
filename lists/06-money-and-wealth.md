@@ -2,15 +2,16 @@
 
 *Spirit: clear, grounded books on what money is, how economies and markets really behave, why some people and nations get rich, and how ordinary people can avoid being fleeced. No get-rich-quick books.*
 
-Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3 (no `MUST_INCLUDE.md` books fall in this topic). Rule 4.3 applies: every "Why it's here" line names its backing, and red flags are stated. Every subtopic includes a search for books from 2024–26 (rule 11).
+Generated under `RULES.md` v0.9 and `TAXONOMY.md` v0.3; rechecked and extended to 6.9–6.15 under `TAXONOMY.md` v0.6, which also brings in one `MUST_INCLUDE.md` book (*The Almanack of Naval Ravikant*, 6.9). Rule 4.3 applies: every "Why it's here" line names its backing, and red flags are stated. Every subtopic includes a search for books from 2024–26 (rule 11).
 
-Already listed elsewhere and not repeated: *Economics in One Lesson* (1.6), *The Origin of Wealth* (1.7), *The Unaccountability Machine* (1.6), *Fifty Inventions That Shaped the Modern Economy* (1.8); *Against the Gods*, *Fooled by Randomness*, *Success and Luck* and *On the Edge* (5.2); *Poor Charlie's Almanack* (5.4); *Scarcity* (4.4); *Charlatans* and *The Confidence Game* (2.5); *Barbarians at the Gate* (2.2).
+Already listed elsewhere and not repeated: *Economics in One Lesson* (1.6), *The Origin of Wealth* (1.7), *The Unaccountability Machine* (1.6), *Fifty Inventions That Shaped the Modern Economy* (1.8); *Against the Gods*, *Fooled by Randomness*, *Success and Luck* and *On the Edge* (5.2); *Poor Charlie's Almanack* (5.4); *Scarcity* (4.4); *Charlatans* and *The Confidence Game* (2.5); *Barbarians at the Gate* (2.2); *Zero to One*, *The Lean Startup* and *The Hard Thing About Hard Things* (7.4); *Getting to Yes* and *Never Split the Difference* (2.4); *How to Win Friends and Influence People* (3.0); *Influence* (2.3).
 
 ---
 
 ## 6.0 Overviews
 
-Lesser-known quota: Economics: The User's Guide, Capitalism: A Global History (2 of 3). ✅
+Lesser-known quota: Economics: The User's Guide, Capitalism: A Global History (2 of 4). ✅
+Recheck (balance): added Sowell's *Basic Economics* so that this overview is not tilted towards critics of markets. Chang's and Beckert's slants are now stated.
 Recent-book search (rule 11): added *Capitalism: A Global History* (Beckert, 2025). *Chokepoints* (Fishman, 2025; FT Business Book of the Year shortlist) is about economic warfare between states and is left for Topic 8.
 
 - Title: Naked Economics: Undressing the Dismal Science
@@ -23,6 +24,16 @@ Recent-book search (rule 11): added *Capitalism: A Global History* (Beckert, 202
   Why it's here: The friendliest tour of the whole subject: markets, incentives, government, information, productivity, money and trade, all explained without a single graph or equation. Backing: standard economics, explained with examples.
   Verified via: https://en.wikipedia.org/wiki/Naked_Economics
 
+- Title: Basic Economics: A Citizen's Guide to the Economy (later editions: *A Common Sense Guide to the Economy*)
+  Author: Thomas Sowell
+  First published: 2000 (fifth edition 2014)
+  Original language: English
+  Difficulty: Easy (long)
+  Primary subtopic: 6.0
+  Secondary tags: 6.2, 6.6
+  Why it's here: An economist explains how prices, profits, wages, rent control, trade and government policy actually work, with no graphs or equations, by tracing what happens next, and next again, after a policy is adopted. The clearest account of how markets allocate scarce resources, and a counterweight to Chang below. Backing: standard economics and historical examples from many countries. Note: written from a free-market standpoint, and critics say it gives too little weight to market failures.
+  Verified via: https://en.wikipedia.org/wiki/Basic_Economics
+
 - Title: Economics: The User's Guide
   Author: Ha-Joon Chang
   First published: 2014
@@ -30,7 +41,7 @@ Recent-book search (rule 11): added *Capitalism: A Global History* (Beckert, 202
   Difficulty: Easy
   Primary subtopic: 6.0
   Secondary tags: 6.2, 6.3
-  Why it's here: A Cambridge economist argues that economics is not one science but several competing schools (classical, Keynesian, Austrian, Marxist and others) and lays them out side by side so readers can judge for themselves. A good antidote to textbooks that present one view as the truth. Backing: history of ideas and data. Lesser-known.
+  Why it's here: A Cambridge economist argues that economics is not one science but several competing schools (classical, Keynesian, Austrian, Marxist and others) and lays them out side by side so readers can judge for themselves. A good antidote to textbooks that present one view as the truth. Backing: history of ideas and data. Note: Chang is a well-known heterodox critic of free-market economics, and his own sympathies show. Read Sowell above for the other side. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/Ha-Joon_Chang
 
 - Title: Capitalism: A Global History
@@ -41,7 +52,7 @@ Recent-book search (rule 11): added *Capitalism: A Global History* (Beckert, 202
   Primary subtopic: 6.0
   Secondary tags: 6.3, 1.1
   Why it's here: A Harvard historian traces capitalism from merchants in 12th-century Aden through slavery, industrialisation and today. He argues that it was global from the start, not a European invention, and was spread by a great deal of coercion as well as trade. Backing: history (wide primary and secondary research). Kirkus starred review. Lesser-known.
-  Demanding, but unique (rule 3.7): the only single-volume global history of capitalism this up to date. Caveat: some reviewers find its framing politically pointed.
+  Demanding, but unique (rule 3.7): the only single-volume global history of capitalism this up to date. Caveat: written from the left, with a strong emphasis on coercion and slavery, and some reviewers find its framing politically pointed.
   Verified via: https://www.kirkusreviews.com/book-reviews/sven-beckert/capitalism-2/print
 
 ---
@@ -79,7 +90,7 @@ Recent-book search (rule 11): nothing notable from 2024–26 found.
   Difficulty: Moderate (long)
   Primary subtopic: 6.1
   Secondary tags: 15.5, 11.1
-  Why it's here: An anthropologist argues that credit and debt came before coins and barter, and that debt has always been a moral and political relationship, not only an economic one. Provocative and wide-ranging. Backing: anthropology and history.
+  Why it's here: An anthropologist argues that credit and debt came before coins and barter, and that debt has always been a moral and political relationship, not only an economic one. Provocative and wide-ranging. Backing: anthropology and history. Note: Graeber was an anarchist activist, and his politics shape the book's later chapters.
   ⚠️ Borderline on C8: critics point to contradictions, conceptual muddles and factual errors. Kept because its core point (barter did not come first) is well supported and no other popular book makes the case. Read it as an argument, not a textbook.
   Verified via: https://en.wikipedia.org/wiki/Debt:_The_First_5000_Years
 
@@ -87,7 +98,8 @@ Recent-book search (rule 11): nothing notable from 2024–26 found.
 
 ## 6.2 Thinking like an economist
 
-Lesser-known quota: Economics Rules, 23 Things They Don't Tell You About Capitalism (2 of 4). ✅
+Lesser-known quota: Economics Rules, 23 Things They Don't Tell You About Capitalism (2 of 5). ✅
+Recheck (balance): added *Free to Choose* so the classic case for markets sits beside Chang's case against.
 Recent-book search (rule 11): nothing notable from 2024–26 found.
 
 - Title: The Worldly Philosophers: The Lives, Times and Ideas of the Great Economic Thinkers
@@ -120,6 +132,16 @@ Recent-book search (rule 11): nothing notable from 2024–26 found.
   Why it's here: A Harvard economist explains what economic models are good for: each is a simplified map that fits some situations and not others. The skill lies in choosing the right one, and economics goes wrong when one model is treated as universal truth. Backing: argument from inside the profession. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/Dani_Rodrik
 
+- Title: Free to Choose: A Personal Statement
+  Authors: Milton Friedman, Rose D. Friedman
+  First published: 1980
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.2
+  Secondary tags: 6.6, 9.2, 15.5
+  Why it's here: A Nobel economist and his wife make the case that economic freedom and political freedom go together. They argue for prices over planning, school choice over state monopolies, and against tariffs and inflation, explaining how well-meant interventions often hurt the people they aim to help. Written alongside a ten-part television series and a bestseller in its year. Backing: economic argument and history. Note: a deliberately one-sided case for markets; pair it with *23 Things* below.
+  Verified via: https://en.wikipedia.org/wiki/Free_to_Choose
+
 - Title: 23 Things They Don't Tell You About Capitalism
   Author: Ha-Joon Chang
   First published: 2010
@@ -127,7 +149,7 @@ Recent-book search (rule 11): nothing notable from 2024–26 found.
   Difficulty: Easy
   Primary subtopic: 6.2
   Secondary tags: 6.3, 11.4
-  Why it's here: Short, punchy chapters challenge free-market orthodoxy, for example that there is no such thing as a free market, that the washing machine changed the world more than the internet, and that rich countries got rich through protectionism. Backing: history and data. A deliberately one-sided corrective; pair it with *Naked Economics* or *The Undercover Economist*. Lesser-known.
+  Why it's here: Short, punchy chapters challenge free-market orthodoxy, for example that there is no such thing as a free market, that the washing machine changed the world more than the internet, and that rich countries got rich through protectionism. Backing: history and data. A deliberately one-sided corrective; pair it with *Free to Choose* above. Lesser-known.
   Verified via: https://en.wikipedia.org/wiki/Ha-Joon_Chang
 
 ---
@@ -481,3 +503,316 @@ Recent-book search (rule 11): 2024–26 scam books are covered in 2.5 (*Charlata
   Secondary tags: 6.5, 7.4
   Why it's here: How Enron's executives used accounting tricks and a culture of arrogance to fake profits until the company collapsed in 2001. Written by the *Fortune* reporter who first asked whether Enron was overpriced. Backing: investigative reporting.
   Verified via: https://en.wikipedia.org/wiki/The_Smartest_Guys_in_the_Room_(book)
+
+---
+
+## 6.9 How wealth is really built: ownership vs. salary, equity, compounding, leverage
+
+Lesser-known quota: The Joys of Compounding, The Wealth Ladder (2 of 4). ✅
+Recent-book search (rule 11): added *The Wealth Ladder* (Maggiulli, 2025). See also *The Psychology of Money* and *The Millionaire Next Door* (6.4).
+Excluded under C8: *Rich Dad Poor Dad* (Kiyosaki, 1997). Its core point about assets is better made by the books here, and the "rich dad" story has never been shown to be true. Its author's own business record makes it a red flag under rule 4.3.
+
+- Title: The Almanack of Naval Ravikant: A Guide to Wealth and Happiness
+  Author: Naval Ravikant (compiled by Eric Jorgenson)
+  First published: 2020
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.9
+  Secondary tags: 4.6, 15.4
+  Why it's here: An angel investor's ideas, gathered from his tweets, podcasts and essays: you will not get rich renting out your time, so build ownership (equity) in something; seek "specific knowledge" that cannot be trained; and use the leverage of capital, people, code and media, the last two of which cost nothing to copy. The second half turns to happiness as a skill. Required by `MUST_INCLUDE.md`. Backing: the author's experience.
+  Kept under rule 4.2a. **Unique:** the clearest short statement of why ownership and leverage, not salary, build wealth, and why code and media change the game. **Limits:** backed by experience, not research. Aphoristic, and written by a winner, so it suffers from survivorship bias: it says little about the many who take the same risks and fail.
+  Verified via: https://en.wikipedia.org/wiki/Naval_Ravikant
+
+- Title: The Richest Man in Babylon
+  Author: George S. Clason
+  First published: 1926 (from pamphlets issued 1920–24)
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.9
+  Secondary tags: 6.4
+  Why it's here: Parables set in ancient Babylon teach the oldest rules of wealth: pay yourself first (keep at least a tenth of what you earn), make savings work by putting them into productive assets, avoid schemes that promise too much, and get advice only from people who know the trade. Short and memorable. Backing: none beyond common sense; the setting is invented.
+  Kept under rule 4.2a. **Unique:** the classic, memorable statement of saving and putting money to work, still widely read nearly a century on. **Limits:** fiction-style parables, not evidence; says nothing about modern instruments such as index funds or taxes.
+  Verified via: https://en.wikipedia.org/wiki/The_Richest_Man_in_Babylon
+
+- Title: The Joys of Compounding: The Passionate Pursuit of Lifelong Learning
+  Author: Gautam Baid
+  First published: 2019 (revised and updated edition, Columbia Business School Publishing, 2020)
+  Original language: English
+  Difficulty: Moderate (long)
+  Primary subtopic: 6.9
+  Secondary tags: 6.12, 5.4, 15.4
+  Why it's here: An Indian-born portfolio manager shows that compounding works on knowledge, habits, reputation and relationships as well as on money. He gathers the lessons of Buffett, Munger and other long-term investors on patience, temperament and decision-making. Backing: synthesis of investors' writings and the author's experience. Red flag stated: the author runs an investment fund. Note: reviewers praise its range of quotations, but some find it more a commonplace book than an argument. Lesser-known.
+  Verified via: https://rpc.cfainstitute.org/blogs/enterprising-investor/2020/book-review-the-joys-of-compounding
+
+- Title: The Wealth Ladder: Proven Strategies for Every Step of Your Financial Life
+  Author: Nick Maggiulli
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.9
+  Secondary tags: 6.4
+  Why it's here: A data scientist divides net worth into six levels, each about ten times the last, and shows with US data that the right strategy changes at each level. At the bottom, income matters most and frugality matters least. In the middle, home ownership matters. At the top, invested assets do the work, and even large savings take decades to move a person up one level. A realistic map of how wealth actually grows. Backing: US household wealth data and analysis. Red flag stated: the author works at a wealth-management firm. Note: written for Americans, and reviewers note it says little about how family help or inheritance speeds the climb. Lesser-known.
+  Verified via: https://www.penguinrandomhouse.com/books/770215/the-wealth-ladder-by-nick-maggiulli/9780593854044/
+
+---
+
+## 6.10 How businesses make money: business models, moats, pricing
+
+Lesser-known quota: 7 Powers, Competition Demystified (2 of 4). ✅
+Recent-book search (rule 11): nothing from 2024–26 found that adds to these. See also *Zero to One* (7.4) on monopoly and *Power and Prediction* (7.7).
+
+- Title: The Personal MBA: Master the Art of Business
+  Author: Josh Kaufman
+  First published: 2010 (10th anniversary edition 2020)
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.10
+  Secondary tags: 7.4, 6.11
+  Why it's here: Every business does five things: it creates something valuable, markets it, sells it, delivers it and makes enough money to keep going. Kaufman explains more than 200 core ideas from value creation and pricing to systems and human nature in short entries, a self-taught business education in one volume. Backing: synthesis of business literature and the author's corporate experience. Red flag stated: the author sells business-education material based on the book. Kept because the book stands on its own and does not upsell.
+  Verified via: https://www.publishersweekly.com/9781591843528
+
+- Title: 7 Powers: The Foundations of Business Strategy
+  Author: Hamilton Helmer
+  First published: 2016
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.10
+  Secondary tags: 6.12, 7.4
+  Why it's here: A strategy adviser, investor and Stanford teacher argues that a business earns lasting high profits only from one of seven sources of "Power": scale economies, network economies, counter-positioning, switching costs, branding, a cornered resource or process power. Each needs both a benefit to the owner and a barrier to rivals. Widely used in tech companies, including Netflix and Spotify. Backing: theory built from case studies and decades of consulting and investing. Lesser-known outside tech and investing.
+  Verified via: https://www.goodreads.com/book/show/33014624
+
+- Title: The Little Book That Builds Wealth: The Knockout Formula for Finding Great Investments
+  Author: Pat Dorsey
+  First published: 2008
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.10
+  Secondary tags: 6.12, 6.4
+  Why it's here: Morningstar's former head of equity research explains economic "moats", the durable advantages (intangible assets, switching costs, network effects and cost advantages) that let a few companies earn high returns on capital for decades. He also debunks false moats such as good products, market share or a great manager. Short and clear. Backing: equity research and examples. Note: the title oversells; it is about understanding businesses, not a formula.
+  Verified via: https://gov.wiley.com/WileyCDA/WileyTitle/productCd-047022651X.html
+
+- Title: Competition Demystified: A Radically Simplified Approach to Business Strategy
+  Authors: Bruce Greenwald, Judd Kahn
+  First published: 2005
+  Original language: English
+  Difficulty: Moderate (long)
+  Primary subtopic: 6.10
+  Secondary tags: 6.12, 2.7
+  Why it's here: A Columbia Business School professor argues that one question matters most in strategy: are there barriers to entry? Without them, the only route to profit is operating efficiency. With them, the game is about protecting the advantage and handling the few rivals inside the walls, which he analyses with simple game theory. Cases range from retail and brewing to computers. Backing: industrial economics and cases. Lesser-known outside business schools.
+  Verified via: https://business.columbia.edu/faculty/research/competition-demystified-radically-simplified-approach-business-strategy
+
+---
+
+## 6.11 Selling and dealmaking
+
+Lesser-known quota: SPIN Selling (1 of 3). ✅
+Recent-book search (rule 11): 2024–26 sales titles found were mainly from trainers selling programmes (rule 4.3 red flag); nothing added. Negotiation is covered in 2.4, and persuasion in 2.3.
+
+- Title: SPIN Selling
+  Author: Neil Rackham
+  First published: 1988
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.11
+  Secondary tags: 2.3, 3.7
+  Why it's here: A research psychologist's team observed more than 35,000 sales calls over 12 years and found that techniques that work in small sales, such as hard closing, backfire in large ones. What works is asking the right questions in sequence: Situation, Problem, Implication and Need-payoff. The first sales method built on systematic research rather than one salesman's anecdotes. Backing: research. Red flag stated: the author's firm sells SPIN training. Kept because the research came first. Lesser-known outside sales.
+  Verified via: https://en.wikipedia.org/wiki/Neil_Rackham
+
+- Title: The Challenger Sale: Taking Control of the Customer Conversation
+  Authors: Matthew Dixon, Brent Adamson
+  First published: 2011
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.11
+  Secondary tags: 7.5
+  Why it's here: A study of more than 6,000 sales reps sorted them into five types and found that "Challengers", who teach customers something new about their business and push back, outperform, especially in complex sales. "Relationship Builders" did worst. Backing: survey research by an advisory firm. Red flag stated: the firm (CEB) sells training in the method, and the research is the firm's own, not independently replicated.
+  Verified via: https://en.wikipedia.org/wiki/The_Challenger_Sale
+
+- Title: To Sell Is Human: The Surprising Truth About Moving Others
+  Author: Daniel H. Pink
+  First published: 2012
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.11
+  Secondary tags: 2.3, 7.2
+  Why it's here: Most people, not only salespeople, spend a large part of their working day persuading others. Pink argues that selling has changed now that buyers have as much information as sellers. Honesty and service win, extraverts are not the best salespeople (people in between do better), and clarity beats pressure. Backing: social science research and reporting. Note: some reviewers find parts obvious, and some of the studies cited are small.
+  Verified via: https://www.publishersweekly.com/9781594487156
+
+---
+
+## 6.12 Capital allocation and long-term ownership
+
+Lesser-known quota: The Outsiders, Common Stocks and Uncommon Profits (2 of 3). ✅
+Recent-book search (rule 11): Mukherjea and Desai's *The Art of Enduring* (Penguin India, September 2026) was found but is too new to have been reviewed; not added. See also *Poor Charlie's Almanack* (5.4), *The Intelligent Investor* (6.4) and *The Joys of Compounding* (6.9).
+
+- Title: The Essays of Warren Buffett: Lessons for Corporate America
+  Author: Warren E. Buffett (selected and arranged by Lawrence A. Cunningham)
+  First published: 1997 (updated editions since)
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.12
+  Secondary tags: 6.4, 6.10
+  Why it's here: Buffett's letters to Berkshire Hathaway shareholders, rearranged by theme: corporate governance, buying whole businesses, valuation, accounting, and why owners should think like owners. The clearest source on how the most successful capital allocator of his time thinks, in his own plain words. Backing: decades of practice. Note: written by a winner, so read it alongside the base rates in 6.4.
+  Verified via: https://scholarship.law.gwu.edu/faculty_publications/507
+
+- Title: The Outsiders: Eight Unconventional CEOs and Their Radically Rational Blueprint for Success
+  Author: William N. Thorndike
+  First published: 2012
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.12
+  Secondary tags: 7.5, 6.10
+  Why it's here: Eight little-known CEOs, including Henry Singleton of Teledyne, Tom Murphy of Capital Cities and Buffett himself, beat the market by huge margins over decades. They did it less by running operations brilliantly than by deciding where every dollar of cash should go: reinvestment, acquisitions, debt repayment, dividends or buybacks. Buffett called it outstanding. Backing: case studies with returns data. Note: chosen with hindsight, and some critics say buybacks and luck explain more than the book admits. Lesser-known.
+  Verified via: https://www.gsb.stanford.edu/alumni/news/books/outsiders-eight-unconventional-ceos-their-radically-rational-blueprint
+
+- Title: Common Stocks and Uncommon Profits
+  Author: Philip A. Fisher
+  First published: 1958 (revised 1960)
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.12
+  Secondary tags: 6.4, 6.10
+  Why it's here: The founder of growth investing explains how to find outstanding companies through "scuttlebutt" (talking to customers, suppliers, competitors and ex-employees), his 15 points for judging a business and its management, and why the right time to sell a great company is almost never. A major influence on Buffett. Backing: decades of investing practice. Note: older examples and some dated details. Lesser-known to general readers.
+  Verified via: https://en.wikipedia.org/wiki/Philip_Arthur_Fisher
+
+---
+
+## 6.13 Building wealth without a head start
+
+Lesser-known quota: The Dhandho Investor, Poor Little Rich Slum (2 of 4). ✅
+Recent-book search (rule 11): nothing from 2024–26 found that deals seriously with building a business from poverty; most recent titles were hustle-culture books that fail C8.
+Hidden privilege, stated: the taxonomy asks this subtopic to expose the help behind "self-made" stories. Each entry notes what head start, if any, the founder actually had. See also *Scarcity* (4.4) on why poverty makes risk-taking harder, and *The Wealth Ladder* (6.9).
+
+- Title: The Dhandho Investor: The Low-Risk Value Method to High Returns
+  Author: Mohnish Pabrai
+  First published: 2007
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.13
+  Secondary tags: 6.12, 6.15
+  Why it's here: Indian immigrants named Patel, arriving in the US from the 1970s with little capital, came to own about half of the country's motels. Pabrai shows how: buy an existing simple business cheaply, run it with family labour so costs stay below rivals', and arrange things so that the downside is small ("heads I win, tails I don't lose much"). He then applies the same logic to investing. The best book on taking risk when you cannot afford to fail. Backing: case studies and investing practice. Note: the Patels' head start was community: shared lodging, family labour and lending within the group. Red flag stated: the author runs investment funds. Lesser-known.
+  Verified via: https://theobjectivestandard.com/p/mohnish-pabrai
+
+- Title: Sam Walton: Made in America
+  Authors: Sam Walton, John Huey
+  First published: 1992
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.13
+  Secondary tags: 6.5, 7.4, 22 (Memoir)
+  Why it's here: Walmart's founder tells how he built the world's largest retailer from one variety store in small-town Arkansas: obsessive cost-cutting, copying good ideas from rivals, sharing profits with staff, and decades of thrift. Grew up in the Depression and learned the value of a dollar. Backing: first-hand experience. Note on head start: his first store was bought with a $20,000 loan from his father-in-law, a cushion most poor founders do not have. Also a self-portrait that leaves out critics' views on wages and small-town shops.
+  Verified via: https://library.usi.edu/record/140301
+
+- Title: Grinding It Out: The Making of McDonald's
+  Authors: Ray Kroc, Robert Anderson
+  First published: 1977
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.13
+  Secondary tags: 6.10, 7.4, 22 (Memoir)
+  Why it's here: A 52-year-old milkshake-machine salesman with little capital, and decades of failed ventures behind him, sees the McDonald brothers' hamburger stand and turns it into a franchise system. His key move, owning the land under the restaurants, was the real business model. A story of persistence and of starting late. Backing: first-hand account. Note: the McDonald brothers disputed his version, and he treated them badly; read it as one side's story.
+  Verified via: https://www.supersummary.com/grinding-it-out/summary/
+
+- Title: Poor Little Rich Slum: What We Saw in Dharavi and Why It Matters
+  Authors: Rashmi Bansal, Deepak Gandhi
+  First published: 2012
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.13
+  Secondary tags: 6.15, 8.4
+  Why it's here: Portraits of entrepreneurs in Mumbai's Dharavi, one of Asia's largest slums: idli sellers, khari biscuit makers, leather exporters, recyclers and others who built businesses with no capital, no safety net and no help from the state. Shows how dense networks and informal credit stand in for what banks and families provide elsewhere. Backing: interviews and reporting. Note: a Business Standard review called it an upbeat travelogue that tells subjects' stories without much checking, and darker accounts of Dharavi exist. Lesser-known outside India.
+  Verified via: https://www.business-standard.com/article/beyond-business/brand-building-on-dharavi-112082200054_1.html
+
+---
+
+## 6.14 Building wealth in India
+
+Lesser-known quota: You Can Be Rich Too (1 of 3). ✅
+Recent-book search (rule 11): a third edition of *Let's Talk Money* appeared in 2025; no other 2024–26 Indian title found that is clearly better than these.
+
+- Title: Let's Talk Money: You've Worked Hard for It, Now Make It Work for You
+  Author: Monika Halan
+  First published: 2018 (third edition 2025)
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.14
+  Secondary tags: 6.4
+  Why it's here: India's best-known personal finance writer, a long-time member of SEBI's mutual fund advisory committee, sets out a simple system for Indian households: separate accounts for income, spending and emergencies; term insurance and health cover first; then mutual funds, PPF, EPF and NPS for goals. It sells no products. Backing: decades of financial journalism and regulatory work. Note: a beginner's book; some reviewers find it thin for experienced investors.
+  Verified via: https://wikipedia.com/wiki/Let%27s_Talk_Money
+
+- Title: You Can Be Rich Too: With Goal Based Investing
+  Authors: P. V. Subramanyam, M. Pattabiraman
+  First published: 2016
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.14
+  Secondary tags: 6.4
+  Why it's here: Two well-known Indian personal-finance writers (one an IIT Madras professor) show how to plan for real goals such as children's education and retirement in Indian conditions: inflation, asset allocation between equity and debt, mutual funds and insurance, with free calculators. Practical and free of hype. Backing: financial-planning arithmetic. Red flag stated: both run personal-finance websites. Lesser-known outside India.
+  Verified via: https://freefincal.com/youcanberich/
+
+- Title: Coffee Can Investing: The Low-Risk Road to Stupendous Wealth
+  Authors: Saurabh Mukherjea, Rakshit Ranjan, Pranab Uniyal
+  First published: 2018
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.14
+  Secondary tags: 6.12, 6.10
+  Why it's here: Borrowing a 1984 idea from US fund manager Robert Kirby, the authors argue that Indian investors do best by buying a small set of companies with long records of steady revenue growth and high return on capital, then leaving them alone for ten years. They also argue that the usual Indian choices (property, gold and fixed deposits) have delivered only modest returns. Backing: back-tests on Indian market data and case studies. Red flag stated: the lead author runs a firm that sells this strategy, and back-tests always look better than the future. Note: the title oversells.
+  Verified via: https://www.business-standard.com/amp/article/beyond-business/coffee-can-investing-to-help-investors-find-answers-to-their-dilemmas-118022701272_1.html
+
+---
+
+## 6.15 Business and entrepreneurship in India
+
+Lesser-known quota: The Polyester Prince, The Marwaris (2 of 5). ✅
+Recent-book search (rule 11): Mukherjea and Desai's *The Art of Enduring* (September 2026), a follow-up to *The Unusual Billionaires*, was found but is too new to judge; not added. See also *India Unbound* (9.5) and *The Dhandho Investor* (6.13).
+
+- Title: Business Maharajas
+  Author: Gita Piramal
+  First published: 1996
+  Original language: English
+  Difficulty: Moderate (long)
+  Primary subtopic: 6.15
+  Secondary tags: 6.5, 21 (Biography)
+  Why it's here: A business historian profiles eight of India's great industrialists of the licence-raj era, including Dhirubhai Ambani, Rahul Bajaj, Aditya Birla and R. P. Goenka. She shows how they built empires through family control, political skill, risk-taking and battles with the state. Backing: interviews and research by an insider with a PhD in business history. Note: written by a member of one business family about her peers, so it is sometimes gentle with its subjects.
+  Verified via: https://en.wikipedia.org/wiki/Gita_Piramal
+
+- Title: The Polyester Prince: The Rise of Dhirubhai Ambani
+  Author: Hamish McDonald
+  First published: 1998
+  Original language: English
+  Difficulty: Moderate
+  Primary subtopic: 6.15
+  Secondary tags: 6.5, 2.2, 21 (Biography)
+  Why it's here: An Australian journalist tells how a clerk from Aden built Reliance, India's largest private company, by fair means and foul: brilliant use of the stock market and small investors, and mastery of a licence system that rewarded political influence. Legal threats kept it out of India. The later *Ambani & Sons* (2010) is an updated version. Backing: investigative reporting. Note: unauthorised and disputed by the family. Lesser-known.
+  Verified via: https://en.wikipedia.org/wiki/The_Polyester_Prince
+
+- Title: The Marwaris: From Jagat Seth to the Birlas
+  Author: Thomas A. Timberg
+  First published: 2014
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.15
+  Secondary tags: 6.13, 8.8
+  Why it's here: How a small trading community from the Rajasthan desert came to own a large share of Indian industry. Timberg points to joint-family capital, trust networks, careful accounting and a willingness to take risks, from the banker Jagat Seth in Plassey-era Bengal to the Birlas. Part of Penguin's *Story of Indian Business* series. Backing: business history by a scholar who wrote his Harvard doctorate on the subject. Note: reviewers say it covers the period after independence thinly. Lesser-known.
+  Verified via: https://www.business-standard.com/amp/article/beyond-business/it-started-with-plassey-114061201347_1.html
+
+- Title: The Unusual Billionaires
+  Author: Saurabh Mukherjea
+  First published: 2016
+  Original language: English
+  Difficulty: Moderate (long)
+  Primary subtopic: 6.15
+  Secondary tags: 6.10, 6.12
+  Why it's here: Of thousands of listed Indian firms, only a handful grew revenue by at least 10% and earned at least 15% on capital every year for a decade. Mukherjea studies seven of them, including Asian Paints, HDFC Bank, Marico and Page Industries, to show what their founders and managers did differently: careful capital allocation, deliberate moat-building and long horizons. Backing: financial screens and company case studies. Red flag stated: the author is a fund manager who invests in such companies.
+  Verified via: https://www.business-standard.com/article/opinion/the-art-of-the-sustainable-advantage-116093000045_1.html
+
+- Title: Connect the Dots: The Inspiring Stories of 20 Entrepreneurs Without an MBA Who Dared to Find Their Own Path
+  Author: Rashmi Bansal
+  First published: 2010
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 6.15
+  Secondary tags: 6.13, 7.4
+  Why it's here: Twenty Indian founders who built businesses without elite degrees, told in their own words in Bansal's conversational Hinglish style. Grouped under jugaad (making do), junoon (obsession) and zubaan (creative talent). A bestseller that showed young Indians that entrepreneurship was not only for IIM graduates. Backing: interviews. Note: inspirational in tone and largely uncritical. A reviewer noted it tells stories rather than drawing out lessons, and the sample is only of those who succeeded.
+  Verified via: https://en.wikipedia.org/wiki/Rashmi_Bansal
