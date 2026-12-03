@@ -91,6 +91,7 @@ A book passes C8 if its claims are no bigger than what backs them up. It fails i
 Influence is **not** required. Volume is controlled like this:
 
 - **Cap:** at most **10 books** per subtopic, and at most 10 in each topic's "Overviews" subtopic.
+- **Tier 2 topics** (15–22 in `TAXONOMY.md`) are capped at **5 books per subtopic**, with at least 1 of the 5 lesser-known, and are generated last.
 - **Priority order when there are more than 10 candidates:**
   1. Books that cover the subtopic well, rather than touching it in passing.
   2. Variety of angle, era, region and author background. Avoid five books making the same argument.

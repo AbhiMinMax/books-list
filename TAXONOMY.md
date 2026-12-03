@@ -4,7 +4,11 @@ Status: **DRAFT v0.1**, for review before any books are generated.
 
 Every topic starts with an **Overviews** subtopic, for books that cover the topic broadly. Each subtopic, including Overviews, holds at most 10 books (see `RULES.md`, Section 5).
 
-Totals: 23 topics, 177 subtopics including the Overviews, so up to about 1,770 books.
+**Priority tiers**
+- **Tier 1 (main focus):** topics 1–14 and 23. Up to 10 books per subtopic.
+- **Tier 2 (low interest):** topics 15–22. Up to 5 books per subtopic, and these are generated last. Any of them can be dropped entirely.
+
+Totals before the tiers were applied: 23 topics, 177 subtopics including the Overviews, so up to about 1,770 books.
 
 ---
 
