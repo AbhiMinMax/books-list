@@ -1,5 +1,7 @@
 # 2. Power and Influence
 
+*Rechecked under `RULES.md` v0.9 (rules 10–12): recent-book search per subtopic, same-author limit lifted.*
+
 *Spirit: realistic books on how power actually operates between people, in organisations and in the wider world. That includes why competence and good intentions alone rarely decide who wins.*
 
 ---
@@ -8,6 +10,7 @@
 
 Status: **PILOT BATCH**, the first test of `RULES.md` v0.6.
 Lesser-known quota: 4 of 10 (Russell, Galbraith, Canetti, de Waal). Minimum is 3. ✅
+Recent-book search (rule 11, v0.9 recheck): 2024–26 "power" titles found were current-affairs books or self-published guides; nothing added here.
 
 - Title: Power: Why Some People Have It — and Others Don't
   Author: Jeffrey Pfeffer
@@ -121,7 +124,8 @@ Lesser-known quota: 4 of 10 (Russell, Galbraith, Canetti, de Waal). Minimum is 3
 
 ## 2.1 Classic realist texts on power (strategy, statecraft, courts)
 
-Lesser-known quota: Han Feizi, Guicciardini, Gracián, La Rochefoucauld (4 of 8). ✅
+Lesser-known quota: Han Feizi, Guicciardini, Gracián, La Rochefoucauld, da Empoli (5 of 9). ✅
+Recent-book search (rule 11): added *The Hour of the Predator* (da Empoli, 2025).
 Excluded under rule 3.3: Hobbes's *Leviathan* (archaic English, 1651).
 
 - Title: The Prince
@@ -212,11 +216,24 @@ Excluded under rule 3.3: Hobbes's *Leviathan* (archaic English, 1651).
   Why it's here: More than 600 sharp aphorisms by a former rebel aristocrat. They expose how self-interest and vanity hide behind virtue. Indispensable for seeing through people, including yourself.
   Verified via: https://www.penguin.co.uk/books/34752/maxims-by-la-rochefoucauld-trans-leonard-tancock/9780140440959
 
+- Title: The Hour of the Predator
+  Author: Giuliano da Empoli
+  First published: 2025
+  Original language: French (*L'Heure des prédateurs*)
+  Translator / edition: Sam Taylor (Pushkin Press, 2025)
+  Difficulty: Easy
+  Primary subtopic: 2.1
+  Secondary tags: 2.7, 11.5, 13.6
+  Why it's here: A former political adviser and novelist writes a short, Machiavelli-inspired account of how strongmen and tech billionaires now take power by audacity and spectacle while the rules-based order looks on. A modern addition to the realist tradition. Backing: experience and observation (reflective standard). Lesser-known.
+  Kept under rule 4.2a. **Unique:** an insider's realist sketch of power in the AI and social-media age, in about 160 pages. **Limits:** it is an essay of impressions, not systematic research.
+  Verified via: https://www.kirkusreviews.com/book-reviews/giuliano-da-empoli/the-hour-of-the-predator
+
 ---
 
 ## 2.2 Power inside organisations: alliances, visibility, leverage
 
 Lesser-known quota: Moral Mazes, The Gervais Principle, Office Politics (3 of 7). ✅
+Recent-book search (rule 11): 2024–26 office-politics titles were self-published or coach-written (rule 4.3 red flags); nothing added.
 
 - Title: Moral Mazes: The World of Corporate Managers
   Author: Robert Jackall
@@ -294,6 +311,7 @@ Lesser-known quota: Moral Mazes, The Gervais Principle, Office Politics (3 of 7)
 ## 2.3 Persuasion and influence
 
 Lesser-known quota: Age of Propaganda, Words Like Loaded Pistols, Propaganda (3 of 7). ✅
+Recent-book search (rule 11): *The Upper Hand* (Maroño, 2025) was considered and dropped under rule 4.3 (the author works for a social-engineering consultancy, and the book mostly repackages Cialdini).
 Considered: *Pre-Suasion* (Cialdini) was dropped because it overlaps with *Influence*.
 
 - Title: Influence: The Psychology of Persuasion
@@ -371,6 +389,7 @@ Considered: *Pre-Suasion* (Cialdini) was dropped because it overlaps with *Influ
 ## 2.4 Negotiation and bargaining
 
 Lesser-known quota: Shell, Malhotra & Bazerman, Wheeler (3 of 6). ✅
+Recent-book search (rule 11): *Never Settle* (Qureshi & Richardson) was found, but its publication date could not be pinned down cheaply; nothing added.
 Considered: *Getting Past No* (Ury) was dropped because it overlaps with *Getting to Yes*.
 
 - Title: Getting to Yes: Negotiating Agreement Without Giving In
@@ -437,7 +456,8 @@ Considered: *Getting Past No* (Ury) was dropped because it overlaps with *Gettin
 
 ## 2.5 Manipulation, deception and how to spot them
 
-Lesser-known quota: Without Conscience, In Sheep's Clothing, Telling Lies (3 of 7). ✅
+Lesser-known quota: Without Conscience, In Sheep's Clothing, Telling Lies (3 of 8). ✅
+Recent-book search (rule 11): added *Charlatans* (Naím & Toro, 2025). *Anatomy of a Con Artist* (Walton, 2025) and *The 13 Power Moves of Dark Psychology* (Sisco, 2025) were dropped under rule 4.3 (podcaster and trainer authors, list-of-tips format).
 
 - Title: Snakes in Suits: When Psychopaths Go to Work
   Authors: Paul Babiak, Robert D. Hare
@@ -509,11 +529,22 @@ Lesser-known quota: Without Conscience, In Sheep's Clothing, Telling Lies (3 of 
   Why it's here: A threat-assessment expert on the warning signs predators use, such as forced teaming, too many details and refusing to take no, and why you should trust your gut over politeness. Backing: decades of professional cases.
   Verified via: https://en.wikipedia.org/wiki/The_Gift_of_Fear
 
+- Title: Charlatans: How Grifters, Swindlers, and Hucksters Bamboozle the Media, the Markets, and the Masses
+  Authors: Moisés Naím, Quico Toro
+  First published: 2025
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 2.5
+  Secondary tags: 11.2, 13.6, 6.4
+  Why it's here: Two writers on power and politics survey the modern scam economy, from romance fraud and crypto schemes to political hucksters, and explain why isolation and new technology make people easier to fool. Includes practical advice on not being duped. Backing: reporting and cases.
+  Verified via: https://www.kirkusreviews.com/book-reviews/moises-naim/charlatans-2/print/
+
 ---
 
 ## 2.6 Status, hierarchy and pecking orders
 
 Lesser-known quota: Hierarchy in the Forest, Somebodies and Nobodies, The Status Syndrome (3 of 6). ✅
+Recent-book search (rule 11): nothing notable from 2024–26.
 Excluded under rule 3.3: Veblen's *The Theory of the Leisure Class* (English, 1899).
 
 - Title: The Status Game: On Social Position and How We Use It
@@ -581,6 +612,7 @@ Excluded under rule 3.3: Veblen's *The Theory of the Leisure Class* (English, 18
 ## 2.7 Rivalry, competition and strategic conflict
 
 Lesser-known quota: Liddell Hart, Coram's *Boyd*, Schelling, Freedman (4 of 8). ✅
+Recent-book search (rule 11): nothing notable from 2024–26.
 
 - Title: The Art of War
   Author: Sun Tzu
@@ -673,6 +705,7 @@ Lesser-known quota: Liddell Hart, Coram's *Boyd*, Schelling, Freedman (4 of 8). 
 ## 2.8 Perception, reputation and image
 
 Lesser-known quota: Boorstin, *The Reputation Game*, *Face Value* (3 of 5). ✅
+Recent-book search (rule 11): nothing notable from 2024–26.
 Excluded under C8: *Presence* (Amy Cuddy), because its "power posing" findings failed to replicate.
 Not verified, so left out: *Compelling People* (Neffinger & Kohut).
 
