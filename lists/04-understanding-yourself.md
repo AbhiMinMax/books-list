@@ -232,7 +232,7 @@ Excluded under C8: *Emotional Intelligence* (Goleman). Its claim that emotional 
 
 ## 4.3 Ego, identity and self-deception
 
-Lesser-known quota: The Folly of Fools, Why Everyone (Else) Is a Hypocrite, Me, But Better (3 of 5). ✅
+Lesser-known quota: The Folly of Fools, Why Everyone (Else) Is a Hypocrite, Me, But Better (3 of 6). ✅
 Recent-book search (rule 11, v0.9 recheck): added *Me, But Better* (Khazan, 2025).
 Considered: *Ego Is the Enemy* (Holiday) was dropped under rule 4.3 because it mostly repeats the Stoics, who are listed in 15.1.
 
@@ -287,6 +287,17 @@ Considered: *Ego Is the Enemy* (Holiday) was dropped under rule 4.3 because it m
   Why it's here: An *Atlantic* writer, neurotic and introverted by her own account, spends a year trying to change her personality through improv, meditation, sailing and more, and reports both on what happened and on the research showing that traits can shift with sustained effort. Funny and honest. Backing: research and experience. Lesser-known.
   Kept under rule 4.2a. **Unique:** a sceptical, first-hand test of the research on deliberate personality change. **Limits:** her own experiment is a sample of one.
   Verified via: https://www.americanscientist.org/article/ancient-economies
+
+- Title: The Six Pillars of Self-Esteem
+  Author: Nathaniel Branden
+  First published: 1994
+  Original language: English
+  Difficulty: Easy
+  Primary subtopic: 4.3
+  Secondary tags: 4.0, 4.4, 4.6, 15.0
+  Why it's here: Owner's pick. A psychotherapist argues that self-respect is earned through daily practices, not given by affirmation: living consciously (actually noticing your own life instead of running on autopilot), self-acceptance, self-responsibility, self-assertiveness, living purposefully and personal integrity. It explains why going easy on yourself and drifting erodes self-respect. Backing: clinical experience.
+  Kept under rule 4.2a. **Unique:** treats self-esteem as the result of how you live and pay attention, not a feeling to be boosted, which sets it apart from most self-esteem books. **Limits:** rests on the author's practice, not research; later studies (e.g. Baumeister's 2003 review) found self-esteem predicts less than the 1990s movement claimed; Kirkus called it inflated and repetitious, and many examples involve Branden's relationship with Ayn Rand. Red flag stated: Branden was a self-esteem "guru"; kept because the practices stand on their own and match the owner's taste.
+  Verified via: https://en.wikipedia.org/wiki/The_Six_Pillars_of_Self-Esteem
 
 ---
 
