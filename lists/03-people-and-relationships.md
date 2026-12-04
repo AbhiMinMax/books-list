@@ -12,7 +12,7 @@ Books already listed in Topic 2 and not repeated here: *The Gift of Fear*, *In S
 
 ## 3.0 Overviews
 
-Lesser-known quota: Games People Play (today), Loneliness, Social (3 of 5). ✅
+Lesser-known quota: Games People Play (today), Loneliness, Social (3 of 6). ✅
 Recent-book search (rule 11, v0.9 recheck): nothing from 2024–26 beat the overviews listed.
 Considered: *The Village Effect* (Susan Pinker) was dropped because Kirkus judged its argument unoriginal next to *Bowling Alone* (3.3) and *Loneliness*, both listed.
 
@@ -67,6 +67,17 @@ Considered: *The Village Effect* (Susan Pinker) was dropped because Kirkus judge
   Secondary tags: 4.6, 14.2, 15.4
   Why it's here: The directors of the Harvard Study of Adult Development, which has followed people since 1938, report its main finding: the quality of relationships predicts health and happiness better than wealth, fame or achievement. Backing: research (longitudinal study) and life stories of participants.
   Verified via: https://kirkusreviews.com/book-reviews/robert-waldinger/the-good-life-study-happiness/print
+
+- Title: The Laws of Human Nature
+  Author: Robert Greene
+  First published: 2018
+  Original language: English
+  Difficulty: Moderate (long)
+  Primary subtopic: 3.0
+  Secondary tags: 4.0, 4.3, 3.1, 2.0
+  Why it's here: Owner's pick. The broadest single map in the list of how people actually think and behave: irrationality, narcissism, self-deception, envy, projection, character, short-term thinking, group pull, and how the stories people tell themselves shape their fate and that of those around them. Each law is drawn from real lives rather than lab studies. Backing: history and cases.
+  Kept under rule 4.2a. **Unique:** no other book on the list covers this much of human behaviour in one practical frame. **Limits:** general rules drawn from selected historical stories, not research, and a cynical, strategic tone in places; read as observation, not a manual for handling people.
+  Verified via: https://en.wikipedia.org/wiki/Robert_Greene_(American_author)
 
 ---
 

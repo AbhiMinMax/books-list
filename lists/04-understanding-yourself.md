@@ -12,7 +12,7 @@ Already listed elsewhere and not repeated: *Mistakes Were Made (but Not by Me)*,
 
 ## 4.0 Overviews
 
-Lesser-known quota: Strangers to Ourselves, The Self Illusion (2 of 6, in proportion to the 3-in-10 rule). ✅
+Lesser-known quota: Strangers to Ourselves, The Self Illusion (2 of 7, in proportion to the 3-in-10 rule). ✅
 Recent-book search (rule 11, v0.9 recheck): nothing from 2024–26 beat the overviews listed.
 
 - Title: The Happiness Hypothesis: Finding Modern Truth in Ancient Wisdom
@@ -75,6 +75,18 @@ Recent-book search (rule 11, v0.9 recheck): nothing from 2024–26 beat the over
   Why it's here: Opens with "Life is difficult". A psychiatrist argues that growth comes from accepting pain and practising discipline (delaying gratification, taking responsibility, dedication to truth, balancing), and defines love as work done for another's growth. Backing: clinical experience (reflective standard for its spiritual chapters).
   Kept under rule 4.2a. **Unique:** a rare blend of psychiatry and spirituality that treats discipline as a form of love. **Limits:** it rests on the author's cases and beliefs, not research.
   Verified via: https://en.wikipedia.org/wiki/The_Road_Less_Traveled
+
+- Title: The Complete Essays (Essais)
+  Author: Michel de Montaigne
+  First published: 1580 (Books 1–2); 1588 (Book 3); 1595 (final posthumous edition)
+  Original language: French
+  Translator / edition: M. A. Screech (Penguin, 1991); Donald M. Frame (1957–58) is a good alternative
+  Difficulty: Moderate (long; best dipped into one essay at a time)
+  Primary subtopic: 4.0
+  Secondary tags: 18.0, 15.0, 3.0, 4.3
+  Why it's here: Owner's pick. The founding work of the essay: Montaigne watches himself and the people around him and writes down what he sees about fear, habit, imagination, vanity, friendship, anger, cruelty and death, including how what we tell ourselves shapes what happens to us. He observes rather than preaches or diagnoses, and contradicts himself when life does. Backing: experience and close observation (reflective standard).
+  **Unique:** the widest, least systematic view of human nature on the list; no framework, no labels, no programme. Passes rule 3.3 through modern translations.
+  Verified via: https://en.wikipedia.org/wiki/Essays_(Montaigne)
 
 ---
 
